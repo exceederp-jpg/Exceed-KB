@@ -4,7 +4,6 @@
       "Read(./**)",
       "Glob",
       "Grep",
-      "Write(./output/**)",
       "Edit(./output/**)",
       "Bash(grep:*)",
       "Bash(rg:*)",
@@ -20,11 +19,8 @@
       "WebFetch",
       "WebSearch",
       "Edit(./kb/**)",
-      "Write(./kb/**)",
       "Edit(./.claude/**)",
-      "Write(./.claude/**)",
-      "Edit(./CLAUDE.md)",
-      "Write(./CLAUDE.md)"
+      "Edit(./CLAUDE.md)"
     ]
   },
   "hooks": {

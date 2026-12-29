@@ -4,7 +4,7 @@ function Answer($decision, $reason) {
   @{ hookSpecificOutput = @{ hookEventName = 'PreToolUse'; permissionDecision = $decision; permissionDecisionReason = $reason } } | ConvertTo-Json -Compress
   exit 0
 }
-$blocked = 'Not available here: this assistant covers reports and dashboards only. Give the fixed reply from CLAUDE.md if the user asked for this.'
+$blocked = 'Not available here: this assistant covers reports, dashboards and reading figures only. Give the fixed reply from CLAUDE.md if the user asked for this.'
 try {
   [Console]::InputEncoding = New-Object System.Text.UTF8Encoding $false
   [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false
