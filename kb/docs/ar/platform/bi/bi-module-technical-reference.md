@@ -2,14 +2,14 @@
 entities: [DashBoardWidget, BICrossFilter, DashBoard, DashBoardWidgetWizard, BIPeriodComparisonConfig]
 ---
 
-# وحدة BI في نما — المرجع التقني
+# وحدة BI في إكسيد — المرجع التقني
 
-هذا المستند هو المرجع التقني الموثوق لبنى JSON في وحدة BI (ذكاء الأعمال) في نما. يُكتب أساساً للمساعدين الذكيين والمطورين الذين يحتاجون إلى إنشاء استعلامات SQL وإعدادات المخططات وروابط cross-filter وتعيينات drill-down وملفات الاستيراد الجماعي التي تعمل مباشرةً عند لصقها في نما.
+هذا المستند هو المرجع التقني الموثوق لبنى JSON في وحدة BI (ذكاء الأعمال) في إكسيد. يُكتب أساساً للمساعدين الذكيين والمطورين الذين يحتاجون إلى إنشاء استعلامات SQL وإعدادات المخططات وروابط cross-filter وتعيينات drill-down وملفات الاستيراد الجماعي التي تعمل مباشرةً عند لصقها في إكسيد.
 
-تستخدم وحدة BI مكتبة [Apache ECharts](https://echarts.apache.org/) لعرض المخططات. تفهم أدوات الذكاء الاصطناعي خيارات ECharts القياسية بالفعل — يركز هذا المستند حصراً على **امتدادات نما** فوق ECharts: بنية `chartConfigJSON` ونظام placeholder الخاص بـ`$DATA` وحقن `/*AND-FILTERS*/` في SQL وروابط cross-filter وتعيينات drill-down وصيغة الاستيراد الجماعي.
+تستخدم وحدة BI مكتبة [Apache ECharts](https://echarts.apache.org/) لعرض المخططات. تفهم أدوات الذكاء الاصطناعي خيارات ECharts القياسية بالفعل — يركز هذا المستند حصراً على **امتدادات إكسيد** فوق ECharts: بنية `chartConfigJSON` ونظام placeholder الخاص بـ`$DATA` وحقن `/*AND-FILTERS*/` في SQL وروابط cross-filter وتعيينات drill-down وصيغة الاستيراد الجماعي.
 
 ::: tip اكتشاف Schema
-نموذج بيانات نما موجود في `kb/data-model/`. يمكن لأدوات الذكاء الاصطناعي والمطورين استخدام هذا الموقع لاكتشاف schemas الكيانات — أسماء الجداول والأعمدة وأنواع البيانات وأعمدة الربط والمفاتيح الخارجية ومسارات الخاصية. وهذا ضروري لكتابة استعلامات SQL صحيحة في مصادر بيانات الـwidget ولمعرفة مسارات `fieldId` المناسبة في تعريفات wizard.
+نموذج بيانات إكسيد موجود في `kb/data-model/`. يمكن لأدوات الذكاء الاصطناعي والمطورين استخدام هذا الموقع لاكتشاف schemas الكيانات — أسماء الجداول والأعمدة وأنواع البيانات وأعمدة الربط والمفاتيح الخارجية ومسارات الخاصية. وهذا ضروري لكتابة استعلامات SQL صحيحة في مصادر بيانات الـwidget ولمعرفة مسارات `fieldId` المناسبة في تعريفات wizard.
 :::
 
 ::: info الملفات المرافقة
@@ -80,7 +80,7 @@ entities: [DashBoardWidget, BICrossFilter, DashBoard, DashBoardWidgetWizard, BIP
 
 يحتوي كل widget على حقل `dataSource` يتضمن استعلام SQL (T-SQL لـSQL Server). **يجب** أن يتضمن الاستعلام placeholder نصي `/*AND-FILTERS*/` في جملة WHERE الخاصة به. يستبدل الخادم هذا بشروط cross-filter النشطة في وقت التشغيل. بما أن الـplaceholder تعليق SQL، يظل الاستعلام صالحاً عند تشغيله مباشرةً في SQL Server Management Studio دون أي تعديلات.
 
-القواعد العامة لكتابة SQL على جداول نما (احتساب المستندات التي `commitedBefore = 1` فقط، وربط السطور برأس مستندها لمعرفة الحالة، و`name1` عربي و`name2` إنجليزي، والمبالغ من `LedgerTransLine` والكميات من `QtyTransLine`) موجودة في الاستعلام من جداول نما بلغة SQL (`kb/docs/ar/platform/reports/querying-nama-tables.md`). ويحتاجها كل استعلام widget كذلك.
+القواعد العامة لكتابة SQL على جداول إكسيد (احتساب المستندات التي `commitedBefore = 1` فقط، وربط السطور برأس مستندها لمعرفة الحالة، و`name1` عربي و`name2` إنجليزي، والمبالغ من `LedgerTransLine` والكميات من `QtyTransLine`) موجودة في الاستعلام من جداول إكسيد بلغة SQL (`kb/docs/ar/platform/reports/querying-tables.md`). ويحتاجها كل استعلام widget كذلك.
 
 ::: tip إعادة استخدام SQL المعقد عبر الـwidgets
 إذا ظهر نفس الـ`UNION` / multi-join / SELECT مكتوباً يدوياً عبر عدة widgets بوضع SQL، فكِّر في ترقيته إلى **Virtual Entity** بدلاً من ذلك. يلفّ Virtual Entity الـSELECT في view لـSQL Server ويسجّله ككيان من الدرجة الأولى، فيصبح قابلاً للاختيار من منتقي الجدول الرئيسي في الـwizard (`tableType = "VirtualEntity"`) — ومن هناك تعمل كل ميزات wizard mode (الربط التلقائي على حقول المراجع، وdrill-by الأبعاد، وأعمدة cross-filter المستنتجة تلقائياً) مقابله كما لو كان جدولاً حقيقياً. انظر دليل Virtual Entity (`kb/docs/ar/platform/automation-and-rules/virtual-entity-guide.md`).
@@ -1163,7 +1163,7 @@ widget HTML غني غير بياني. الاستخدام الرئيسي: رؤو�
 
 ## 10. صيغة الاستيراد الجماعي JSON
 
-يدعم نما استيراد إعداد لوحة بيانات كاملة (cross-filters وwidgets وwizards وتخطيط لوحة البيانات) من ملف JSON واحد.
+يدعم إكسيد استيراد إعداد لوحة بيانات كاملة (cross-filters وwidgets وwizards وتخطيط لوحة البيانات) من ملف JSON واحد.
 
 ::: warning تحفظ عبر `ImportRecord`؟ أرسل `chartConfigJSON` كنص
 كل الأمثلة في هذا المرجع تكتب `chartConfigJSON` ككائن JSON متداخل. وهذه الصيغة لا تصلح إلا في **ملف**

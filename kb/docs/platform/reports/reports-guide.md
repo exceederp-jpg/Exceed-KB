@@ -3,13 +3,13 @@ entities: [ReportDefinition, ReportGroup]
 menu: Administration → Reports → Report Definition
 ---
 
-# Jasper Reports Complete Guide for Nama ERP
+# Jasper Reports Complete Guide for Exceed ERP
 
-Every report and every printed form that Nama ERP produces is a JasperReports design: a layout file with a SQL query behind it and a set of prompts in front of it. This page is for the people who build and maintain those designs — the implementer who has to make a printed invoice match a customer's letterhead, and the support person who has to work out why the one on screen does not.
+Every report and every printed form that Exceed ERP produces is a JasperReports design: a layout file with a SQL query behind it and a set of prompts in front of it. This page is for the people who build and maintain those designs — the implementer who has to make a printed invoice match a customer's letterhead, and the support person who has to work out why the one on screen does not.
 
 There are two ways to arrive at a report. The **Report Wizard** assembles the design for you out of a main table, a list of fields and a few grids; you never open the layout file. Or you draw the design yourself in **Jaspersoft Studio**, upload it, and take complete control of every band, every expression and every page. The wizard covers most everyday reporting; a hand-drawn design is what you reach for when the output has to look exactly one particular way. Both end up as the same kind of report definition, so almost everything below applies whichever route you took.
 
-Wherever you see a Groovy expression on this page, the call comes from the report helper that Nama makes available inside every report. The full catalogue of those calls — names, dates, prices, links, security, QR codes, and the built-in `$P{}` parameters every report receives — lives on the NamaRep expression reference (`kb/docs/platform/reports/reports-namarep-reference.md`). This page explains the jobs; that page lists the calls.
+Wherever you see a Groovy expression on this page, the call comes from the report helper that Exceed makes available inside every report. The full catalogue of those calls — names, dates, prices, links, security, QR codes, and the built-in `$P{}` parameters every report receives — lives on the NamaRep expression reference (`kb/docs/platform/reports/reports-namarep-reference.md`). This page explains the jobs; that page lists the calls.
 
 ## Where reports live
 
@@ -53,9 +53,9 @@ To control who sees the rows *inside* a report, see [Limiting what each user see
 
 ## System reports
 
-A **system report** is one of the reports and printed forms that Namasoft ships ready-made. It has **System** ticked on the **Advanced** tab. They are filed under groups such as *System Reports - Accounting*. Each one gets that group's capability as its **View Capability**, so a user needs that capability in their security profile, or full authority, to run it. The **View System Reports** flag on a security profile grants only the general *System Reports* capability, which covers just the system reports filed without a group.
+A **system report** is one of the reports and printed forms that Exceed ships ready-made. It has **System** ticked on the **Advanced** tab. They are filed under groups such as *System Reports - Accounting*. Each one gets that group's capability as its **View Capability**, so a user needs that capability in their security profile, or full authority, to run it. The **View System Reports** flag on a security profile grants only the general *System Reports* capability, which covers just the system reports filed without a group.
 
-**Where they come from.** **Update System Reports** downloads the current catalogue from Namasoft's server, so the server needs internet access. You find it on the utilities page under *System Update*, or in the More menu of the Report Definition screen after pressing **Ctrl + Alt + X** (see Keyboard shortcuts). It asks for confirmation. For every module you have installed it creates the reports you are missing. It also overwrites the existing ones: their layout, type, security type, names and group. Your own **Security Capability Types** lines, **For User** and **Report Groups** survive. Afterwards it deletes the system reports whose module is no longer installed or that Namasoft has withdrawn, and removes system groups left empty. The same run also refreshes the shipped notifications, dashboards, tooltips and scheduled tasks.
+**Where they come from.** **Update System Reports** downloads the current catalogue from Exceed's server, so the server needs internet access. You find it on the utilities page under *System Update*, or in the More menu of the Report Definition screen after pressing **Ctrl + Alt + X** (see Keyboard shortcuts). It asks for confirmation. For every module you have installed it creates the reports you are missing. It also overwrites the existing ones: their layout, type, security type, names and group. Your own **Security Capability Types** lines, **For User** and **Report Groups** survive. Afterwards it deletes the system reports whose module is no longer installed or that Exceed has withdrawn, and removes system groups left empty. The same run also refreshes the shipped notifications, dashboards, tooltips and scheduled tasks.
 
 **Changing one.** The design of a system report is frozen. Saving a change to it is refused — see [Messages you may see](#Messages-you-may-see). Use **Duplicate** instead: the copy is your own report, with **System** cleared, and for printed forms a non-system form always beats a system one. A report of your own that carries a system report's code is overwritten by the next update and turned back into a system report. With both on, a system report can be edited and its **System** tick cleared, and the update leaves it alone from then on.
 
@@ -92,7 +92,7 @@ reference prompt.
 
 ::: warning A form receives exactly one value, and it is matched by position
 A printed form never puts a prompt on screen — the user pressed Print on a record and that is the
-end of the conversation. The single value it receives is the record's id, and Nama writes it into
+end of the conversation. The single value it receives is the record's id, and Exceed writes it into
 the **first** parameter the design offers as a question. The name is not what decides: several forms
 shipped with the product call this parameter `Id` or `ID` rather than `id` and print perfectly well.
 
@@ -550,7 +550,7 @@ A prompt whose `entityType` points at another parameter offers a different kind 
 
 The branch matching the type currently in force is used and the others are ignored. A filter written the ordinary way, with no `#`, applies to every type — so use the plain form for a condition that holds everywhere and the `#` form only where the types genuinely differ. The two cannot be mixed: once the value begins with `#`, only the `#` branches are read, and a type with no branch of its own ends up with no filter at all.
 
-Nama narrows a record picker on its own as well, and it is worth knowing before you go hunting for a filter that does not exist. Whatever the user selected as their legal entity, branch, sector, department or analysis set when logging in also limits what any picker will find: a user logged into the Cairo branch who searches for a warehouse is offered Cairo's warehouses. That is normally exactly right, and occasionally exactly wrong — a consolidated report built to compare branches needs a branch prompt that can reach every branch, not just the one the user happens to be sitting in.
+Exceed narrows a record picker on its own as well, and it is worth knowing before you go hunting for a filter that does not exist. Whatever the user selected as their legal entity, branch, sector, department or analysis set when logging in also limits what any picker will find: a user logged into the Cairo branch who searches for a warehouse is offered Cairo's warehouses. That is normally exactly right, and occasionally exactly wrong — a consolidated report built to compare branches needs a branch prompt that can reach every branch, not just the one the user happens to be sitting in.
 
 Five properties relax that, one dimension each:
 
@@ -648,7 +648,7 @@ Two things about this catch people out. A numeric parameter answered with **zero
 </parameter>
 ```
 
-The two properties belong together. `fromParam` is a rule, not just a link: once it is set, Nama checks the pair every time the report runs, and it does three things.
+The two properties belong together. `fromParam` is a rule, not just a link: once it is set, Exceed checks the pair every time the report runs, and it does three things.
 
 1. **Both dates become mandatory.** Leaving either one blank stops the report with the message below, so a pair linked this way cannot also use `type` to leave one end of the range open.
 2. **The span is capped.** The number of days between the two dates may not exceed `fromParamMaxGapInDays`. The order doesn't matter: dates entered backwards are measured the same way.
@@ -674,17 +674,17 @@ The gap {0} between the dates {1} and {2} is greater than maximum allowed gap {3
 - **`src`** — reuse a property already defined on another parameter
 - **`ignore`** — keep the parameter out of the prompt entirely
 - **`type`** — what a blank answer turns into; see [What an empty answer becomes](#What-an-empty-answer-becomes)
-- **`ignoreMinDates`** — exempts a date prompt from the minimum-date rewriting described in [When Nama changes the answer the user gave](#When-Nama-changes-the-answer-the-user-gave)
+- **`ignoreMinDates`** — exempts a date prompt from the minimum-date rewriting described in [When Exceed changes the answer the user gave](#When-Exceed-changes-the-answer-the-user-gave)
 
-### When Nama changes the answer the user gave
+### When Exceed changes the answer the user gave
 
-Not every value that reaches the query is the one the user typed. Just before a report runs, Nama looks over the answered prompts and quietly rewrites some of them. Nothing on screen says so — which is why the same report, with the same answers, can hand two users different numbers and look from the outside like a broken query.
+Not every value that reaches the query is the one the user typed. Just before a report runs, Exceed looks over the answered prompts and quietly rewrites some of them. Nothing on screen says so — which is why the same report, with the same answers, can hand two users different numbers and look from the outside like a broken query.
 
 Three rewrites exist, and all three are worth knowing by heart.
 
 **Dates are raised to the user's minimum date.** Limit User To Year lets an administrator give a user, a group or a security profile a floor: a fixed minimum date, or a rolling one so many days back from today. Every date prompt in every report is then raised to that floor — an answer earlier than the floor becomes the floor, and a blank answer becomes the floor as well. A user restricted to the last 90 days who asks for the year to date gets the last 90 days, and is not told.
 
-To-date prompts have to be left alone or the range would collapse to nothing. **Nama works out which prompts those are from their names, not from their meaning**: a prompt counts as a to-date when its parameter name contains `to` and does not contain `from` (case ignored), or when the name is exactly `tdate`. So `toDate`, `dateTo` and `ToDocDate` are safe, and `fromDate` is correctly raised. But a to-date named `endDate`, `until` or `dueDate` matches none of that, is raised like a from-date, and turns the user's range inside out into an empty report. When a restricted user gets nothing back from a report that works fine for everyone else, the names of its date parameters are the first place to look.
+To-date prompts have to be left alone or the range would collapse to nothing. **Exceed works out which prompts those are from their names, not from their meaning**: a prompt counts as a to-date when its parameter name contains `to` and does not contain `from` (case ignored), or when the name is exactly `tdate`. So `toDate`, `dateTo` and `ToDocDate` are safe, and `fromDate` is correctly raised. But a to-date named `endDate`, `until` or `dueDate` matches none of that, is raised like a from-date, and turns the user's range inside out into an empty report. When a restricted user gets nothing back from a report that works fine for everyone else, the names of its date parameters are the first place to look.
 
 Two things escape the rewrite. A date prompt declared as a `list` is never touched. And `ignoreMinDates` = `true` opts a single prompt out — the escape hatch for a date that is not a period boundary at all, or for one whose name the rule reads the wrong way round.
 
@@ -708,7 +708,7 @@ Two things escape the rewrite. A date prompt declared as a `list` is never touch
 
 Sooner or later the same design is wanted several times over with one answer already decided: the sales report locked to Cairo, the same report locked to Alexandria, the aged-debt report that always runs in the current fiscal year. Uploading three near-identical layout files is the wrong answer — the day a column changes, three files have to change with it, and one of them will be missed.
 
-A report definition can instead be **based on another report**. On the Main page set **Report Type** to *Based On Another Report* and leave **Definition** empty — the layout file belongs to the base report, and Nama refuses to save a variant carrying one of its own. Then, on the **Advanced** page, point **Based On Report** at the report that holds the real design.
+A report definition can instead be **based on another report**. On the Main page set **Report Type** to *Based On Another Report* and leave **Definition** empty — the layout file belongs to the base report, and Exceed refuses to save a variant carrying one of its own. Then, on the **Advanced** page, point **Based On Report** at the report that holds the real design.
 
 The variant inherits everything that makes the report: the layout, its subreports, its resources and its whole set of prompts. What it brings of its own is its code, its name, its report group and its security — so it appears on the menu as a separate report and can be handed to a different set of users.
 
@@ -734,7 +734,7 @@ The **Parameters Override** grid, also on the Advanced page, is where the inheri
 A hidden prompt is only hidden on this variant. It does not stop the same user opening the base report, or another variant, and answering the question themselves. If a user must never see another branch's figures, it is the report group, the report's own security lines and its [security constraints](#Limiting-what-each-user-sees) that enforce that. Parameter overrides save everyone the typing; they do not build a wall.
 :::
 
-An override line may also name a parameter that is **not** one of the design's prompts — one the layout declared with `isForPrompting="false"` or `ignore`, and that the user is therefore never asked about. Fill in **Param Type** so Nama knows what kind of value it is holding, and the variant feeds the value in silently.
+An override line may also name a parameter that is **not** one of the design's prompts — one the layout declared with `isForPrompting="false"` or `ignore`, and that the user is therefore never asked about. Fill in **Param Type** so Exceed knows what kind of value it is holding, and the variant feeds the value in silently.
 
 ### Choosing the base at run time
 
@@ -835,15 +835,13 @@ A typical result is a two-part template — one part A4, one A3 — chosen by a 
 
 ## Fonts and Arabic PDF output
 
-Nama ERP ships with one font registered for PDF output: **Times New Roman**, embedded, with Arabic glyphs. It is also the server's default font: a text element with no font name — on the element, its style or the report's default style — gets Times New Roman. Wizard reports and printed forms set it explicitly, and so does a Report Style (`kb/docs/platform/reports/report-styles.md`) with an empty Font.
+Exceed ERP ships with one font registered for PDF output: **Times New Roman**, embedded, with Arabic glyphs. It is also the server's default font: a text element with no font name — on the element, its style or the report's default style — gets Times New Roman. Wizard reports and printed forms set it explicitly, and so does a Report Style (`kb/docs/platform/reports/report-styles.md`) with an empty Font.
 
 ::: warning Arabic shows in HTML but is missing from PDF and print
 On older versions the default font was `SansSerif`, which has no Arabic glyphs in PDF: a hand-written `.jrxml` that names no font loses every Arabic word in PDF and print, keeping only digits and Latin text. Fix the report, or upgrade: declare a default style, `<style name="Base" isDefault="true" fontName="Times New Roman" fontSize="10"/>`, and put `fontName="Times New Roman"` on every other `<style>` — named styles do not inherit from the default style.
 :::
 
 To use anything else — Cairo, Amiri, Droid Arabic Naskh — the font has to be packaged and installed on the server, because the PDF has to carry the font with it.
-
-There is also [a video walking through these steps](https://youtu.be/n08xmWekB1s).
 
 ### 1. Add the font in Jaspersoft Studio
 

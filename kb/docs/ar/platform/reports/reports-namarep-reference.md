@@ -4,7 +4,7 @@ entities: [ReportDefinition]
 
 # مرجع تعبيرات NamaRep
 
-داخل التقرير، وفي كل موضع يقبل فيه JasperReports تعبيراً — حقل نصي، أو متغير، أو قيمة افتراضية لمدخل، أو شرط طباعة — تستطيع استدعاء `NamaRep`. فهو الجسر بين التصميم وبقية نظام نما: يترجم، وينسّق التواريخ والأرقام، ويستخرج الأسعار، ويبني الروابط الراجعة إلى النظام، ويطبّق قواعد الأمان التي يتجاهلها استعلام SQL الخام.
+داخل التقرير، وفي كل موضع يقبل فيه JasperReports تعبيراً — حقل نصي، أو متغير، أو قيمة افتراضية لمدخل، أو شرط طباعة — تستطيع استدعاء `NamaRep`. فهو الجسر بين التصميم وبقية نظام إكسيد: يترجم، وينسّق التواريخ والأرقام، ويستخرج الأسعار، ويبني الروابط الراجعة إلى النظام، ويطبّق قواعد الأمان التي يتجاهلها استعلام SQL الخام.
 
 وهذه الصفحة فهرس، مرتّب لتجد الاستدعاء وتنسخه. أما كيفية بناء التقارير ونشرها وتعريف مدخلاتها ففي دليل Jasper Reports الشامل (`kb/docs/ar/platform/reports/reports-guide.md`).
 
@@ -143,7 +143,7 @@ NamaRep.tafqeetFrench(currencyCode, amount)
 
 ### أسعار صرف المجموعة
 
-التقرير الذي يعرض مبالغ من شركات بعملات مختلفة يحتاج سعرًا واحدًا يجمعها. تقرأ `findCurrencyExchangeRate` هذا السعر من جدول أسعار المجموعة الذي يحدّثه نما تلقائيًا من شاشة سعر الصرف (راجع العملات وأسعار الصرف). اضرب مبلغًا بالعملة الثانية في الناتج لتحصل عليه بالعملة الأولى:
+التقرير الذي يعرض مبالغ من شركات بعملات مختلفة يحتاج سعرًا واحدًا يجمعها. تقرأ `findCurrencyExchangeRate` هذا السعر من جدول أسعار المجموعة الذي يحدّثه إكسيد تلقائيًا من شاشة سعر الصرف (راجع العملات وأسعار الصرف). اضرب مبلغًا بالعملة الثانية في الناتج لتحصل عليه بالعملة الأولى:
 
 ```groovy
 NamaRep.findCurrencyExchangeRate("USD", "EGP")                     // سعر الإقفال اليوم
@@ -419,7 +419,7 @@ fieldID,operator,value,logic;
 
 ### موقع البرنامج نفسه
 
-`NamaRep.poweredBy()` ترجع **Powered by** متبوعة باسم البرنامج في هذه النسخة، مثل *Powered by Nama ERP 7*، والنسخة التي تحمل علامة تجارية أخرى تحصل على اسمها هي. و`NamaRep.appUrl()` ترجع موقع تلك العلامة. ومعاً تكوّنان السطر الصغير الذي يطبعه كل تقرير ونموذج من أدوات الإنشاء أسفل كل صفحة (انظر تصاميم التقارير (`kb/docs/ar/platform/reports/report-designs.md`)). ولإضافة السطر نفسه إلى تقرير مكتوب يدوياً ضع هذا في أسفل تذييل الصفحة، وفي تذييل الصفحة الأخيرة إن وُجد:
+`NamaRep.poweredBy()` ترجع **Powered by** متبوعة باسم البرنامج في هذه النسخة، مثل *Powered by Exceed ERP 7*، والنسخة التي تحمل علامة تجارية أخرى تحصل على اسمها هي. و`NamaRep.appUrl()` ترجع موقع تلك العلامة. ومعاً تكوّنان السطر الصغير الذي يطبعه كل تقرير ونموذج من أدوات الإنشاء أسفل كل صفحة (انظر تصاميم التقارير (`kb/docs/ar/platform/reports/report-designs.md`)). ولإضافة السطر نفسه إلى تقرير مكتوب يدوياً ضع هذا في أسفل تذييل الصفحة، وفي تذييل الصفحة الأخيرة إن وُجد:
 
 ```xml
 <textField hyperlinkType="Reference" hyperlinkTarget="Blank">
@@ -673,7 +673,7 @@ NamaRep.groupExpression(field1, field2, field3)
 - `notAllowedEntities`، `notAllowedDocuments`، `notAllowedFiles`
 - `accessibleLegalEntityIds`، `accessibleSectorIds`، `accessibleBranchIds`
 - `accessibleDepartmentIds`، `accessibleAnalysisSetIds`
-- `legalEntityNotUsedInSecurity`، `sectorNotUsedInSecurity`، `branchNotUsedInSecurity`، `departmentNotUsedInSecurity`، `analysisSetNotUsedInSecurity`: قيمته `1` إذا كان المستخدم يرى سجلات كل قيم المحدد، كما في قوائم نما نفسها: المحدد غير مستخدم في الصلاحيات، أو دخل المستخدم دون محدد أو بمحدد عام. استخدم كلًّا منها مع قائمته: `($P{branchNotUsedInSecurity} = 1 or $X{IN, i.branch_id, accessibleBranchIds})`. وقارن العمود الذي يحمل المحدد نفسه الذي في القائمة
+- `legalEntityNotUsedInSecurity`، `sectorNotUsedInSecurity`، `branchNotUsedInSecurity`، `departmentNotUsedInSecurity`، `analysisSetNotUsedInSecurity`: قيمته `1` إذا كان المستخدم يرى سجلات كل قيم المحدد، كما في قوائم إكسيد نفسها: المحدد غير مستخدم في الصلاحيات، أو دخل المستخدم دون محدد أو بمحدد عام. استخدم كلًّا منها مع قائمته: `($P{branchNotUsedInSecurity} = 1 or $X{IN, i.branch_id, accessibleBranchIds})`. وقارن العمود الذي يحمل المحدد نفسه الذي في القائمة
 
 ### ما بقي
 

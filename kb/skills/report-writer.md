@@ -1,6 +1,6 @@
 # Report Writer
 
-Build Nama ERP reports that compile, run in both languages and stay maintainable.
+Build Exceed ERP reports that compile, run in both languages and stay maintainable.
 
 ---
 
@@ -28,13 +28,13 @@ Detail: `kb/docs/platform/reports/report-wizard-guide.md`,
 
 ## Step 2 — Write the SQL
 
-Nama runs on **SQL Server**: write T-SQL. Read the tables' columns from the data model first (a local
+Exceed runs on **SQL Server**: write T-SQL. Read the tables' columns from the data model first (a local
 `kb/data-model/<Entity>.json`). Read an entity file whole only
 when it is under about 30 KB; for larger ones (`SalesInvoice`, `InvItem`, `SalesOrder`, `PurchaseInvoice`,
 `Employee` are 75–130 KB) search for just the fields you need, with about 5 lines of context: by label, by
 `"id" : "<fieldId>"`, or `"table"|"joinColumn"` for the header and grid tables. Never open `entities.txt`
 whole; search it to find the entity. The full rule set, with worked
-queries, is **Querying Nama Tables**: `kb/docs/platform/reports/querying-nama-tables.md`. The rules a report breaks most often:
+queries, is **Querying Exceed Tables**: `kb/docs/platform/reports/querying-tables.md`. The rules a report breaks most often:
 
 - **`commitedBefore = 1` on every document header.** A document has a row from its first save; drafts carry
   `commitedBefore = 0`. The column keeps that spelling (one *t*).
@@ -50,7 +50,7 @@ queries, is **Querying Nama Tables**: `kb/docs/platform/reports/querying-nama-ta
 
 ## Step 3 — Start From This Skeleton
 
-A minimal, working Nama report (it compiles on the JasperReports version Nama uses). It shows prompts with Arabic
+A minimal, working Exceed report (it compiles on the JasperReports version Exceed uses). It shows prompts with Arabic
 and English titles and defaults, a date range, a list of records filtered with `$X{IN}`, an optional single record,
 system parameters, bilingual labels and an amount pattern.
 
@@ -174,7 +174,7 @@ order by c.code]]>
 ### Rules the skeleton follows
 
 - **`language="groovy"`** on `<jasperReport>`. Any other language is refused on save.
-- **Font: `Times New Roman`**, the only font Nama ships with Arabic glyphs for PDF. Current servers default to it,
+- **Font: `Times New Roman`**, the only font Exceed ships with Arabic glyphs for PDF. Current servers default to it,
   but older ones default to `SansSerif`, where Arabic shows in HTML and disappears from PDF and print. So keep the
   `isDefault="true"` style and put `fontName="Times New Roman"` on every other `<style>` you add (named styles do not
   inherit from the default one).

@@ -4,7 +4,7 @@ entities: [ReportWizard, PrintingFormWizard]
 
 # Report and Form Wizards
 
-Nama has two wizards. One builds reports, the other builds printed forms, and they look like separate
+Exceed has two wizards. One builds reports, the other builds printed forms, and they look like separate
 tools sitting in the same menu.
 
 They are not. They are one tool with two outputs, and almost everything you learn on either screen
@@ -84,7 +84,7 @@ These exist because a report covers a range of records and a form covers one:
 - **Five blocks instead of one.** A form has five header-and-grid pairs that print interleaved down
   the page. They are five independent sets of data, each with its own fields, sort order and title —
   not five column groups of one table.
-- **Creating a form from a screen.** From the More menu of any edit or list screen, Nama reads the
+- **Creating a form from a screen.** From the More menu of any edit or list screen, Exceed reads the
   layout in front of you — its groups, its grids, its column order — and hands back a wizard record
   that already describes it. There is no equivalent for reports, and it is usually the fastest way to
   a working form. See
@@ -140,5 +140,5 @@ form looks stale, save the wizard again.
 - Report Wizard Guide (`kb/docs/platform/reports/report-wizard-guide.md`) — building a report
 - Printing Form Wizard (`kb/docs/platform/reports/printing-form-wizard-guide.md`) — building a printed form
 - Report Styles (`kb/docs/platform/reports/report-styles.md`) — reusable fonts, colours and borders
-- How Nama chooses which form prints — for forms
+- How Exceed chooses which form prints — for forms
   specifically, what decides which one a user gets

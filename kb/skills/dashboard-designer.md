@@ -1,6 +1,6 @@
 # Dashboard Designer
 
-Build Nama BI dashboards that work the first time they are opened: the right widget type, SQL that the
+Build Exceed BI dashboards that work the first time they are opened: the right widget type, SQL that the
 cross filters can reach, a chart configuration the server can fill, and a layout that does not squash tables.
 
 ---
@@ -81,7 +81,7 @@ Start from a §12 pattern in the technical reference and change only what the re
    never a code or name column.
 4. **Committed documents only.** Detail lines carry no status column. Join the header and add
    `h.commitedBefore = 1`. The other table conventions (names, amounts, quantities) are in
-   `kb/docs/platform/reports/querying-nama-tables.md`.
+   `kb/docs/platform/reports/querying-tables.md`.
 5. **Top N:** `SELECT TOP 10 … ORDER BY <measure> DESC`. Without `ORDER BY` the order is undefined.
 6. **`{name}` is a widget parameter** — a line of the widget's inputs grid. A `{name}` that is not one of them is
    bound to NULL and the condition silently matches nothing. Never put `{` or `}` inside `sqlLeftHandSide`: they

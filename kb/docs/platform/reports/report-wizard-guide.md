@@ -5,7 +5,7 @@ menu: Administration → Reports → Report Wizard
 
 # Report Wizard Guide
 
-Nama ERP provides an easy and effective way to create professional reports quickly using the Report Wizard tool.
+Exceed ERP provides an easy and effective way to create professional reports quickly using the Report Wizard tool.
 
 This tool lets you build reports by selecting the main table, then choosing the required fields and adding filters in a simple, fast manner — as will be explained in detail through the examples below.
 
@@ -703,7 +703,7 @@ Refusals raised when you save a Report Wizard record.
 | *Used As Default Value To Parameter Number value can not be greater than {0}* — «قيمة يستعمل كقيمة افتراضية للمدخل رقم لا يمكن أن تكون أكبر من {0}» | A sort field is marked as the default for a sort question the report never asks, because its number is above the sort parameters count. | Use a number within the count, or raise the count. |
 | *Used As Default Value To Parameter Number value is repeated at line number {0}* — «قيمة يستعمل كقيمة افتراضية للمدخل رقم مكررة في السطر {0}» | Two sort fields claim to be the default for the same sort question. | Leave one default per sort question. |
 | *The parameter group {0} is repeated in lines {1} and {2}* — «مجموعة المدخلات {0} مكررة في السطرين {1} و {2}» | Two rows of the **Parameter Groups** grid carry the same name, so a parameter row naming it could belong to either. | Rename one of the two sections, or merge them into one row. |
-| *The parameter group name {0} is already used as a parameter name* — «اسم مجموعة المدخلات {0} مستخدم بالفعل كاسم مدخل» | A section's name is the same as the name of one of the report's parameters — a field, a generated name such as `customer_Equals`, or one of the parameters Nama fills in by itself. Each section becomes a parameter of its own in the report, so the two names would clash. The same message can also appear when the report is generated, for the few names the wizard only creates at that point. | Give the section a name that cannot be mistaken for a parameter, for example with a `grp` prefix. |
+| *The parameter group name {0} is already used as a parameter name* — «اسم مجموعة المدخلات {0} مستخدم بالفعل كاسم مدخل» | A section's name is the same as the name of one of the report's parameters — a field, a generated name such as `customer_Equals`, or one of the parameters Exceed fills in by itself. Each section becomes a parameter of its own in the report, so the two names would clash. The same message can also appear when the report is generated, for the few names the wizard only creates at that point. | Give the section a name that cannot be mistaken for a parameter, for example with a `grp` prefix. |
 | *The parameter group {0} is not defined in the parameter groups grid* — «مجموعة المدخلات {0} غير معرفة في جدول مجموعات المدخلات» | A row of the **Parameters** grid names a section in its **Parameter Group** column that has no row in the **Parameter Groups** grid — usually a typo. | Correct the name on the parameter row, or add the section to the **Parameter Groups** grid. |
 
 The messages about the **Summary Cards** grid are listed under

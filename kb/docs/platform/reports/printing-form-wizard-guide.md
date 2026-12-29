@@ -10,7 +10,7 @@ company's own header, its own column order, its own totals, in the language its 
 Traditionally that meant handing the job to someone who could draw a Jasper report file, and waiting.
 
 The Printing Form Wizard is the alternative. You describe the printed page as a list of fields —
-these four boxes at the top, these four columns down the middle, total this one — and Nama builds the
+these four boxes at the top, these four columns down the middle, total this one — and Exceed builds the
 printable form for you. No design tool, no file to upload, no developer.
 
 ::: info Where to find it
@@ -116,7 +116,7 @@ That tick is the only thing that produces it.
 ### 6. Save, then print
 
 Press **Save**, then open a real document of the matching type and press **Print**. The form comes
-out — with no picker, no menu and no choice offered, because Nama resolves exactly one form for that
+out — with no picker, no menu and no choice offered, because Exceed resolves exactly one form for that
 document and runs it.
 
 ::: tip Nothing to preview
@@ -193,7 +193,7 @@ Everything else about *which* form a given user gets — restricting it to one d
 term, one group of users, or documents matching particular criteria — is set on the **generated
 report definition**, not here. Open the form the wizard produced and set it there.
 
-How Nama chooses which form prints covers that decision
+How Exceed chooses which form prints covers that decision
 in full, and is the page to read when the wrong form is coming out.
 
 ## Building a form from the screen you are looking at
@@ -202,7 +202,7 @@ Everything above builds a form from nothing. Most of the time you do not need to
 want already exists on screen — somebody has already decided which fields matter on that invoice, in
 what order, grouped how, with which grid columns showing. That arrangement *is* the design.
 
-So Nama will read it. From any edit or list screen, the **More** menu offers **Create Printing Form
+So Exceed will read it. From any edit or list screen, the **More** menu offers **Create Printing Form
 From This Screen**, and what comes back is a wizard record already describing the screen in front of
 you. Save it and you have a printable form.
 
@@ -262,7 +262,7 @@ printing form and print with it, press here*; pressing it builds a form (asking 
 screen with several tabs) and prints with it.
 
 When a user who may create printing forms presses **Print As**, or **Print** without the right to print
-the screen, on an edit screen that has no form, Nama offers to build one there and then. A dialog titled
+the screen, on an edit screen that has no form, Exceed offers to build one there and then. A dialog titled
 **No Printing Form For This Screen** asks:
 
 > This screen has no printing form. Create one from the screen and print it?
@@ -272,7 +272,7 @@ buttons are **All Pages In One Form**, **Current Page Only** and **Every Page In
 choices as the table above. **Main Page Only** is not offered here because a main-page form prints only
 from the first tab, and on the first tab it is the same as **Current Page Only**.
 
-Pick one and Nama builds the form, prints the document you were looking at, and confirms with:
+Pick one and Exceed builds the form, prints the document you were looking at, and confirms with:
 
 > A printing form was created from this screen. You can change it from the Printing Form Wizard.
 
@@ -283,7 +283,7 @@ Three things are different from the **More** menu route:
 - **The form is open to every company and branch.** It is meant as the screen's default form, so it is not
   tied to the company or branch you are logged into.
 - **It never overwrites a form.** If this screen already has a form built from it, Print found nothing
-  only because that form does not apply to this record. Nama leaves it untouched and says:
+  only because that form does not apply to this record. Exceed leaves it untouched and says:
 
   > Printing form {0} already exists but does not apply to this record. Check its page, book, term, company and branch settings
 
@@ -329,7 +329,7 @@ is chosen.
 
 ## See also
 
-- How Nama chooses which form prints — the resolution
+- How Exceed chooses which form prints — the resolution
   rules, and what stops a form printing
 - Report Wizard Guide (`kb/docs/platform/reports/report-wizard-guide.md`) — the sibling tool, for reports rather
   than printed documents

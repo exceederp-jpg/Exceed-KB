@@ -1,4 +1,4 @@
-# Querying Nama Tables with SQL
+# Querying Exceed Tables with SQL
 
 Each rule below exists because skipping it gives a query that runs without error and returns the wrong number. That is the worst kind of mistake, because nobody notices.
 

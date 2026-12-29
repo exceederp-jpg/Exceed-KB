@@ -1,4 +1,4 @@
-# Nama report designs for hand-written reports
+# Exceed report designs for hand-written reports
 
 Wizard reports already have three designs, chosen when the report runs:
 
@@ -199,7 +199,7 @@ At the bottom of the page footer (and of the last page footer if the report has 
 </textField>
 ```
 
-`NamaRep.poweredBy()` prints "Powered by" and the application name of the running brand (Nama ERP, Exceed ERP, ...);
+`NamaRep.poweredBy()` prints "Powered by" and the application name of the running brand (Exceed ERP, Exceed ERP, ...);
 the link opens the brand's website. If the report had no page footer, adding one takes space from every page.
 
 ## Printing forms
@@ -210,7 +210,7 @@ Forms use the same markers. Differences:
   Print design is saved in the browser, not on the user, so another computer can print with another design.
 - Theme and Modern print in ink-friendly colors on forms: a light tint of the color for the header and totals, white
   rows, dark text, and the color kept only for the lines. Classic is untouched.
-- Forms and lists printed from the old (GWT) interface use Nama blue, like any run without a screen theme.
+- Forms and lists printed from the old (GWT) interface use Exceed blue, like any run without a screen theme.
 - Grid subreports of a form: opt in the form and the grid file, as in Step 3.
 - A form or list must keep exactly one question, the printed record. When the Report Definition is saved, the
   **Report Design** and **Hide Summary Cards** questions the compiler adds are removed from forms and lists
@@ -241,7 +241,7 @@ Use only the element properties above (`nama-design-role`, `nama-design-lines`, 
 1. Save the report on the Report Definition screen (the save is where the compiler runs; errors show here).
 2. Run it in **Classic**: it must look exactly like before. If not, a marker was put on the wrong element.
 3. Run it in **Theme colors** and **Modern**, in English and Arabic (the Arabic copy is mirrored automatically). Run it
-   from the new (Vue) interface; the old one always shows Nama blue.
+   from the new (Vue) interface; the old one always shows Exceed blue.
 4. Switch to a dark theme and to a very pale one, and rerun with F5 each time: the header text must stay readable.
 5. If it has cards: run every design with and without **Hide Summary Cards**; with it ticked there must be no empty gap.
 6. If it is a form: print a document from its screen with each Print design.

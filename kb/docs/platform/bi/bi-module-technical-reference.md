@@ -2,14 +2,14 @@
 entities: [DashBoardWidget, BICrossFilter, DashBoard, DashBoardWidgetWizard, BIPeriodComparisonConfig]
 ---
 
-# Nama ERP BI Module — Technical Reference
+# Exceed ERP BI Module — Technical Reference
 
-This document is the authoritative technical reference for the Nama ERP BI (Business Intelligence) module's JSON structures. It is written primarily for AI assistants and developers who need to create SQL queries, chart configurations, cross-filter bindings, drill-down mappings, and bulk import files that work out-of-the-box when pasted into Nama ERP.
+This document is the authoritative technical reference for the Exceed ERP BI (Business Intelligence) module's JSON structures. It is written primarily for AI assistants and developers who need to create SQL queries, chart configurations, cross-filter bindings, drill-down mappings, and bulk import files that work out-of-the-box when pasted into Exceed ERP.
 
-The BI module uses [Apache ECharts](https://echarts.apache.org/) for chart rendering. AI tools already understand standard ECharts options — this document focuses exclusively on **Nama ERP's extensions** on top of ECharts: the `chartConfigJSON` structure, `$DATA` placeholder system, `/*AND-FILTERS*/` SQL injection, cross-filter bindings, drill-down mappings, and the bulk import format.
+The BI module uses [Apache ECharts](https://echarts.apache.org/) for chart rendering. AI tools already understand standard ECharts options — this document focuses exclusively on **Exceed ERP's extensions** on top of ECharts: the `chartConfigJSON` structure, `$DATA` placeholder system, `/*AND-FILTERS*/` SQL injection, cross-filter bindings, drill-down mappings, and the bulk import format.
 
 ::: tip Schema Discovery
-The Nama ERP data model is in `kb/data-model/`. AI tools and developers can use this site to discover entity schemas — table names, column names, data types, join columns, foreign keys, and property paths. This is essential for writing correct SQL queries in widget data sources and for knowing which `fieldId` paths to use in wizard definitions.
+The Exceed ERP data model is in `kb/data-model/`. AI tools and developers can use this site to discover entity schemas — table names, column names, data types, join columns, foreign keys, and property paths. This is essential for writing correct SQL queries in widget data sources and for knowing which `fieldId` paths to use in wizard definitions.
 :::
 
 ::: info Companion files
@@ -80,7 +80,7 @@ See Section 13 for the full list of wizard-mode key pairs, cross-filter / drill-
 
 Each widget has a `dataSource` field containing a SQL query (T-SQL for SQL Server). The query **must** include the literal placeholder `/*AND-FILTERS*/` in its WHERE clause. The server replaces this with the active cross-filter conditions at runtime. Because the placeholder is a SQL comment, the query is also valid when run directly in SQL Server Management Studio without any modifications.
 
-The general rules for SQL against Nama tables (count only documents with `commitedBefore = 1`, join lines to their header for the status, `name1` Arabic and `name2` English, amounts from `LedgerTransLine`, quantities from `QtyTransLine`) are on Querying Nama Tables with SQL (`kb/docs/platform/reports/querying-nama-tables.md`). Every widget query needs them too.
+The general rules for SQL against Exceed tables (count only documents with `commitedBefore = 1`, join lines to their header for the status, `name1` Arabic and `name2` English, amounts from `LedgerTransLine`, quantities from `QtyTransLine`) are on Querying Exceed Tables with SQL (`kb/docs/platform/reports/querying-tables.md`). Every widget query needs them too.
 
 ::: tip Reusing complex SQL across widgets
 If the same `UNION` / multi-join / hand-rolled SELECT keeps showing up across several SQL-mode widgets, consider promoting it to a **Virtual Entity** instead. A Virtual Entity wraps the SELECT in a SQL Server view and registers it as a first-class entity, so it becomes pickable from the wizard's main-table picker (`tableType = "VirtualEntity"`) — and from there, every wizard-mode convenience (auto-joins on reference fields, dimension drill-by, auto-inferred cross-filter columns) works against it as if it were a real table. See the Virtual Entity Guide (`kb/docs/platform/automation-and-rules/virtual-entity-guide.md`).
@@ -1176,7 +1176,7 @@ The two content keys are independent of the frame styles, which apply to both la
 
 ## 10. Bulk Import JSON Format
 
-Nama ERP supports importing a complete dashboard setup (cross-filters, widgets, wizards, and dashboard layout) from a single JSON file. This is the fastest way to create a full dashboard with multiple interconnected charts.
+Exceed ERP supports importing a complete dashboard setup (cross-filters, widgets, wizards, and dashboard layout) from a single JSON file. This is the fastest way to create a full dashboard with multiple interconnected charts.
 
 ::: warning Saving through `ImportRecord`? Send `chartConfigJSON` as a string
 Every example in this reference writes `chartConfigJSON` as a nested JSON object. That form works

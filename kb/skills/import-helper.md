@@ -1,6 +1,6 @@
 # Import Helper
 
-Get records into Nama through the importer, and prove they arrived. "Import finished successfully" only means
+Get records into Exceed through the importer, and prove they arrived. "Import finished successfully" only means
 that no record was refused. Always read the records back (Step 5).
 
 ---
@@ -9,7 +9,7 @@ that no record was refused. Always read the records back (Step 5).
 
 | Situation | Use |
 |---|---|
-| A Nama MCP server is connected with `<prefix>GetImportSchema` / `<prefix>ImportRecord` | **ImportRecord**. Each record goes through the same save as the screen, so all validations apply |
+| An Exceed MCP server is connected with `<prefix>GetImportSchema` / `<prefix>ImportRecord` | **ImportRecord**. Each record goes through the same save as the screen, so all validations apply |
 | No MCP, and a person will fill or check the data | An **Excel** file the user loads with **More → Import Records** on the list screen |
 | No MCP, and a script or another system produces the data | A **JSON** file loaded the same way |
 | One record handed over as a JSON snippet | **More → Import Into Current Record** on an open record (press **Ctrl + Alt + X** first). It fills the screen and saves nothing |

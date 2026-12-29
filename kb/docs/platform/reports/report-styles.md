@@ -25,7 +25,7 @@ A Report Style is read by exactly two things: the **Report Wizard** and the **Pr
 Those wizards assemble the report layout themselves, field by field, from what you entered on their
 detail lines — and while they do that they look up the style you attached to each line and apply it.
 
-Anything else ignores the record completely. A report whose layout was designed outside Nama and
+Anything else ignores the record completely. A report whose layout was designed outside Exceed and
 uploaded to a Report Definition carries its own formatting inside the uploaded file, and the system
 never consults Report Styles when it runs one. So if you create a style called `Header Blue` and
 expect your existing hand-designed invoice to turn blue, nothing will happen — not because the style
@@ -39,7 +39,7 @@ are editing, that report cannot use styles at all.
 :::
 
 That restriction sounds narrow, but the feature is genuinely used where it applies. Across the
-customer configurations Nama keeps on file, **26 of roughly 150 printing forms** reference report
+customer configurations Exceed keeps on file, **26 of roughly 150 printing forms** reference report
 styles by code. Sites that use them tend to build a small family and reuse it everywhere — a `T01`,
 `T02`, `T03` set with dark variants alongside, or a pair of receipt styles, one for header fields and
 one for detail fields.

@@ -4,7 +4,7 @@ entities: [DashBoardWidget, DashBoard, DashBoardGroup, BICrossFilter, DashBoardW
 
 # BI Module — Dashboards & Analytics
 
-Nama ERP's BI module lets you build interactive dashboards that turn your live ERP data into charts, gauges, tables, and more. Charts talk to each other through cross-filters, drill-down popups, and direct links — so your dashboards aren't just static pictures, they're exploration tools your team can click through to find answers.
+Exceed ERP's BI module lets you build interactive dashboards that turn your live ERP data into charts, gauges, tables, and more. Charts talk to each other through cross-filters, drill-down popups, and direct links — so your dashboards aren't just static pictures, they're exploration tools your team can click through to find answers.
 
 This guide walks you through everything the BI module can do, from the chart designer to advanced interactions like drill-down and cross-filtering. If you're looking for the JSON structures, SQL patterns, and import formats needed to build dashboards programmatically, see the Technical Reference (`kb/docs/platform/bi/bi-module-technical-reference.md`).
 
@@ -12,7 +12,7 @@ This guide walks you through everything the BI module can do, from the chart des
 
 ## What You Get
 
-A typical BI setup in Nama ERP looks like this:
+A typical BI setup in Exceed ERP looks like this:
 
 - **Dashboards** — grid layouts that hold multiple widgets side-by-side
 - **Widgets** — individual charts, tables, or cards that each pull data from a SQL query
@@ -133,7 +133,7 @@ Visual customization without touching JSON.
 The controls sit in collapsible sections:
 
 - **Title & subtitle** — show/hide, text, position
-- **Color palette** — six built-in palettes (default, warm, cool, pastel, monochrome, Nama brand), plus a custom color picker for individual series
+- **Color palette** — six built-in palettes (default, warm, cool, pastel, monochrome, Exceed brand), plus a custom color picker for individual series
 - **Decal patterns** — hatching/patterns for accessibility and black-and-white printing
 - **Legend** — show/hide, position (top/bottom/left/right), orientation
 - **Tooltip** — show/hide, trigger mode (axis shows all series at once, item shows one data point)
@@ -639,7 +639,7 @@ You write a standard T-SQL SELECT query with the `/*AND-FILTERS*/` placeholder i
 
 ### Wizard Data Source
 
-Instead of writing SQL, you define a data source using Nama ERP field IDs (property paths like `customer.customerCategory` or `price.netValue`). The system generates the SQL automatically. Wizard fields are marked as either **Dimension** (group-by / category) or **Measure** (aggregated by its **SQL Aggregation Type**: Sum, Count, Avg, Min, Max or Distinct Count).
+Instead of writing SQL, you define a data source using Exceed ERP field IDs (property paths like `customer.customerCategory` or `price.netValue`). The system generates the SQL automatically. Wizard fields are marked as either **Dimension** (group-by / category) or **Measure** (aggregated by its **SQL Aggregation Type**: Sum, Count, Avg, Min, Max or Distinct Count).
 
 Wizard data sources unlock several designer and runtime conveniences that raw-SQL widgets don't get:
 

@@ -18,7 +18,7 @@ The design changes how the report looks: colours, lines, the banner and the card
 
 ### Theme Colors follows the screen
 
-**Theme Colors** takes its colour from the theme the user is working in at the moment the report runs. A user on the **Pink** theme gets a pink report, and a user on the default theme gets Nama blue:
+**Theme Colors** takes its colour from the theme the user is working in at the moment the report runs. A user on the **Pink** theme gets a pink report, and a user on the default theme gets Exceed blue:
 
 A few details are worth knowing:
 
@@ -112,7 +112,7 @@ A card is read before the table, so a wrong number on it misleads more than a wr
 
 ## The "Powered by" line
 
-Every report built with the Report Wizard and every form built with the Printing Form Wizard ends each page with a small grey line at the bottom right: **Powered by** followed by the application name, for example *Powered by Nama ERP 7*. On a branded installation it shows that brand's name. The line is a link: clicking it in a PDF or on screen opens the application's website.
+Every report built with the Report Wizard and every form built with the Printing Form Wizard ends each page with a small grey line at the bottom right: **Powered by** followed by the application name, for example *Powered by Exceed ERP 7*. On a branded installation it shows that brand's name. The line is a link: clicking it in a PDF or on screen opens the application's website.
 
 It prints in every design, Classic included, and in English on Arabic reports too. The wizard adds it on its own; there is no setting to remove it yet. A hand-written report can show the same line with the two `NamaRep` calls in [Hand-written reports and forms](#Hand-written-reports-and-forms).
 

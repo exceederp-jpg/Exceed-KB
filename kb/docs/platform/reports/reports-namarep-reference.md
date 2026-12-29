@@ -4,7 +4,7 @@ entities: [ReportDefinition]
 
 # NamaRep Expression Reference
 
-Inside a report, anywhere JasperReports accepts an expression — a text field, a variable, a parameter default, a print-when condition — you can call `NamaRep`. It is the bridge between the layout and the rest of Nama ERP: it translates, formats dates and numbers, looks prices up, builds links back into the system, and applies the security rules a raw SQL query would otherwise ignore.
+Inside a report, anywhere JasperReports accepts an expression — a text field, a variable, a parameter default, a print-when condition — you can call `NamaRep`. It is the bridge between the layout and the rest of Exceed ERP: it translates, formats dates and numbers, looks prices up, builds links back into the system, and applies the security rules a raw SQL query would otherwise ignore.
 
 This page is a catalogue, organised so you can find a call and copy it. For how reports are built, deployed and parameterised, see the Jasper Reports Complete Guide (`kb/docs/platform/reports/reports-guide.md`).
 
@@ -141,7 +141,7 @@ NamaRep.tafqeetFrench(currencyCode, amount)
 
 ### Group exchange rates
 
-A report that shows amounts from companies on different currencies needs one rate to bring them together. `findCurrencyExchangeRate` reads it from the group rate table that Nama keeps up to date from the Exchange Rate screen (see Currencies and exchange rates). Multiply an amount in the second currency by the result to get it in the first:
+A report that shows amounts from companies on different currencies needs one rate to bring them together. `findCurrencyExchangeRate` reads it from the group rate table that Exceed keeps up to date from the Exchange Rate screen (see Currencies and exchange rates). Multiply an amount in the second currency by the result to get it in the first:
 
 ```groovy
 NamaRep.findCurrencyExchangeRate("USD", "EGP")                     // closing rate today
@@ -417,7 +417,7 @@ Build the conditions visually on the Criteria Definition screen, then use **Conv
 
 ### The application's own website
 
-`NamaRep.poweredBy()` returns **Powered by** followed by the application name of the installation, such as *Powered by Nama ERP 7*; a branded installation gets its own brand name. `NamaRep.appUrl()` returns that brand's website. Together they make the small line that every wizard report and form prints at the foot of each page (see Report Designs (`kb/docs/platform/reports/report-designs.md`)). To add the same line to a hand-written report, put this at the bottom of the page footer, and of the last page footer if the report has one:
+`NamaRep.poweredBy()` returns **Powered by** followed by the application name of the installation, such as *Powered by Exceed ERP 7*; a branded installation gets its own brand name. `NamaRep.appUrl()` returns that brand's website. Together they make the small line that every wizard report and form prints at the foot of each page (see Report Designs (`kb/docs/platform/reports/report-designs.md`)). To add the same line to a hand-written report, put this at the bottom of the page footer, and of the last page footer if the report has one:
 
 ```xml
 <textField hyperlinkType="Reference" hyperlinkTarget="Blank">
@@ -622,7 +622,7 @@ Combines several fields into a single value, for a report group that has to brea
 
 ## Built-in system parameters
 
-The system fills the parameters below at run time — no query and no configuration needed — but the report still has to declare each one it uses. Add it as a parameter with the name spelled exactly as listed and the right type — `java.lang.Object` is safe for every one of them, and the shipped reports also use `java.lang.String` for the text ones — then reference it with `$P{name}`: `$P{loginLegalEntityName1}` for the company name in the page header, or `$P{loginLegalEntityId}` to price a row against the company the user is logged into. Nama recognises these names and never prompts the user for them, so a declared system parameter costs nothing on screen — but a report that references a parameter it has not declared fails to compile.
+The system fills the parameters below at run time — no query and no configuration needed — but the report still has to declare each one it uses. Add it as a parameter with the name spelled exactly as listed and the right type — `java.lang.Object` is safe for every one of them, and the shipped reports also use `java.lang.String` for the text ones — then reference it with `$P{name}`: `$P{loginLegalEntityName1}` for the company name in the page header, or `$P{loginLegalEntityId}` to price a row against the company the user is logged into. Exceed recognises these names and never prompts the user for them, so a declared system parameter costs nothing on screen — but a report that references a parameter it has not declared fails to compile.
 
 ::: details The full list of system parameters
 ### User and login
@@ -668,7 +668,7 @@ The system fills the parameters below at run time — no query and no configurat
 - `notAllowedEntities`, `notAllowedDocuments`, `notAllowedFiles`
 - `accessibleLegalEntityIds`, `accessibleSectorIds`, `accessibleBranchIds`
 - `accessibleDepartmentIds`, `accessibleAnalysisSetIds`
-- `legalEntityNotUsedInSecurity`, `sectorNotUsedInSecurity`, `branchNotUsedInSecurity`, `departmentNotUsedInSecurity`, `analysisSetNotUsedInSecurity`: `1` when the login sees the records of every value of the dimension, as in Nama's own lists: the dimension is not used in security, or the user logged in with none of it or with a public one. Use each with its list: `($P{branchNotUsedInSecurity} = 1 or $X{IN, i.branch_id, accessibleBranchIds})`. Compare the column that holds the same dimension as the list
+- `legalEntityNotUsedInSecurity`, `sectorNotUsedInSecurity`, `branchNotUsedInSecurity`, `departmentNotUsedInSecurity`, `analysisSetNotUsedInSecurity`: `1` when the login sees the records of every value of the dimension, as in Exceed's own lists: the dimension is not used in security, or the user logged in with none of it or with a public one. Use each with its list: `($P{branchNotUsedInSecurity} = 1 or $X{IN, i.branch_id, accessibleBranchIds})`. Compare the column that holds the same dimension as the list
 
 ### Everything else
 
