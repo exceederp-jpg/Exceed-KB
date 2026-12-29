@@ -533,6 +533,14 @@
    "type" : "Text"
   },
   {
+   "id" : "translationContext",
+   "column" : "translationContext_id",
+   "ar" : "مميز الترجمة",
+   "en" : "Translation Context",
+   "type" : "Reference",
+   "refTo" : "TranslationContext"
+  },
+  {
    "id" : "updateCapability",
    "column" : "updateCapability_id",
    "ar" : "صلاحية التعديل",

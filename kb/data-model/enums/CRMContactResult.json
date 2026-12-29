@@ -1,0 +1,15 @@
+{
+ "enum" : "CRMContactResult",
+ "values" : [
+  {
+   "id" : "Responded",
+   "ar" : "رد العميل",
+   "en" : "Responded"
+  },
+  {
+   "id" : "NoAnswer",
+   "ar" : "لم يتم الرد",
+   "en" : "No Answer"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "SalesCostType",
+ "values" : [
+  {
+   "id" : "Actual",
+   "ar" : "فعلية",
+   "en" : "Actual"
+  },
+  {
+   "id" : "Estimated",
+   "ar" : "متوقعة",
+   "en" : "Estimated"
+  }
+ ]
+}

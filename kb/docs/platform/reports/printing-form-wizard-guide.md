@@ -171,7 +171,10 @@ detail rows and summary.
 Two things there are worth knowing about. **What To Do When No Data** decides what a form does when
 the document has nothing to print — a blank page, or nothing at all. And the **Header Components**
 grid is the six-row furniture from step 1, which is where you go to remove the logo, move the page
-number, or drop the legal entity name from the top of the page.
+number, or drop the legal entity name from the top of the page. Each row's **Evaluation Time**
+`headerComponents.evaluationTime` (Now, Report, Page, Column, Group, Band, Master, Auto) sets when the
+value is filled in. Empty means Now, except the "from N" half of the page number, which defaults to
+Report so it shows the total page count. The Report Wizard's Header Components grid has the same column.
 
 ## Deciding when a form is used
 

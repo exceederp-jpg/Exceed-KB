@@ -677,6 +677,8 @@
     " ref8EntityType",
     " ref8Id"
    ],
+   "ar" : "مرجع 8",
+   "en" : "Reference 8",
    "type" : "Genericreference"
   },
   {

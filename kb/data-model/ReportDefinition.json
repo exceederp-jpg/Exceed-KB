@@ -296,6 +296,13 @@
    "type" : "Text"
   },
   {
+   "id" : "directPrint",
+   "column" : "directPrint",
+   "ar" : "طباعة مباشرة (باستخدام خادم الطباعة)",
+   "en" : "Direct Print (Using Print Server)",
+   "type" : "Boolean"
+  },
+  {
    "id" : "doNotMirrorInArabic",
    "column" : "doNotMirrorInArabic",
    "ar" : "عدم عمل دوران لمحتويات التقرير في اللغة العربية",

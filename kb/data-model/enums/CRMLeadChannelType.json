@@ -1,0 +1,15 @@
+{
+ "enum" : "CRMLeadChannelType",
+ "values" : [
+  {
+   "id" : "Enquiry",
+   "ar" : "استفسار",
+   "en" : "Enquiry"
+  },
+  {
+   "id" : "Call",
+   "ar" : "مكالمة",
+   "en" : "Call"
+  }
+ ]
+}

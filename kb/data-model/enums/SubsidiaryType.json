@@ -415,6 +415,11 @@
    "id" : "ContractingAdvisory",
    "ar" : "استشاري",
    "en" : "Advisory"
+  },
+  {
+   "id" : "HRCandidate",
+   "ar" : "متقدم للعمل",
+   "en" : "Candidate"
   }
  ]
 }

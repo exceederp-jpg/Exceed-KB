@@ -8,12 +8,27 @@
  "enPlural" : " CRM Lead",
  "fields" : [
   {
+   "id" : "actionDueOn",
+   "column" : "actionDueOn",
+   "ar" : "آخر موعد لاتخاذ إجراء",
+   "en" : "Action Due",
+   "type" : "DateAndTime"
+  },
+  {
    "id" : "activityType",
    "column" : "activityType_id",
    "ar" : "نوع النشاط للفرع",
    "en" : "Activity Type",
    "type" : "Reference",
    "refTo" : "CRMActivityType"
+  },
+  {
+   "id" : "affordabilityGrade",
+   "column" : "affordabilityGrade",
+   "ar" : "تصنيف القدرة الشرائية",
+   "en" : "Affordability Grade",
+   "type" : "Enum",
+   "enum" : "CRMLeadAffordability"
   },
   {
    "id" : "altCode",
@@ -41,6 +56,14 @@
    "ar" : "المساحة",
    "en" : "Area",
    "type" : "Text"
+  },
+  {
+   "id" : "assignmentRule",
+   "column" : "assignmentRule_id",
+   "ar" : "قاعدة التوزيع",
+   "en" : "Assignment Rule",
+   "type" : "Reference",
+   "refTo" : "CRMLeadAssignmentRule"
   },
   {
    "id" : "attachment",
@@ -89,6 +112,13 @@
    "en" : "Attachment 5",
    "type" : "Binary",
    "refTo" : "LargeData"
+  },
+  {
+   "id" : "autoTransferCount",
+   "column" : "autoTransferCount",
+   "ar" : "عدد مرات النقل التلقائي",
+   "en" : "Automatic Transfers",
+   "type" : "Integer"
   },
   {
    "id" : "branch",
@@ -140,6 +170,36 @@
    "ar" : "تم الحفظ مسبقا",
    "en" : "Committed Before",
    "type" : "Boolean"
+  },
+  {
+   "id" : "contactAttemptsCount",
+   "column" : "contactAttemptsCount",
+   "ar" : "عدد المحاولات المحسوبة",
+   "en" : "Counted Attempts",
+   "type" : "Integer"
+  },
+  {
+   "id" : "contactChannel",
+   "column" : "contactChannel",
+   "ar" : "وسيلة التواصل",
+   "en" : "Contact Channel",
+   "type" : "Enum",
+   "enum" : "CRMContactChannel"
+  },
+  {
+   "id" : "contactRemarks",
+   "column" : "contactRemarks",
+   "ar" : "ملاحظات التواصل",
+   "en" : "Contact Remarks",
+   "type" : "BigText"
+  },
+  {
+   "id" : "contactResult",
+   "column" : "contactResult",
+   "ar" : "نتيجة التواصل",
+   "en" : "Contact Result",
+   "type" : "Enum",
+   "enum" : "CRMContactResult"
   },
   {
    "id" : "contactsGroup",
@@ -207,6 +267,13 @@
    "ar" : "تصنيف العميل",
    "en" : "Customer Classification",
    "type" : "Text"
+  },
+  {
+   "id" : "customerResponded",
+   "column" : "customerResponded",
+   "ar" : "رد العميل",
+   "en" : "Customer Responded",
+   "type" : "Boolean"
   },
   {
    "id" : "date1",
@@ -308,6 +375,13 @@
    "enum" : "DocumentFileStatus"
   },
   {
+   "id" : "downPayment",
+   "column" : "downPayment",
+   "ar" : "الدفعة المقدمة",
+   "en" : "Down Payment",
+   "type" : "Decimal"
+  },
+  {
    "id" : "draftCreated",
    "column" : "draftCreated",
    "ar" : "تم إنشاء مسودة",
@@ -328,6 +402,13 @@
    "refTo" : "NaMaUser"
   },
   {
+   "id" : "enteredStageOn",
+   "column" : "enteredStageOn",
+   "ar" : "وقت دخول المرحلة",
+   "en" : "Entered Stage On",
+   "type" : "DateAndTime"
+  },
+  {
    "id" : "entitySystemEntryId",
    "column" : "entitySystemEntry_id",
    "type" : "ID"
@@ -338,6 +419,13 @@
    "ar" : "النوع",
    "en" : "Entity Type",
    "type" : "EntityType"
+  },
+  {
+   "id" : "financeMonths",
+   "column" : "financeMonths",
+   "ar" : "عدد أشهر التمويل",
+   "en" : "Finance Months",
+   "type" : "Integer"
   },
   {
    "id" : "firstAuthor",
@@ -588,6 +676,13 @@
    "type" : "Integer"
   },
   {
+   "id" : "lastContactAttemptOn",
+   "column" : "lastContactAttemptOn",
+   "ar" : "آخر محاولة تواصل",
+   "en" : "Last Contact Attempt",
+   "type" : "DateAndTime"
+  },
+  {
    "id" : "lastModifyTransactionId",
    "column" : "LastModifyTransactionId",
    "type" : "Text"
@@ -631,6 +726,14 @@
    "enum" : "LeadSource"
   },
   {
+   "id" : "leadStage",
+   "column" : "leadStage_id",
+   "ar" : "مرحلة العميل المرتقب",
+   "en" : "Lead Stage",
+   "type" : "Reference",
+   "refTo" : "CRMLeadStage"
+  },
+  {
    "id" : "leadType",
    "column" : "leadType",
    "ar" : "نوع العميل المرتقب",
@@ -663,10 +766,29 @@
    "refTo" : "LargeData"
   },
   {
+   "id" : "mainProduct",
+   "columns" : [
+    "mainProductActualCode",
+    " mainProductCode",
+    " mainProductEntityType",
+    " mainProductId"
+   ],
+   "ar" : "المنتج الرئيسي",
+   "en" : "Main Product",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "maxAffordablePrice",
+   "column" : "maxAffordablePrice",
+   "ar" : "أعلى سعر يتحمله العميل",
+   "en" : "Highest Affordable Price",
+   "type" : "Decimal"
+  },
+  {
    "id" : "money.amount",
    "column" : "moneyAmount",
-   "ar" : " المبلغ",
-   "en" : " Amount",
+   "ar" : "قيمة الصفقة",
+   "en" : "Deal Value",
    "type" : "Decimal"
   },
   {
@@ -676,6 +798,20 @@
    "en" : "Currency",
    "type" : "Reference",
    "refTo" : "Currency"
+  },
+  {
+   "id" : "monthlyObligations",
+   "column" : "monthlyObligations",
+   "ar" : "الالتزامات الشهرية",
+   "en" : "Monthly Obligations",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "monthlySalary",
+   "column" : "monthlySalary",
+   "ar" : "الراتب الشهري",
+   "en" : "Monthly Salary",
+   "type" : "Decimal"
   },
   {
    "id" : "n1",
@@ -748,9 +884,31 @@
    "type" : "Text"
   },
   {
+   "id" : "nextContactAttemptDate",
+   "column" : "nextContactAttemptDate",
+   "ar" : "موعد المحاولة التالية",
+   "en" : "Next Attempt Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "ownerAssignedOn",
+   "column" : "ownerAssignedOn",
+   "ar" : "وقت الإسناد",
+   "en" : "Assigned On",
+   "type" : "DateAndTime"
+  },
+  {
    "id" : "parentCode",
    "column" : "parentCode",
    "type" : "Text"
+  },
+  {
+   "id" : "paymentType",
+   "column" : "paymentType",
+   "ar" : "طريقة السداد",
+   "en" : "Payment Type",
+   "type" : "Enum",
+   "enum" : "CRMLeadPaymentType"
   },
   {
    "id" : "plannedReCallDate",
@@ -876,6 +1034,27 @@
    "type" : "BigText"
   },
   {
+   "id" : "reminderNotifiedOn",
+   "column" : "reminderNotifiedOn",
+   "ar" : "وقت إرسال التذكير",
+   "en" : "Reminder Sent On",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "reminderOn",
+   "column" : "reminderOn",
+   "ar" : "موعد التذكير",
+   "en" : "Reminder Time",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "reminderReason",
+   "column" : "reminderReason",
+   "ar" : "سبب التذكير",
+   "en" : "Reminder Reason",
+   "type" : "BigText"
+  },
+  {
    "id" : "responsibleEmployee",
    "column" : "responsibleEmployee_id",
    "ar" : "الموظف المسئول",
@@ -940,6 +1119,20 @@
    "id" : "sectorId",
    "column" : "sector_id",
    "type" : "ID"
+  },
+  {
+   "id" : "stageChangeReason",
+   "column" : "stageChangeReason",
+   "ar" : "سبب تغيير المرحلة",
+   "en" : "Stage Change Reason",
+   "type" : "BigText"
+  },
+  {
+   "id" : "stageDueDate",
+   "column" : "stageDueDate",
+   "ar" : "آخر موعد لإنهاء المرحلة",
+   "en" : "Stage Due Date",
+   "type" : "Date"
   },
   {
    "id" : "status",
@@ -1373,6 +1566,13 @@
    "en" : "Products",
    "fields" : [
     {
+     "id" : "products.color",
+     "column" : "color",
+     "ar" : "اللون",
+     "en" : "Color",
+     "type" : "Text"
+    },
+    {
      "id" : "products.competitorCompany",
      "column" : "competitorCompany_id",
      "ar" : "الشركة المنافسة",
@@ -1489,6 +1689,13 @@
      "type" : "Genericreference"
     },
     {
+     "id" : "products.quantity",
+     "column" : "quantity",
+     "ar" : "الكمية",
+     "en" : "Quantity",
+     "type" : "Decimal"
+    },
+    {
      "id" : "products.ref1",
      "columns" : [
       "ref1ActualCode",
@@ -1585,6 +1792,20 @@
      "ar" : "نص 5",
      "en" : "text5",
      "type" : "Text"
+    },
+    {
+     "id" : "products.totalPrice",
+     "column" : "totalPrice",
+     "ar" : "إجمالي السعر",
+     "en" : "  Total",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "products.unitPrice",
+     "column" : "unitPrice",
+     "ar" : "سعر الوحدة",
+     "en" : "Unit Price",
+     "type" : "Decimal"
     }
    ]
   }

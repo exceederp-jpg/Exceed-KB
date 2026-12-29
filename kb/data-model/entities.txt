@@ -204,10 +204,18 @@ CRMComplianSourceLine | table CRMComplianSourceLine | system-tables | CRM Compli
 CRMDevelopmentRequest | table CRMDevelopmentRequest | crm | Development request | طلب تطوير
 CRMFAQ | table CRMFAQ | crm | CRM FAQ | سؤال شائع
 CRMFollowUp | table CRMFollowUp | crm | Follow Up Document | سند متابعة
+CRMIncomingLeadMessage | table CRMIncomingLeadMessage | system-tables | Incoming Lead Message | رسالة واردة لعميل مرتقب
 CRMIndustry | table CRMIndustry | crm | CRM Industry | مجال خيط البيع
 CRMLead | table CRMLead | crm | CRM Lead | خيط بيع
+CRMLeadAssignmentRequest | table CRMLeadAssignmentRequest | crm | Lead Assignment Request | طلب إسناد عميل مرتقب
+CRMLeadAssignmentRule | table CRMLeadAssignmentRule | crm | Lead Assignment Rule | قاعدة توزيع العملاء المرتقبين
+CRMLeadChannel | table CRMLeadChannel | crm | Lead Channel | قناة استقبال العملاء المرتقبين
 CRMLeadClassification | table CRMLeadClassification | crm | Lead Classification | تصنيف العميل المرتقب
+CRMLeadContactAttempt | table CRMLeadContactAttempt | system-tables | CRM Lead Contact Attempt | 
 CRMLeadMovement | table CRMLeadMovement | system-tables | CRM Lead Movement | 
+CRMLeadReminder | table CRMLeadReminder | system-tables | CRM Lead Reminder | 
+CRMLeadStage | table CRMLeadStage | crm | Lead Stage | مرحلة العميل المرتقب
+CRMLeadStageHistory | table CRMLeadStageHistory | system-tables | CRM Lead Stage History | 
 CRMMainCategory | table CRMMainCategory | crm | Main Category | التصنيف الرئيسي
 CRMMarketingPlan | table CRMMarketingPlan | crm | Marketing Plan document | خطة تسويق
 CRMMediator | table CRMMediator | crm | mediator | وسيط
@@ -1724,6 +1732,8 @@ SalarySheetTermLine | table SalarySheetTermLine | system-tables | Salary Sheet T
 SalaryStructure | table SalaryStructure | humanresource-payroll | Salary Structure | هيكل راتب
 SalaryUnBlockDocument | table SalaryUnBlockDocument | humanresource-payroll | Salary Unblock | إلغاء حجب راتب
 SalasaRequestLog | table SalasaRequestLog | system-tables | Salasa Request Log | 
+SalesAddCostSysEntry | table SalesAddCostSysEntry | system-tables | Sales Add Cost Sys Entry | 
+SalesAdditionalCost | table SalesAdditionalCost | supplychain-sales | Sales Additional Cost | تكاليف مبيعات إضافية
 SalesCouponsCodingMethod | table SalesCouponsCodingMethod | supplychain-sales | Sales Coupons Coding Method | طريقة تكويد قسائم البيع
 SalesForecast | table SalesForecast | supplychain-sales | Sales Forecast | موازنة المبيعات
 SalesInvoice | table SalesInvoice | supplychain-sales | Sales Invoice | فاتورة مبيعات
@@ -1906,6 +1916,7 @@ TooltipEntityMapping | table TooltipEntityMapping | system-tables | Tooltip Enti
 TooltipPart | table TooltipPart | system-tables | Tooltip Part | 
 TrainingCourse | table TrainingCourse | humanresource-training | Training Course | دورة تدريبية
 TrainingPlan | table TrainingPlan | humanresource-training | Training Plan | خطة تدريب
+TranslationContext | table TranslationContext | basic | Translation Context | مميز الترجمة
 TranslationOverRider | table TranslationOverRider | basic | Translation Overrider | تغيير ترجمة
 TrasureyBillROIProofDoc | table TrasureyBillROIProofDoc | accounting-investment-documents | Treasury Bill ROI Proof Document | إثبات عائد إذن الخزانة
 TreasuryBill | table TreasuryBill | accounting-investment-documents | Treasury Bill | إذن خزانة

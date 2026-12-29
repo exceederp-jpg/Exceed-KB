@@ -11,7 +11,9 @@
    "id" : "Guest"
   },
   {
-   "id" : "Blocked"
+   "id" : "Blocked",
+   "ar" : "موقوف",
+   "en" : "Blocked"
   }
  ]
 }

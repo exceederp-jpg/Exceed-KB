@@ -175,6 +175,8 @@
   {
    "id" : "b6",
    "column" : "b6",
+   "ar" : "Boolean 6",
+   "en" : "Boolean 6",
    "type" : "Boolean"
   },
   {
@@ -1579,6 +1581,8 @@
     " ref10EntityType",
     " ref10Id"
    ],
+   "ar" : "مرجع 10",
+   "en" : "Reference 10",
    "type" : "Genericreference"
   },
   {
@@ -1661,6 +1665,8 @@
     " ref8EntityType",
     " ref8Id"
    ],
+   "ar" : "مرجع 8",
+   "en" : "Reference 8",
    "type" : "Genericreference"
   },
   {
@@ -1671,6 +1677,8 @@
     " ref9EntityType",
     " ref9Id"
    ],
+   "ar" : "مرجع 9",
+   "en" : "Reference 9",
    "type" : "Genericreference"
   },
   {
@@ -5901,6 +5909,8 @@
     {
      "id" : "remakLines.b6",
      "column" : "b6",
+     "ar" : "Boolean 6",
+     "en" : "Boolean 6",
      "type" : "Boolean"
     },
     {
@@ -6165,6 +6175,8 @@
       " ref10EntityType",
       " ref10Id"
      ],
+     "ar" : "مرجع 10",
+     "en" : "Reference 10",
      "type" : "Genericreference"
     },
     {
@@ -6247,6 +6259,8 @@
       " ref8EntityType",
       " ref8Id"
      ],
+     "ar" : "مرجع 8",
+     "en" : "Reference 8",
      "type" : "Genericreference"
     },
     {
@@ -6257,6 +6271,8 @@
       " ref9EntityType",
       " ref9Id"
      ],
+     "ar" : "مرجع 9",
+     "en" : "Reference 9",
      "type" : "Genericreference"
     }
    ]
