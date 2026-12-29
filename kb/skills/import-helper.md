@@ -139,12 +139,9 @@ loaded again.
 Check every import before telling the user it worked:
 
 1. `<prefix>FindRecords` with a criteria on the codes you imported (dates in criteria are `dd-MM-yyyy`) to
-   confirm the count.
+   confirm the count. Filter a reference field by its code: `customer.code,Equal,10011`. Without `.code` the search
+   returns nothing and gives no error.
 2. `<prefix>GetRecord` on one or two records, with `fields` listing the values you sent. Compare them to the
    source. A value that is missing or different is one of the cases in Step 3.
 3. For a file import, ask the user for the workbook the import returns. Failed rows carry `erorr` in column A
    and the reason in the `@errors` cell.
-
----
-
-## Attachments
