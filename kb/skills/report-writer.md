@@ -228,6 +228,10 @@ properties reference".
 3. To replace the whole design: `<prefix>UpdateReportContent` (report code, complete `jrxml`), stored exactly as
    given.
 4. Both compile first and save nothing that fails to compile, so a refusal leaves the report as it was.
+5. A **new** report: create a Report Definition with `<prefix>ImportRecord` (read `<prefix>GetImportSchema` for
+   `ReportDefinition` first): code, `name1` (Arabic), `name2` (English), `reportType` `UserReport`, and the design
+   text in `reportContent`. Save and commit, not as a draft: the report is compiled only on commit. The first save
+   builds the file from the text.
 
 **Without MCP**, on **Administration → Reports → Report Definition**: upload the `.jrxml` into **Report File**, or
 paste the text into **Report File Content** on the Advanced page and save (**Copy Content To Report** ticks itself

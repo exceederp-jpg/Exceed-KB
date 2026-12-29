@@ -149,7 +149,7 @@ dashboard cannot be a tab of another.
 
 ## Step 7 — Deliver
 
-### Check the figures (only when the dashboard tools are in your tool list)
+### A server is connected (use only the tools in your tool list)
 
 1. **Preview each widget** with `<prefix>PreviewDashboardWidget`, `changes` =
    `{"type":"EChart","dataSource":"select …","chartConfigJSON":"{\"echartOption\":…}"}`. **`chartConfigJSON` is a
@@ -159,12 +159,17 @@ dashboard cannot be a tab of another.
    returned before the chart grouped or cut it; `queries[].runnableSql` can be run as is with
    `<prefix>runReadOnlySqlQuery`. Rows right but chart wrong → fix `dataMapping`; rows wrong → fix the SQL.
    Iterate until the figures are right.
-3. **Check filters and the whole board (saved dashboards):** `<prefix>RunDashboardWidget` with `dashboardCodeOrId` and
+3. **Save** with `<prefix>ImportRecord` (shape from `<prefix>GetImportSchema`), `importMode: "CreateOnly"`, one call
+   per type in dependency order: `BICrossFilter` → `DashBoardWidgetWizard` → `DashBoardWidget` → `DashBoard`. A
+   reference code that matches no record fails that record, so the order matters.
+   - **Stringify `chartConfigJSON`.** Through ImportRecord a nested object is read as a reference and the widget
+     saves without its configuration.
+4. **Check filters and the whole board:** `<prefix>RunDashboardWidget` with `dashboardCodeOrId` and
    `crossFilters` (`{"branchFilter":"01","docDate":"ThisMonth"}`: a record by its code, several values as an array,
    a widget-local filter as `code@widgetCode`, dates `dd-MM-yyyy`), then `<prefix>RunDashboard`. Each widget's
    `appliedCrossFilterCodes` shows which filters reached it.
 
-### Hand over the import file (always)
+### No server connected: hand over the import file
 
 Write one import file keyed `BICrossFilter`, `DashBoardWidgetWizard`, `DashBoardWidget`, `DashBoard` (in that
 order). In a file, `chartConfigJSON` may be a nested object. The user imports it with **Import Records** from the
@@ -179,6 +184,7 @@ More menu of the DashBoard list (technical reference §11 "How to Import"). Expo
 |---|---|
 | Save refused: *…its datasource does not contain the /\*AND-FILTERS\*/ placeholder.* | add `WHERE 1=1 /*AND-FILTERS*/` (Step 3.1) |
 | Widget fails: *Failed to build EChart option from chartConfigJSON* | broken JSON or a key that does not match `dataMapping`; preview it |
+| Widget saved but draws no chart | `chartConfigJSON` was sent as an object through ImportRecord, so it was not stored (Step 7.3) |
 | Widget returns no rows, no error | a `{param}` in the SQL that is not in the inputs grid is bound to NULL; the run answer lists it under `unappliedParameters` |
 | Filter set but figures unchanged | widget has no binding to it, the placeholder is missing from the CTE that reads the table, or the binding is `localScope` |
 | Reference filter returns nothing | `sqlLeftHandSide` points at a code/name column instead of the id |

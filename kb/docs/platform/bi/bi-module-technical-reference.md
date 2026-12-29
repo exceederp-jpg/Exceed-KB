@@ -1178,6 +1178,15 @@ The two content keys are independent of the frame styles, which apply to both la
 
 Nama ERP supports importing a complete dashboard setup (cross-filters, widgets, wizards, and dashboard layout) from a single JSON file. This is the fastest way to create a full dashboard with multiple interconnected charts.
 
+::: warning Saving through `ImportRecord`? Send `chartConfigJSON` as a string
+Every example in this reference writes `chartConfigJSON` as a nested JSON object. That form works
+only in an import **file** loaded with **Import Records** (see [How to Import](#How-to-Import)).
+When an AI assistant saves a widget with the `ImportRecord` tool, `chartConfigJSON` must be a JSON
+**string** — the whole configuration stringified, `"chartConfigJSON":"{\"series\":[…]}"`. A nested
+object sent there is read as a reference to another record, and the widget saves without a usable
+chart configuration.
+:::
+
 ::: tip Sample file
 A working end-to-end example is available: `kb/examples/HR_DASHBOARD_IMPORT.json`. Download it and import via the bulk-import flow described in [How to Import](#How-to-Import) to see cross-filters, widgets, wizards, and the dashboard layout wired together.
 :::
@@ -1252,6 +1261,10 @@ Each entry creates a `DashBoardWidget` entity. Key fields:
 | `enableComparison` | No | Turns period comparison on for this widget — see [10.5](#105-BIPeriodComparisonConfig-Array-Optional). |
 | `mergeComparisonByColumns` | No | CSV of column names that key the merge between baseline and comparison rows. |
 | `comparisonDataMapping` | No | Grid that splits a measure into a current and a previous-period column: `[{"originalColumn": "netValue", "previousPeriodColumn": "prevNetValue"}]`. Previous-period rows move their `netValue` into `prevNetValue`, so a chart can draw both as separate series. See [10.5](#105-BIPeriodComparisonConfig-Array-Optional). |
+
+::: info
+Write `chartConfigJSON` as a **nested JSON object** in import/export files — no escaping, no manual stringification. The system serializes it to the stored JSON string on import and parses it back to an object on export. Older files that still carry `chartConfigJSON` as an escaped string keep importing unchanged. Saving a widget through the AI `ImportRecord` tool is different — see the warning at the top of this section.
+:::
 
 ### 10.3 DashBoardWidgetWizard Array (Optional)
 
