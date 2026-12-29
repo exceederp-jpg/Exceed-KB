@@ -13,7 +13,9 @@ description: Build, fix or restyle an Exceed ERP report or printing form (تقر
 
 ## Delivery
 
-- **New report:** save the `.jrxml` in `output/`. The user loads it on **Administration → Reports → Report
+- **New report, import tool connected:** show the user the code, names and group, get a yes, then save a
+  `ReportDefinition` with `<prefix>ImportRecord` as the guide says.
+- **New report, no server:** save the `.jrxml` in `output/`. The user loads it on **Administration → Reports → Report
   Definition**, field **Report File**. For a wizard report, give the wizard's fields and rows as a table to fill in.
 - **Existing report, report tools connected:** read it with `<prefix>GetReportQuery`. Show the change, get a yes, then use
   `<prefix>UpdateReportQuery` or `<prefix>UpdateReportContent`. Keep the `previousSql` that comes back, to undo.

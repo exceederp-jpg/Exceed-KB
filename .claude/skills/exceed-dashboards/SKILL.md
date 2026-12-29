@@ -12,8 +12,10 @@ description: Build, fix or review an Exceed ERP BI dashboard (داشبورد, ل
 
 ## Delivery
 
-- Always deliver **one import file** in `output/`, keyed `BICrossFilter`, `DashBoardWidgetWizard`, `DashBoardWidget`,
+- **Server connected, with the import tool:** preview, show the user what will be saved, get a yes, then save with
+  `<prefix>ImportRecord`, in the order the guide gives. Send `chartConfigJSON` as a JSON string.
+- **Otherwise** deliver **one import file** in `output/`, keyed `BICrossFilter`, `DashBoardWidgetWizard`, `DashBoardWidget`,
   `DashBoard`, in that order. The user loads it with **More → Import Records** on the DashBoard list.
-- Do not save dashboard records through a connected server. When the dashboard tools are available, use
-  `<prefix>PreviewDashboardWidget`, `<prefix>RunDashboardWidget` and `<prefix>RunDashboard` to check the figures only.
+- When the dashboard tools are available, use
+  `<prefix>PreviewDashboardWidget`, `<prefix>RunDashboardWidget` and `<prefix>RunDashboard` to check the figures.
 - Check that the file is valid JSON before you hand it over. If nothing was previewed on a server, say so.
