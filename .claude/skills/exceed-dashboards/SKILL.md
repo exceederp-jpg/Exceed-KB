@@ -18,4 +18,4 @@ description: Build, fix or review an Exceed ERP BI dashboard (داشبورد, ل
   `DashBoard`, in that order. The user loads it with **More → Import Records** on the DashBoard list.
 - When the dashboard tools are available, use
   `<prefix>PreviewDashboardWidget`, `<prefix>RunDashboardWidget` and `<prefix>RunDashboard` to check the figures.
-- Check that the file is valid JSON before you hand it over. If nothing was previewed on a server, say so.
+- Check with `.claude/tools/check-json.ps1` that the file is valid JSON before you hand it over. If nothing was previewed on a server, say so.

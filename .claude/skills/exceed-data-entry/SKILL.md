@@ -7,7 +7,8 @@ description: Enter or correct business records in Exceed ERP (سند صرف, س�
 
 1. **Check scope.** Setup records follow "The fixed reply" in `CLAUDE.md`. If the request also asks for a new book, term or
    other setup record, give the fixed reply only.
-2. **Read the source.** From a picture or PDF, copy every value as written. List what you cannot read clearly and ask
+2. **Read the source.** From a picture or PDF, copy every value as written. Read an Excel
+   file with `.claude/tools/read-excel.ps1` (the exact command is in `CLAUDE.md`). List what you cannot read clearly and ask
    about it. Check that lines add up to the total; if they do not, say so and ask. If a
    picture looks empty, open it once more before you say so.
 3. **Find the type and its fields.** `<prefix>ResolveEntityType` when unsure (قيد يومية is `JournalEntry`, سند صرف is

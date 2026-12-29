@@ -13,7 +13,13 @@
       "Bash(ls:*)",
       "Bash(wc:*)",
       "Bash(sort:*)",
-      "Bash(uniq:*)"
+      "Bash(uniq:*)",
+      "Bash(cut:*)",
+      "Bash(tr:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File .claude/tools/read-excel.ps1:*)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File .claude/tools/check-json.ps1:*)"
     ],
     "deny": [
       "WebFetch",
@@ -37,7 +43,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "mcp__.*|Bash|PowerShell",
+        "matcher": "mcp__.*|Bash|PowerShell|Monitor",
         "hooks": [
           {
             "type": "command",

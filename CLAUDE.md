@@ -150,6 +150,12 @@ the `exceed-data-entry` skill for entering or correcting records.
   memory. If the files do not cover it, say so and refer the user to the support team.
 - **SQL is T-SQL, `SELECT` only.** Follow `kb/docs/platform/reports/querying-nama-tables.md`. In particular:
   `commitedBefore = 1` on document headers, joined from the lines.
+- **No scripts and no direct calls to the server.** Never write or run Python, Node, PowerShell or other code, and never
+  call the REST API: the server is reached only through its connected tools. The shell runs reading commands only.
+  Two ready scripts are allowed, from this folder, exactly in this form:
+  - an Excel file: `powershell -NoProfile -ExecutionPolicy Bypass -File .claude/tools/read-excel.ps1 "<file>"`, with
+    optional `-Sheet "<name>"` and `-MaxRows <n>`
+  - check a JSON file: `powershell -NoProfile -ExecutionPolicy Bypass -File .claude/tools/check-json.ps1 "<file>"`
 - **Deliver files in `output/`.** A report is a `.jrxml` file. A dashboard is one import `.json` file. Tell the user
   where to load it. Do not write anywhere else in this folder.
 - **A dashboard means an Exceed ERP dashboard**, never a local HTML page, unless the user asks for a local page.
