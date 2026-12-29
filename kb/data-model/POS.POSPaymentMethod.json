@@ -322,6 +322,13 @@
    "type" : "Boolean"
   },
   {
+   "id" : "useOnlyWithPaymentGateway",
+   "column" : "useOnlyWithPaymentGateway",
+   "ar" : "تستخدم فقط مع بوابة الدفع (Payment Gateway)",
+   "en" : "Use Only With Payment Gateway",
+   "type" : "Boolean"
+  },
+  {
    "id" : "writeFailures",
    "column" : "writeFailures",
    "type" : "Integer"

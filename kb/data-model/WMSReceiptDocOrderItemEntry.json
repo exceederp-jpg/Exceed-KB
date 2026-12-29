@@ -59,6 +59,21 @@
    "type" : "Date"
   },
   {
+   "id" : "orderUOM",
+   "column" : "orderUOM_id",
+   "ar" : "وحدة الطلب",
+   "en" : "Order Unit",
+   "type" : "Reference",
+   "refTo" : "UOM"
+  },
+  {
+   "id" : "orderUOMRate",
+   "column" : "orderUOMRate",
+   "ar" : "معامل تحويل وحدة الطلب",
+   "en" : "Order Unit Rate",
+   "type" : "Decimal"
+  },
+  {
    "id" : "receiptDoc",
    "columns" : [
     "receiptDocActualCode",

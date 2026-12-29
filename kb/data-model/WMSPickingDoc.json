@@ -371,6 +371,18 @@
    "type" : "Integer"
   },
   {
+   "id" : "lockedBy",
+   "columns" : [
+    "lockedByActualCode",
+    " lockedByCode",
+    " lockedByEntityType",
+    " lockedById"
+   ],
+   "ar" : "مقفول بواسطة",
+   "en" : "Locked By",
+   "type" : "Genericreference"
+  },
+  {
    "id" : "manualRef1",
    "column" : "manualRef1",
    "ar" : "رقم المستند اليدوي",
@@ -424,6 +436,14 @@
    "id" : "parentCode",
    "column" : "parentCode",
    "type" : "Text"
+  },
+  {
+   "id" : "pickingStatus",
+   "column" : "pickingStatus",
+   "ar" : "حالة التجهيز",
+   "en" : "Picking Status",
+   "type" : "Enum",
+   "enum" : "WMSPickingStatus"
   },
   {
    "id" : "preventUsage",

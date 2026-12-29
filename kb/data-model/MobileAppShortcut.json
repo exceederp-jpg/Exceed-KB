@@ -638,6 +638,21 @@
      "enum" : "MobileAppTargetMenuItem"
     },
     {
+     "id" : "targetItems.webApp",
+     "column" : "webApp_id",
+     "ar" : "تطبيق الويب",
+     "en" : "Web App",
+     "type" : "Reference",
+     "refTo" : "WebApp"
+    },
+    {
+     "id" : "targetItems.webAppPage",
+     "column" : "webAppPage",
+     "ar" : "صفحة داخل تطبيق الويب",
+     "en" : "Web App Page",
+     "type" : "Text"
+    },
+    {
      "id" : "targetItems.webDashboard",
      "column" : "webDashboard_id",
      "ar" : "لوحة الويب",
