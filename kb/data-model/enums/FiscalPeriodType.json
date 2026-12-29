@@ -1,0 +1,30 @@
+{
+ "enum" : "FiscalPeriodType",
+ "values" : [
+  {
+   "id" : "Openning",
+   "ar" : "افتتاحية",
+   "en" : "Opening"
+  },
+  {
+   "id" : "Normal",
+   "ar" : "عادية",
+   "en" : "Normal"
+  },
+  {
+   "id" : "Adjustment",
+   "ar" : "تسويات",
+   "en" : "Adjustment"
+  },
+  {
+   "id" : "Closing",
+   "ar" : "إغلاق",
+   "en" : "Closing"
+  },
+  {
+   "id" : "PurgePeriod",
+   "ar" : "فترة Purge",
+   "en" : "Purge Period"
+  }
+ ]
+}

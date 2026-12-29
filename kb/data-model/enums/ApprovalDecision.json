@@ -1,0 +1,45 @@
+{
+ "enum" : "ApprovalDecision",
+ "values" : [
+  {
+   "id" : "Approve",
+   "ar" : "موافقة",
+   "en" : "Approve"
+  },
+  {
+   "id" : "Reject",
+   "ar" : "رفض",
+   "en" : "Reject"
+  },
+  {
+   "id" : "Return",
+   "ar" : "إرجاع",
+   "en" : "Return"
+  },
+  {
+   "id" : "EscalateToSupervisor",
+   "ar" : "تصعيد إلى المدير الأعلى",
+   "en" : "Escalate To Supervisor"
+  },
+  {
+   "id" : "ReturnToPreviousStep",
+   "ar" : "إرجاع للخطوة السابقة",
+   "en" : "Return To Previous Step"
+  },
+  {
+   "id" : "EscalateToSpecificEmployee",
+   "ar" : "تصعيد إلى موظف بعينه",
+   "en" : "Escalate To Specific Employee"
+  },
+  {
+   "id" : "ReturnToSpecificStep",
+   "ar" : "إرجاع لخطوة محددة",
+   "en" : "Return To A Specific Step"
+  },
+  {
+   "id" : "EscalateToDirectSupervisor",
+   "ar" : "تصعيد إلى المشرف المباشر",
+   "en" : "Escalate To Direct Supervisor"
+  }
+ ]
+}

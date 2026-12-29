@@ -1,0 +1,25 @@
+{
+ "enum" : "MaintenanceOccurenceType",
+ "values" : [
+  {
+   "id" : "Preventive",
+   "ar" : "وقائية",
+   "en" : "Preventive"
+  },
+  {
+   "id" : "Perodic",
+   "ar" : "دورية",
+   "en" : "Periodic"
+  },
+  {
+   "id" : "Incidental",
+   "ar" : "طارئة",
+   "en" : "Incidental"
+  },
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  }
+ ]
+}

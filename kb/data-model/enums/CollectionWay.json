@@ -1,0 +1,20 @@
+{
+ "enum" : "CollectionWay",
+ "values" : [
+  {
+   "id" : "OnProject",
+   "ar" : "على المشروع",
+   "en" : "On Project"
+  },
+  {
+   "id" : "OnTask",
+   "ar" : "على المهمة",
+   "en" : "On Task"
+  },
+  {
+   "id" : "OnMilestone",
+   "ar" : "على المرحلة",
+   "en" : "On Milestone"
+  }
+ ]
+}

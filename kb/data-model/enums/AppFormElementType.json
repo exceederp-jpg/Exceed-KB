@@ -1,0 +1,25 @@
+{
+ "enum" : "AppFormElementType",
+ "values" : [
+  {
+   "id" : "Conter",
+   "ar" : "كونتر",
+   "en" : "Counter"
+  },
+  {
+   "id" : "Waterjet",
+   "ar" : "وترجت",
+   "en" : "Waterjet"
+  },
+  {
+   "id" : "Zone",
+   "ar" : "منطقة",
+   "en" : "Zone"
+  },
+  {
+   "id" : "Stairs",
+   "ar" : "درج",
+   "en" : "Stairs"
+  }
+ ]
+}

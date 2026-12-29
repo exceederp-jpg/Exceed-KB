@@ -1,0 +1,30 @@
+{
+ "enum" : "SalaryIncreaseType",
+ "values" : [
+  {
+   "id" : "AdditionPercentage",
+   "ar" : "نسبة مضافة",
+   "en" : "Addition Percentage"
+  },
+  {
+   "id" : "AdditionValue",
+   "ar" : "قيمة مضافة",
+   "en" : "Addition Value"
+  },
+  {
+   "id" : "DeductionPercentage",
+   "ar" : "نسبة مخصومة",
+   "en" : "Deduction Percentage"
+  },
+  {
+   "id" : "DeductionValue",
+   "ar" : "قيمة مخصومة",
+   "en" : "Deduction Value"
+  },
+  {
+   "id" : "ReplaceTheValue",
+   "ar" : "استبدال القيمة",
+   "en" : "Replace Value"
+  }
+ ]
+}

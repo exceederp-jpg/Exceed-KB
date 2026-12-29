@@ -1,0 +1,18 @@
+{
+ "entity" : "POS.POSRegisterContactInfoLine",
+ "table" : "POSRegisterContactInfoLine",
+ "module" : "pos-app",
+ "en" : "POS Register Contact Info Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "registerId",
+   "column" : "registerId",
+   "type" : "ID"
+  }
+ ]
+}

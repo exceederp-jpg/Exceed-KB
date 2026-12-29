@@ -1,0 +1,35 @@
+{
+ "enum" : "ColorVariation",
+ "values" : [
+  {
+   "id" : "DEFAULT",
+   "ar" : "DEFAULT",
+   "en" : "Default"
+  },
+  {
+   "id" : "PASTEL",
+   "ar" : "PASTEL",
+   "en" : "Pastel"
+  },
+  {
+   "id" : "SOFT",
+   "ar" : "SOFT",
+   "en" : "Soft"
+  },
+  {
+   "id" : "HARD",
+   "ar" : "HARD",
+   "en" : "Hard"
+  },
+  {
+   "id" : "LIGHT",
+   "ar" : "LIGHT",
+   "en" : "Light"
+  },
+  {
+   "id" : "PALE",
+   "ar" : "PALE",
+   "en" : "Pale"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "entity" : "FRMOpUnInvoicedLine",
+ "table" : "FRMOpUnInvoicedLine",
+ "module" : "system-tables",
+ "en" : "FRM Op Un Invoiced Line",
+ "fields" : [
+  {
+   "id" : "currencyId",
+   "column" : "currencyId",
+   "type" : "ID"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "orderId",
+   "column" : "orderId",
+   "type" : "ID"
+  },
+  {
+   "id" : "serviceProviderId",
+   "column" : "serviceProviderId",
+   "type" : "ID"
+  }
+ ]
+}

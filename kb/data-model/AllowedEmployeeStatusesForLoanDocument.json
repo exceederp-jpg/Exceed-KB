@@ -1,0 +1,21 @@
+{
+ "entity" : "AllowedEmployeeStatusesForLoanDocument",
+ "table" : "AllowedEmployeeStatusesForLoanDocument",
+ "module" : "system-tables",
+ "en" : "Allowed Employee Statuses For Loan Document",
+ "fields" : [
+  {
+   "id" : "employeeState",
+   "column" : "employeeState",
+   "ar" : "حالة الموظف",
+   "en" : "Employee State",
+   "type" : "Enum",
+   "enum" : "EmployeeState"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

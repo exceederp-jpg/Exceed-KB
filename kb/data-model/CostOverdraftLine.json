@@ -1,0 +1,51 @@
+{
+ "entity" : "CostOverdraftLine",
+ "table" : "CostOverdraftLine",
+ "module" : "system-tables",
+ "en" : "Cost Overdraft Line",
+ "fields" : [
+  {
+   "id" : "cost",
+   "column" : "cost",
+   "ar" : "التكلفة",
+   "en" : "Cost",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "dimensionQty",
+   "column" : "dimensionQty",
+   "type" : "ID"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "outTransLine",
+   "column" : "outTransLine",
+   "type" : "ID"
+  },
+  {
+   "id" : "qty",
+   "column" : "qty",
+   "ar" : "الكمية",
+   "en" : "Qty",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "sequence",
+   "column" : "sequence",
+   "ar" : "المسلسل",
+   "en" : "Sequence",
+   "type" : "Long"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "Date"
+  }
+ ]
+}

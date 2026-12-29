@@ -1,0 +1,54 @@
+{
+ "entity" : "SiteOutMessage",
+ "table" : "SiteOutMessage",
+ "module" : "system-tables",
+ "en" : "Site Out Message",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "message",
+   "column" : "messageId",
+   "ar" : "الرسالة",
+   "en" : "Message",
+   "type" : "",
+   "refTo" : "OutBusMessage"
+  },
+  {
+   "id" : "messageId",
+   "column" : "messageId",
+   "type" : "ID"
+  },
+  {
+   "id" : "messageSent",
+   "column" : "messageSent",
+   "ar" : "مرسلة",
+   "en" : "Message Sent",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "sequence",
+   "column" : "sequence",
+   "ar" : "المسلسل",
+   "en" : "Sequence",
+   "type" : "Long"
+  },
+  {
+   "id" : "siteCode",
+   "column" : "siteCode",
+   "ar" : "كود الموقع",
+   "en" : "Site Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "submitionDate",
+   "column" : "submitionDate",
+   "ar" : "تاريخ الحدث",
+   "en" : "Submission Date",
+   "type" : "DateAndTime"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "entity" : "Notificationtarget",
+ "table" : "Notificationtarget",
+ "module" : "system-tables",
+ "en" : "Notificationtarget",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "FieldID"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "target",
+   "columns" : [
+    "targetActualCode",
+    " targetCode",
+    " targetEntityType",
+    " targetId"
+   ],
+   "ar" : "الجهة",
+   "en" : "Target",
+   "type" : "Genericreference"
+  }
+ ]
+}

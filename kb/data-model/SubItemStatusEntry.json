@@ -1,0 +1,106 @@
+{
+ "entity" : "SubItemStatusEntry",
+ "table" : "SubItemStatusEntry",
+ "module" : "system-tables",
+ "en" : "Sub Item Status Entry",
+ "fields" : [
+  {
+   "id" : "creationDate",
+   "column" : "creationDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "fromMainStatus",
+   "column" : "fromMainStatus",
+   "ar" : "من حالة رئيسية",
+   "en" : "From Main Status",
+   "type" : "Enum",
+   "enum" : "MainStatusType"
+  },
+  {
+   "id" : "fromStatus",
+   "column" : "fromStatus",
+   "ar" : "من حالة",
+   "en" : "From Status",
+   "type" : "Enum",
+   "enum" : "SubItemStatusType"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "invItem",
+   "column" : "invItem_id",
+   "ar" : " الصنف",
+   "en" : " Item",
+   "type" : "Reference",
+   "refTo" : "InvItem"
+  },
+  {
+   "id" : "lineOwnerId",
+   "column" : "lineOwnerId",
+   "type" : "ID"
+  },
+  {
+   "id" : "lineOwnerIndex",
+   "column" : "lineOwnerIndex",
+   "ar" : "رقم السطر",
+   "en" : "Line Number",
+   "type" : "Integer"
+  },
+  {
+   "id" : "owner",
+   "columns" : [
+    "ownerActualCode",
+    " ownerCode",
+    " ownerEntityType",
+    " ownerId"
+   ],
+   "ar" : " مالك المستند",
+   "en" : " Document Owner",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "remarks",
+   "column" : "remarks",
+   "ar" : "ملاحظات",
+   "en" : "Description",
+   "type" : "BigText"
+  },
+  {
+   "id" : "subItem",
+   "column" : "subItem_id",
+   "ar" : " السيارة",
+   "en" : " Customer Car",
+   "type" : "Reference",
+   "refTo" : "SubItem"
+  },
+  {
+   "id" : "toMainStatus",
+   "column" : "toMainStatus",
+   "ar" : "إلى حالة رئيسية",
+   "en" : "To Main Status",
+   "type" : "Enum",
+   "enum" : "MainStatusType"
+  },
+  {
+   "id" : "toStatus",
+   "column" : "toStatus",
+   "ar" : "إلى حالة",
+   "en" : "To Status",
+   "type" : "Enum",
+   "enum" : "SubItemStatusType"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "Date"
+  }
+ ]
+}

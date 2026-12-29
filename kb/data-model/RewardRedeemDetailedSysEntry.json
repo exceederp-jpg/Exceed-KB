@@ -1,0 +1,30 @@
+{
+ "entity" : "RewardRedeemDetailedSysEntry",
+ "table" : "RewardRedeemDetailedSysEntry",
+ "module" : "system-tables",
+ "en" : "Reward Redeem Detailed Sys Entry",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "mainRedeemEntryId",
+   "column" : "mainRedeemEntryId",
+   "type" : "ID"
+  },
+  {
+   "id" : "redeemedInvoiceEntryId",
+   "column" : "redeemedInvoiceEntryId",
+   "type" : "ID"
+  },
+  {
+   "id" : "redeemedPoints",
+   "column" : "redeemedPoints",
+   "ar" : "النقاط المستردة",
+   "en" : "Redeemed Points",
+   "type" : "Decimal"
+  }
+ ]
+}

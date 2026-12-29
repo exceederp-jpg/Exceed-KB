@@ -1,0 +1,70 @@
+{
+ "enum" : "MagEcommerceSiteType",
+ "values" : [
+  {
+   "id" : "MagentoSite",
+   "ar" : "Magento Site",
+   "en" : "Magento Site"
+  },
+  {
+   "id" : "WooCommerceSite",
+   "ar" : "Woo Commerce Site",
+   "en" : "WooCommerce Site"
+  },
+  {
+   "id" : "BigCommerceSite",
+   "ar" : "BigCommerce Site",
+   "en" : "BigCommerce Site"
+  },
+  {
+   "id" : "ShopifySite",
+   "ar" : "Shopify Site",
+   "en" : "Shopify Site"
+  },
+  {
+   "id" : "ZidCommerceSite",
+   "ar" : "Zid Site",
+   "en" : "Zid Site"
+  },
+  {
+   "id" : "SallaCommerce",
+   "ar" : "Salla Site",
+   "en" : "Salla Site"
+  },
+  {
+   "id" : "AtheerCommerce",
+   "ar" : "Atheer Site",
+   "en" : "Atheer Site"
+  },
+  {
+   "id" : "Salasa",
+   "ar" : "Salasa",
+   "en" : "Salasa"
+  },
+  {
+   "id" : "OTOUpdater",
+   "ar" : "تحديث OTO",
+   "en" : "OTO Updater"
+  },
+  {
+   "id" : "AmazonSPAPI",
+   "ar" : "أمازون",
+   "en" : "Amazon"
+  },
+  {
+   "id" : "AmazonSandboxAPI",
+   "ar" : "أمازون (تجريبي)",
+   "en" : "Amazon (Sandbox)"
+  },
+  {
+   "id" : "NoonMarketplace",
+   "ar" : "نون",
+   "en" : "noon"
+  },
+  {
+   "id" : "Juthor",
+   "ar" : "Juthor",
+   "en" : "Juthor"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "AccDistribType",
+ "values" : [
+  {
+   "id" : "Normal",
+   "ar" : "عادية",
+   "en" : "Normal"
+  },
+  {
+   "id" : "Composite",
+   "ar" : "متكون من توزيعات أخرى",
+   "en" : "Composite"
+  }
+ ]
+}

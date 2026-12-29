@@ -1,0 +1,27 @@
+{
+ "entity" : "NamaPOSInvoiceCouponLine",
+ "table" : "NamaPOSInvoiceCouponLine",
+ "module" : "system-tables",
+ "en" : "Nama POS Invoice Coupon Line",
+ "fields" : [
+  {
+   "id" : "couponCode",
+   "column" : "couponCode",
+   "ar" : "كود الكوبون",
+   "en" : "Coupon Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "couponValue",
+   "column" : "couponValue",
+   "ar" : "قيمة",
+   "en" : "Coupon Value",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

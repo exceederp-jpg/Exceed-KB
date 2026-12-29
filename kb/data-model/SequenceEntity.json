@@ -1,0 +1,41 @@
+{
+ "entity" : "SequenceEntity",
+ "table" : "SequenceEntity",
+ "module" : "system-tables",
+ "en" : "Sequence Entity",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "ownerId",
+   "column" : "ownerId",
+   "ar" : "رقم هوية المالك",
+   "en" : "Owner Number",
+   "type" : "ID"
+  },
+  {
+   "id" : "prefix",
+   "column" : "prefix",
+   "ar" : "بادئة التكويد",
+   "en" : "Prefix",
+   "type" : "Text"
+  },
+  {
+   "id" : "recordId",
+   "column" : "recordId",
+   "ar" : "معرف السجل",
+   "en" : "Record Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "sequence",
+   "column" : "sequence",
+   "ar" : "المسلسل",
+   "en" : "Sequence",
+   "type" : "Long"
+  }
+ ]
+}

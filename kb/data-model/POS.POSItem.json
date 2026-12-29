@@ -1,0 +1,829 @@
+{
+ "entity" : "POS.POSItem",
+ "table" : "POSItem",
+ "module" : "pos-app",
+ "ar" : "صنف",
+ "arPlural" : "أصناف",
+ "en" : "Item",
+ "enPlural" : "Items",
+ "fields" : [
+  {
+   "id" : "altCode",
+   "column" : "altCode",
+   "ar" : "الكود البديل",
+   "en" : "Alternate Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "alwaysFree",
+   "column" : "alwaysFree",
+   "ar" : "مجاني دائماً",
+   "en" : "Always Free",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "baseUnit",
+   "column" : "baseUnit_id",
+   "ar" : "الوحدة الأساسية(الأصغر)",
+   "en" : "Base Unit (Smallest)",
+   "type" : "Reference",
+   "refTo" : "POS.POSUnit"
+  },
+  {
+   "id" : "brand",
+   "column" : "brand_id",
+   "ar" : "الماركة",
+   "en" : "Item Brand",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemBrand"
+  },
+  {
+   "id" : "category1",
+   "column" : "category1_id",
+   "ar" : "فئة الصنف1",
+   "en" : "Item Category1",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemCategory"
+  },
+  {
+   "id" : "category2",
+   "column" : "category2_id",
+   "ar" : "فئة الصنف2",
+   "en" : "Item Category2",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemCategory"
+  },
+  {
+   "id" : "category3",
+   "column" : "category3_id",
+   "ar" : "فئة الصنف3",
+   "en" : "Item Category3",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemCategory"
+  },
+  {
+   "id" : "category4",
+   "column" : "category4_id",
+   "ar" : "فئة الصنف4",
+   "en" : "Item Category4",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemCategory"
+  },
+  {
+   "id" : "category5",
+   "column" : "category5_id",
+   "ar" : "فئة الصنف5",
+   "en" : "Item Category5",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemCategory"
+  },
+  {
+   "id" : "code",
+   "column" : "code",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "colorCode",
+   "column" : "colorCode",
+   "ar" : "كود اللون",
+   "en" : "Color Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "comitBefore",
+   "column" : "comitBefore",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "creationDate",
+   "column" : "creationDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "defaultSalesUnit",
+   "column" : "defaultSalesUnit_id",
+   "ar" : "وحدة البيع",
+   "en" : "Default Sales Unit",
+   "type" : "Reference",
+   "refTo" : "POS.POSUnit"
+  },
+  {
+   "id" : "defaultSupplier",
+   "column" : "defaultSupplier_id",
+   "ar" : "المورد الافتراضي",
+   "en" : "Default Supplier",
+   "type" : "Reference",
+   "refTo" : "POS.POSVendor"
+  },
+  {
+   "id" : "genericDims.analysisSet.code",
+   "column" : "analysisSetCode",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "genericDims.analysisSet.id",
+   "column" : "analysisSetId",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "genericDims.branch.code",
+   "column" : "branchCode",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "genericDims.branch.id",
+   "column" : "branchId",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "genericDims.department.code",
+   "column" : "departmentCode",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "genericDims.department.id",
+   "column" : "departmentId",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "genericDims.legalEntity.code",
+   "column" : "legalEntityCode",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "genericDims.legalEntity.id",
+   "column" : "legalEntityId",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "genericDims.sector.code",
+   "column" : "sectorCode",
+   "ar" : "الكود",
+   "en" : "Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "genericDims.sector.id",
+   "column" : "sectorId",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "hasColor",
+   "column" : "hasColor",
+   "ar" : "له ألوان",
+   "en" : "Has Colors",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasImage",
+   "column" : "hasImage",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasLot",
+   "column" : "hasLot",
+   "ar" : "له شحنات",
+   "en" : "Has Lot",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasPackages",
+   "column" : "hasPackages",
+   "ar" : "يوضع بصناديق",
+   "en" : "Has Packages",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasRevisions",
+   "column" : "hasRevisions",
+   "ar" : "له إصدارات",
+   "en" : "Has Revisions",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasSerial",
+   "column" : "hasSerial",
+   "ar" : "له رقم مسلسل",
+   "en" : "Has Serial",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "hasSize",
+   "column" : "hasSize",
+   "ar" : "له مقاسات",
+   "en" : "Has Size",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "imgDownloadLink",
+   "column" : "imgDownloadLink",
+   "type" : "Text"
+  },
+  {
+   "id" : "itemClass1",
+   "column" : "itemClass1_id",
+   "ar" : "تصنيف 1",
+   "en" : "Class 1",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass1"
+  },
+  {
+   "id" : "itemClass10",
+   "column" : "itemClass10_id",
+   "ar" : "تصنيف 10",
+   "en" : "Class 10",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass10"
+  },
+  {
+   "id" : "itemClass2",
+   "column" : "itemClass2_id",
+   "ar" : "تصنيف 2",
+   "en" : "Class 2",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass2"
+  },
+  {
+   "id" : "itemClass3",
+   "column" : "itemClass3_id",
+   "ar" : "تصنيف 3",
+   "en" : "Class 3",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass3"
+  },
+  {
+   "id" : "itemClass4",
+   "column" : "itemClass4_id",
+   "ar" : "تصنيف 4",
+   "en" : "Class 4",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass4"
+  },
+  {
+   "id" : "itemClass5",
+   "column" : "itemClass5_id",
+   "ar" : "تصنيف 5",
+   "en" : "Class 5",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass5"
+  },
+  {
+   "id" : "itemClass6",
+   "column" : "itemClass6_id",
+   "ar" : "تصنيف 6",
+   "en" : "Class 6",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass6"
+  },
+  {
+   "id" : "itemClass7",
+   "column" : "itemClass7_id",
+   "ar" : "تصنيف 7",
+   "en" : "Class 7",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass7"
+  },
+  {
+   "id" : "itemClass8",
+   "column" : "itemClass8_id",
+   "ar" : "تصنيف 8",
+   "en" : "Class 8",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass8"
+  },
+  {
+   "id" : "itemClass9",
+   "column" : "itemClass9_id",
+   "ar" : "تصنيف 9",
+   "en" : "Class 9",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemClass9"
+  },
+  {
+   "id" : "itemConfig",
+   "column" : "itemConfig_id",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemConfig"
+  },
+  {
+   "id" : "itemType",
+   "column" : "itemType",
+   "ar" : "النوع",
+   "en" : "Type",
+   "type" : "Text"
+  },
+  {
+   "id" : "lastUpdateDate",
+   "column" : "lastUpdateDate",
+   "ar" : "تاريخ آخر تحديث",
+   "en" : "Last Update Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "name1",
+   "column" : "name1",
+   "ar" : "الاسم العربي",
+   "en" : "Name1",
+   "type" : "Text"
+  },
+  {
+   "id" : "name2",
+   "column" : "name2",
+   "ar" : "الاسم الإنجليزي",
+   "en" : "Name2",
+   "type" : "Text"
+  },
+  {
+   "id" : "preventUsage",
+   "column" : "preventUsage",
+   "ar" : "منع الاستعمال",
+   "en" : "Prevent Usage",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "printCount",
+   "column" : "printCount",
+   "ar" : "عدد مرات الطباعة",
+   "en" : "Print Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "racksCodes",
+   "column" : "racksCodes",
+   "type" : "Text"
+  },
+  {
+   "id" : "replaceable",
+   "column" : "replaceable",
+   "ar" : "يمكن استبداله",
+   "en" : "Replaceable",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "returnable",
+   "column" : "returnable",
+   "ar" : "مرتجع",
+   "en" : "Returnable",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "section",
+   "column" : "section_id",
+   "ar" : "قسم الصنف",
+   "en" : "Item Section",
+   "type" : "Reference",
+   "refTo" : "POS.POSItemSection"
+  },
+  {
+   "id" : "selected",
+   "column" : "selected",
+   "ar" : "اختيار",
+   "en" : "Selected",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "sellable",
+   "column" : "sellable",
+   "ar" : "يمكن بيعه",
+   "en" : "Sellable",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "subjectToRSD",
+   "column" : "subjectToRSD",
+   "ar" : "خاضع لتتبع الأدوية",
+   "en" : "Subject To RSD Tracking",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "taxPlan",
+   "column" : "taxPlan_id",
+   "ar" : "الضريبة",
+   "en" : " Tax Plan",
+   "type" : "Reference",
+   "refTo" : "POS.POSTaxPlan"
+  },
+  {
+   "id" : "writeFailures",
+   "column" : "writeFailures",
+   "type" : "Integer"
+  }
+ ],
+ "details" : [
+  {
+   "id" : "customerCodes",
+   "table" : "POSCustomerItemCode",
+   "joinColumn" : "posItem",
+   "ar" : "أكواد العملاء",
+   "en" : "Customer Codes",
+   "fields" : [
+    {
+     "id" : "customerCodes.code",
+     "column" : "code",
+     "ar" : "الكود",
+     "en" : "Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "customerCodes.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "customerCodes.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "customerCodes.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "customerCodes.posUnit",
+     "column" : "posUnit",
+     "type" : "Reference",
+     "refTo" : "POS.POSUnit"
+    }
+   ]
+  },
+  {
+   "id" : "details",
+   "table" : "POSItemDimsDetail",
+   "joinColumn" : "posItem",
+   "ar" : "التفاصيل",
+   "en" : "Details",
+   "fields" : [
+    {
+     "id" : "details.defaultLocator",
+     "column" : "defaultLocator",
+     "ar" : "الموقع الافتراضي",
+     "en" : "Locator",
+     "type" : "Boolean"
+    },
+    {
+     "id" : "details.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "details.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "details.location",
+     "column" : "location_id",
+     "ar" : "الموقع المخزني",
+     "en" : "Location",
+     "type" : "Reference",
+     "refTo" : "POS.POSLocation"
+    },
+    {
+     "id" : "details.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "details.warehouse",
+     "column" : "warehouse_id",
+     "ar" : "المخزن",
+     "en" : "Warehouse",
+     "type" : "Reference",
+     "refTo" : "POS.POSWarehouse"
+    }
+   ]
+  },
+  {
+   "id" : "manfCodes",
+   "table" : "POSManufacturerItemCode",
+   "joinColumn" : "posItem",
+   "ar" : "أكواد الموردين",
+   "en" : "Supplier Codes",
+   "fields" : [
+    {
+     "id" : "manfCodes.code",
+     "column" : "code",
+     "ar" : "الكود",
+     "en" : "Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "manfCodes.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "manfCodes.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "manfCodes.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "manfCodes.posUnit",
+     "column" : "posUnit",
+     "type" : "Reference",
+     "refTo" : "POS.POSUnit"
+    }
+   ]
+  },
+  {
+   "id" : "revisions",
+   "table" : "POSItemRevision",
+   "joinColumn" : "posItem",
+   "ar" : "إصدارات",
+   "en" : "Revisions",
+   "fields" : [
+    {
+     "id" : "revisions.code",
+     "column" : "code",
+     "ar" : "الكود",
+     "en" : "Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "revisions.defaultPrice",
+     "column" : "defaultPrice",
+     "ar" : "السعر الافتراضي",
+     "en" : "Default Price",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "revisions.defaultRevision",
+     "column" : "defaultRevision",
+     "ar" : " الافتراضي",
+     "en" : " Default",
+     "type" : "Boolean"
+    },
+    {
+     "id" : "revisions.defaultUnit",
+     "column" : "defaultUnit_id",
+     "ar" : "الوحدة الافتراضية",
+     "en" : "Default Unit",
+     "type" : "Reference",
+     "refTo" : "POS.POSUnit"
+    },
+    {
+     "id" : "revisions.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "revisions.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "revisions.name1",
+     "column" : "name1",
+     "ar" : "الاسم العربي",
+     "en" : "Name1",
+     "type" : "Text"
+    },
+    {
+     "id" : "revisions.name2",
+     "column" : "name2",
+     "ar" : "الاسم الإنجليزي",
+     "en" : "Name2",
+     "type" : "Text"
+    },
+    {
+     "id" : "revisions.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "revisions.revisionFile",
+     "column" : "revisionFile_id",
+     "ar" : "الإصدار | الملف",
+     "en" : "Revision | File",
+     "type" : "Reference",
+     "refTo" : "POS.PosRevisionFile"
+    },
+    {
+     "id" : "revisions.revisionId",
+     "column" : "revisionId",
+     "ar" : "الإصدار | الإصدار",
+     "en" : "Revision | Revision",
+     "type" : "Text"
+    },
+    {
+     "id" : "revisions.revisionName",
+     "column" : "revisionName",
+     "ar" : "الإصدار | اسم الإصدار",
+     "en" : "Revision | Revision Name",
+     "type" : "Text"
+    }
+   ]
+  },
+  {
+   "id" : "sizesAndColors",
+   "table" : "POSSizesAndColors",
+   "joinColumn" : "posItem",
+   "ar" : "مقاسات و ألوان",
+   "en" : "Sizes and Colors",
+   "fields" : [
+    {
+     "id" : "sizesAndColors.code",
+     "column" : "code",
+     "ar" : "الكود",
+     "en" : "Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.color",
+     "column" : "color",
+     "ar" : "اللون | الكود",
+     "en" : "Color | Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.colorName",
+     "column" : "colorName",
+     "ar" : "اللون | الاسم",
+     "en" : "Color | Name",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.defaultPrice",
+     "column" : "defaultPrice",
+     "ar" : "السعر الافتراضي",
+     "en" : "Default Price",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "sizesAndColors.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "sizesAndColors.itemColor",
+     "column" : "itemColor_id",
+     "ar" : "اللون | الملف",
+     "en" : "Color | File",
+     "type" : "Reference",
+     "refTo" : "POS.POSItemColor"
+    },
+    {
+     "id" : "sizesAndColors.itemSize",
+     "column" : "itemSize_id",
+     "ar" : "المقاس | الملف",
+     "en" : "Size | File",
+     "type" : "Reference",
+     "refTo" : "POS.POSItemSize"
+    },
+    {
+     "id" : "sizesAndColors.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "sizesAndColors.name1",
+     "column" : "name1",
+     "ar" : "الاسم العربي",
+     "en" : "Name1",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.name2",
+     "column" : "name2",
+     "ar" : "الاسم الإنجليزي",
+     "en" : "Name2",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.notSellable",
+     "column" : "notSellable",
+     "ar" : "لا يمكن بيعه",
+     "en" : "Not Sellable",
+     "type" : "Boolean"
+    },
+    {
+     "id" : "sizesAndColors.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "sizesAndColors.posUnit",
+     "column" : "posUnit",
+     "type" : "Reference",
+     "refTo" : "POS.POSUnit"
+    },
+    {
+     "id" : "sizesAndColors.size",
+     "column" : "size",
+     "ar" : "المقاس | الكود",
+     "en" : "Size | Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "sizesAndColors.sizeName",
+     "column" : "sizeName",
+     "ar" : "المقاس | الاسم",
+     "en" : "Size | Name",
+     "type" : "Text"
+    }
+   ]
+  },
+  {
+   "id" : "units",
+   "table" : "POSItemUnit",
+   "joinColumn" : "posItem",
+   "fields" : [
+    {
+     "id" : "units.code",
+     "column" : "code",
+     "ar" : "الكود",
+     "en" : "Code",
+     "type" : "Text"
+    },
+    {
+     "id" : "units.defaultPrice",
+     "column" : "defaultPrice",
+     "ar" : "السعر الافتراضي",
+     "en" : "Default Price",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "units.id",
+     "column" : "id",
+     "type" : "ID"
+    },
+    {
+     "id" : "units.lineNumber",
+     "column" : "lineNumber",
+     "type" : "Integer"
+    },
+    {
+     "id" : "units.maxPrice",
+     "column" : "maxPrice",
+     "ar" : "أقصى سعر",
+     "en" : "Max Price",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "units.minPrice",
+     "column" : "minPrice",
+     "ar" : "أقل سعر",
+     "en" : "Min Price",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "units.posItem",
+     "column" : "posItem",
+     "type" : "Reference",
+     "refTo" : "POS.POSItem"
+    },
+    {
+     "id" : "units.rateToBase",
+     "column" : "rateToBase",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "units.unit",
+     "column" : "unit_id",
+     "ar" : "وحدة سكنية",
+     "en" : "Housing units",
+     "type" : "Reference",
+     "refTo" : "POS.POSUnit"
+    }
+   ]
+  }
+ ]
+}

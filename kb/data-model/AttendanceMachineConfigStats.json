@@ -1,0 +1,27 @@
+{
+ "entity" : "AttendanceMachineConfigStats",
+ "table" : "AttendanceMachineConfigStats",
+ "module" : "system-tables",
+ "en" : "Attendance Machine Config Stats",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lastConnectionTime",
+   "column" : "lastConnectionTime",
+   "ar" : "اخر وقت اتصال",
+   "en" : "Last Connection Time",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "lastLogCount",
+   "column" : "lastLogCount",
+   "ar" : "اخر عدد حركات",
+   "en" : "Last Log Count",
+   "type" : "Integer"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "entity" : "SISalesInvGeneratedDocsLine",
+ "table" : "SISalesInvGeneratedDocsLine",
+ "module" : "system-tables",
+ "en" : "SI Sales Inv Generated Docs Line",
+ "fields" : [
+  {
+   "id" : "document",
+   "columns" : [
+    "documentActualCode",
+    " documentCode",
+    " documentEntityType",
+    " documentId"
+   ],
+   "ar" : " # المستند",
+   "en" : " Document #",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

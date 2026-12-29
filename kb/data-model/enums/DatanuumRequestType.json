@@ -1,0 +1,25 @@
+{
+ "enum" : "DatanuumRequestType",
+ "values" : [
+  {
+   "id" : "SendInvoiceToDatanuum",
+   "ar" : "إرسال الفاتورة إلى Datanuum",
+   "en" : "Send Invoice To Datanuum"
+  },
+  {
+   "id" : "SendCustomerToDatanuum",
+   "ar" : "إرسال العميل إلى Datanuum",
+   "en" : "Send Customer To Datanuum"
+  },
+  {
+   "id" : "SendItemToDatanuum",
+   "ar" : "إرسال الصنف إلى Datanuum",
+   "en" : "Send Item To Datanuum"
+  },
+  {
+   "id" : "FetchCustomerPointsFromDatanuum",
+   "ar" : "جلب نقاط العميل من Datanuum",
+   "en" : "Fetch Customer Points From Datanuum"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "entity" : "ClonePayReceiptEntry",
+ "table" : "ClonePayReceiptEntry",
+ "module" : "system-tables",
+ "en" : "Clone Pay Receipt Entry",
+ "fields" : [
+  {
+   "id" : "doc",
+   "columns" : [
+    "docActualCode",
+    " docCode",
+    " docEntityType",
+    " docId"
+   ],
+   "ar" : "المستند",
+   "en" : "Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "forInstallments",
+   "column" : "forInstallments",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "forPayment",
+   "column" : "forPayment",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "fromDoc",
+   "columns" : [
+    "fromDocActualCode",
+    " fromDocCode",
+    " fromDocEntityType",
+    " fromDocId"
+   ],
+   "ar" : "بناءً على",
+   "en" : "From Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

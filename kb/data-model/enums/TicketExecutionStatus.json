@@ -1,0 +1,25 @@
+{
+ "enum" : "TicketExecutionStatus",
+ "values" : [
+  {
+   "id" : "AwaitingReview",
+   "ar" : "منتهي بانتظار المراجعة",
+   "en" : "Awaiting Review"
+  },
+  {
+   "id" : "Reviewed",
+   "ar" : "تم المراجعة",
+   "en" : "Reviewed"
+  },
+  {
+   "id" : "Rejected",
+   "ar" : "مرفوض",
+   "en" : "Rejected"
+  },
+  {
+   "id" : "Finished",
+   "ar" : "منتهي",
+   "en" : "Finished"
+  }
+ ]
+}

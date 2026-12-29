@@ -1,0 +1,20 @@
+{
+ "enum" : "JobOfferState",
+ "values" : [
+  {
+   "id" : "Offered",
+   "ar" : "بانتظار الموافقة",
+   "en" : "Offered"
+  },
+  {
+   "id" : "Accepted",
+   "ar" : "مقبول",
+   "en" : "Accepted"
+  },
+  {
+   "id" : "Rejected",
+   "ar" : "مرفوض",
+   "en" : "Rejected"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "TelegramParseMode",
+ "values" : [
+  {
+   "id" : "MarkdownV2",
+   "ar" : "MarkdownV2",
+   "en" : "MarkdownV2"
+  },
+  {
+   "id" : "HTML",
+   "ar" : "HTML",
+   "en" : "HTML"
+  },
+  {
+   "id" : "Markdown",
+   "ar" : "Markdown",
+   "en" : "Markdown"
+  }
+ ]
+}

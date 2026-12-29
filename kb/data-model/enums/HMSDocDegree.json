@@ -1,0 +1,25 @@
+{
+ "enum" : "HMSDocDegree",
+ "values" : [
+  {
+   "id" : "Advisor",
+   "ar" : "استشاري",
+   "en" : "Advisor"
+  },
+  {
+   "id" : "Specialist",
+   "ar" : "أخصائي",
+   "en" : "Specialist"
+  },
+  {
+   "id" : "Technician",
+   "ar" : "فني",
+   "en" : "Technician"
+  },
+  {
+   "id" : "AdvisorProfessor",
+   "ar" : "أستاذ استشاري",
+   "en" : "Advisor Professor"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "FillByAI",
+ "values" : [
+  {
+   "id" : "FillByAI",
+   "ar" : "تعبئة بالذكاء الاصطناعي",
+   "en" : "Fill By AI"
+  },
+  {
+   "id" : "FillManually",
+   "ar" : "تعبئة يدوية",
+   "en" : "Fill Manually"
+  }
+ ]
+}

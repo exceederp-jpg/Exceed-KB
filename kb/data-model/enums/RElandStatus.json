@@ -1,0 +1,25 @@
+{
+ "enum" : "RElandStatus",
+ "values" : [
+  {
+   "id" : "Avaliable",
+   "ar" : "متاح",
+   "en" : "Available"
+  },
+  {
+   "id" : "Reserved",
+   "ar" : "محجوز",
+   "en" : "Reserved"
+  },
+  {
+   "id" : "Sold",
+   "ar" : "مباعة",
+   "en" : "Sold"
+  },
+  {
+   "id" : "UnAvaliable",
+   "ar" : "غير متاح",
+   "en" : "Unavailable"
+  }
+ ]
+}

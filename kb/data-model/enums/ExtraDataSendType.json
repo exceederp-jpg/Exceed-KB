@@ -1,0 +1,15 @@
+{
+ "enum" : "ExtraDataSendType",
+ "values" : [
+  {
+   "id" : "SendInFieldsElement",
+   "ar" : "الإرسال في عنصر الحقول",
+   "en" : "Send In Fields Element"
+  },
+  {
+   "id" : "SendInJSONBody",
+   "ar" : "الإرسال في جسم JSON",
+   "en" : "Send In JSON Body"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "enum" : "FRMPriceListType",
+ "values" : [
+  {
+   "id" : "OceanFreight",
+   "ar" : "شحن بحري",
+   "en" : "Ocean Freight"
+  },
+  {
+   "id" : "CustomClearance",
+   "ar" : "تخليص جمركي",
+   "en" : "Custom Clearance"
+  },
+  {
+   "id" : "Trucking",
+   "ar" : "نقل بالشاحنات",
+   "en" : "Trucking"
+  },
+  {
+   "id" : "Genset",
+   "ar" : "مولدات",
+   "en" : "Genset"
+  },
+  {
+   "id" : "Courier",
+   "ar" : "البريد السريع",
+   "en" : "Courier"
+  },
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  }
+ ]
+}

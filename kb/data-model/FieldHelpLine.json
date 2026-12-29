@@ -1,0 +1,49 @@
+{
+ "entity" : "FieldHelpLine",
+ "table" : "FieldHelpLine",
+ "module" : "system-tables",
+ "en" : "Field Help Line",
+ "fields" : [
+  {
+   "id" : "arabicHelp",
+   "column" : "arabicHelp",
+   "ar" : "المساعدة عربي",
+   "en" : "Arabic Help",
+   "type" : "BigText"
+  },
+  {
+   "id" : "englishHelp",
+   "column" : "englishHelp",
+   "ar" : "المساعدة إنجليزي",
+   "en" : "English Help",
+   "type" : "BigText"
+  },
+  {
+   "id" : "entityList",
+   "column" : "entityList_id",
+   "ar" : "قائمة الأنواع",
+   "en" : "Entity List",
+   "type" : "Reference",
+   "refTo" : "EntityTypeList"
+  },
+  {
+   "id" : "fieldID",
+   "column" : "fieldID",
+   "ar" : " الحقل",
+   "en" : " On Field",
+   "type" : "FieldID"
+  },
+  {
+   "id" : "forType",
+   "column" : "forType",
+   "ar" : "للنوع",
+   "en" : "For Type",
+   "type" : "EntityType"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "entity" : "SectorParentLine",
+ "table" : "SectorParentLine",
+ "module" : "system-tables",
+ "en" : "Sector Parent Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

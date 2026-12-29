@@ -1,0 +1,15 @@
+{
+ "enum" : "UserFeedback",
+ "values" : [
+  {
+   "id" : "Like",
+   "ar" : "إعجاب",
+   "en" : "Like"
+  },
+  {
+   "id" : "Dislike",
+   "ar" : "عدم إعجاب",
+   "en" : "Dislike"
+  }
+ ]
+}

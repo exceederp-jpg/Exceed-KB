@@ -1,0 +1,15 @@
+{
+ "enum" : "Gender",
+ "values" : [
+  {
+   "id" : "Female",
+   "ar" : "أنثى",
+   "en" : "Female"
+  },
+  {
+   "id" : "Male",
+   "ar" : "ذكر",
+   "en" : "Male"
+  }
+ ]
+}

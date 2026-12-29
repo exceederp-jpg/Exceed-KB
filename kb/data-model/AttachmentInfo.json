@@ -1,0 +1,61 @@
+{
+ "entity" : "AttachmentInfo",
+ "table" : "AttachmentInfo",
+ "module" : "system-tables",
+ "ar" : "كل المرفقات بالنظام",
+ "en" : "All Attachments In System",
+ "fields" : [
+  {
+   "id" : "attachment",
+   "column" : "attachment_id",
+   "ar" : "مرفق",
+   "en" : "Attachment",
+   "type" : "Binary",
+   "refTo" : "LargeData"
+  },
+  {
+   "id" : "createdOn",
+   "column" : "createdOn",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Created On",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "fieldID",
+   "column" : "fieldID",
+   "ar" : " الحقل",
+   "en" : " On Field",
+   "type" : "FieldID"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lineNumber",
+   "column" : "lineNumber",
+   "ar" : "رقم السطر",
+   "en" : "Line Number",
+   "type" : "Integer"
+  },
+  {
+   "id" : "owner",
+   "columns" : [
+    "ownerActualCode",
+    " ownerCode",
+    " ownerEntityType",
+    " ownerId"
+   ],
+   "ar" : " مالك المستند",
+   "en" : " Document Owner",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "ownerEntry",
+   "column" : "ownerEntry_id",
+   "type" : "",
+   "refTo" : "EntitySystemEntry"
+  }
+ ]
+}

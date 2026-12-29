@@ -1,0 +1,21 @@
+{
+ "enum" : "AIChatMessageType",
+ "values" : [
+  {
+   "id" : "User",
+   "ar" : "مستخدم",
+   "en" : "User"
+  },
+  {
+   "id" : "Assistant"
+  },
+  {
+   "id" : "System",
+   "ar" : "نظامي",
+   "en" : "System"
+  },
+  {
+   "id" : "ToolExecutionResult"
+  }
+ ]
+}

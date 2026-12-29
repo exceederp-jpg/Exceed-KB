@@ -1,0 +1,21 @@
+{
+ "entity" : "POS.POSRegisteryUserLine",
+ "table" : "POSRegisteryUserLine",
+ "module" : "pos-app",
+ "en" : "POS Registery User Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "posUser",
+   "column" : "posUser_id",
+   "ar" : "مستخدم برنامج نقاط البيع",
+   "en" : "Point Of Sale User",
+   "type" : "Reference",
+   "refTo" : "POS.POSUser"
+  }
+ ]
+}

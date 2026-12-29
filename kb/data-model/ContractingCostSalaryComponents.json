@@ -1,0 +1,29 @@
+{
+ "entity" : "ContractingCostSalaryComponents",
+ "table" : "ContractingCostSalaryComponents",
+ "module" : "system-tables",
+ "en" : "Contracting Cost Salary Components",
+ "fields" : [
+  {
+   "id" : "componentType",
+   "column" : "componentType_id",
+   "ar" : "نوع المفرد",
+   "en" : "Component Type",
+   "type" : "Reference",
+   "refTo" : "SalaryComponentType"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "otherComponentEffectType",
+   "column" : "otherComponentEffectType",
+   "ar" : "معاملة المفردات من نوع أخرى",
+   "en" : "Other Component Effect Type",
+   "type" : "Enum",
+   "enum" : "OtherComponentEffectType"
+  }
+ ]
+}

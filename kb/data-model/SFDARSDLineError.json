@@ -1,0 +1,176 @@
+{
+ "entity" : "SFDARSDLineError",
+ "table" : "SFDARSDLineError",
+ "module" : "system-tables",
+ "ar" : "نتيجة تتبع الأدوية على مستوى الصنف",
+ "arPlural" : "نتائج تتبع الأدوية على مستوى الأصناف",
+ "en" : "SFDA RSD Line Result",
+ "enPlural" : "SFDA RSD Line Results",
+ "fields" : [
+  {
+   "id" : "batchNumber",
+   "column" : "batchNumber",
+   "ar" : "رقم التشغيلة",
+   "en" : "Batch Number",
+   "type" : "Text"
+  },
+  {
+   "id" : "docBatchNumber",
+   "column" : "docBatchNumber",
+   "ar" : "رقم التشغيلة في المستند",
+   "en" : "Document Batch Number",
+   "type" : "Text"
+  },
+  {
+   "id" : "docExpiryDate",
+   "column" : "docExpiryDate",
+   "ar" : "تاريخ الصلاحية في المستند",
+   "en" : "Document Expiry Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "docSerialNumber",
+   "column" : "docSerialNumber",
+   "ar" : "السريال في المستند",
+   "en" : "Document Serial Number",
+   "type" : "Text"
+  },
+  {
+   "id" : "errorDescription",
+   "column" : "errorDescription",
+   "ar" : "وصف الخطأ",
+   "en" : "Error Description",
+   "type" : "BigText"
+  },
+  {
+   "id" : "executionDate",
+   "column" : "executionDate",
+   "ar" : "تاريخ التنفيذ",
+   "en" : "Execution Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "expiryDate",
+   "column" : "expiryDate",
+   "ar" : "تاريخ الانتهاء",
+   "en" : "Expiry Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "gtin",
+   "column" : "gtin",
+   "ar" : "رقم GTIN",
+   "en" : "GTIN",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "isCancel",
+   "column" : "isCancel",
+   "ar" : "إلغاء",
+   "en" : "Cancel",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "item",
+   "column" : "item_id",
+   "ar" : "الصنف",
+   "en" : "Item",
+   "type" : "Reference",
+   "refTo" : "InvItem"
+  },
+  {
+   "id" : "notificationId",
+   "column" : "notificationId",
+   "ar" : "Notification ID",
+   "en" : "Notification ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "operation",
+   "column" : "operation",
+   "ar" : "عملية",
+   "en" : "Operation",
+   "type" : "Enum",
+   "enum" : "SFDARSDOperation"
+  },
+  {
+   "id" : "origin",
+   "columns" : [
+    "originActualCode",
+    " originCode",
+    " originEntityType",
+    " originId"
+   ],
+   "ar" : " # المستند",
+   "en" : " Document #",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "quantity",
+   "column" : "quantity",
+   "ar" : "الكمية",
+   "en" : "Quantity",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "reportTaskId",
+   "column" : "reportTaskId",
+   "type" : "ID"
+  },
+  {
+   "id" : "rsdConfig",
+   "column" : "rsdConfig_id",
+   "ar" : "إعدادات تتبع الأدوية",
+   "en" : "RSD Configuration",
+   "type" : "Reference",
+   "refTo" : "SFDARSDConfig"
+  },
+  {
+   "id" : "rsdResponseCode",
+   "column" : "rsdResponseCode",
+   "ar" : "كود الاستجابة من رصد",
+   "en" : "RSD Response Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "serialNumber",
+   "column" : "serialNumber",
+   "ar" : "الرقم المسلسل",
+   "en" : "Serial Number",
+   "type" : "Text"
+  },
+  {
+   "id" : "stakeholderWarehouse",
+   "column" : "stakeholderWarehouse_id",
+   "ar" : "مخزن الجهة المُبلِّغة",
+   "en" : "Stakeholder Warehouse",
+   "type" : "Reference",
+   "refTo" : "Warehouse"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "TaskStatus"
+  },
+  {
+   "id" : "submissionDate",
+   "column" : "submissionDate",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "succeeded",
+   "column" : "succeeded",
+   "ar" : "تم بنجاح",
+   "en" : "Succeeded",
+   "type" : "Boolean"
+  }
+ ]
+}

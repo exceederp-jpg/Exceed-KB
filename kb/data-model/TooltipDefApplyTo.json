@@ -1,0 +1,40 @@
+{
+ "entity" : "TooltipDefApplyTo",
+ "table" : "TooltipDefApplyTo",
+ "module" : "system-tables",
+ "en" : "Tooltip Def Apply To",
+ "fields" : [
+  {
+   "id" : "allowDisallow",
+   "column" : "allowDisallow",
+   "ar" : "سماح - منع",
+   "en" : "Allow - Disallow",
+   "type" : "Enum",
+   "enum" : "TooltipDefApplyToRange"
+  },
+  {
+   "id" : "applyTo",
+   "columns" : [
+    "applyToActualCode",
+    " applyToCode",
+    " applyToEntityType",
+    " applyToId"
+   ],
+   "ar" : "تطبق على",
+   "en" : "Apply To",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "inActive",
+   "column" : "inActive",
+   "ar" : "غير نشط",
+   "en" : "Inactive",
+   "type" : "Boolean"
+  }
+ ]
+}

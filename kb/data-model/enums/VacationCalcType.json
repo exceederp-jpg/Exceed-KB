@@ -1,0 +1,25 @@
+{
+ "enum" : "VacationCalcType",
+ "values" : [
+  {
+   "id" : "CalculatedBalance",
+   "ar" : "الرصيد المحسوب",
+   "en" : "Calculated Balance"
+  },
+  {
+   "id" : "VacationPeriodField",
+   "ar" : "حقل مدة الإجازة من سند الإجازة",
+   "en" : "Vacation Period From Vacation Document Field"
+  },
+  {
+   "id" : "ActualVacationPeriod",
+   "ar" : " مدة الإجازة الفعلية",
+   "en" : " Actual Vacation Period"
+  },
+  {
+   "id" : "ManualVacationPeriod",
+   "ar" : "مدة الإجازة يدويا",
+   "en" : "Manual Vacation Period"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "entity" : "BranchParentLine",
+ "table" : "BranchParentLine",
+ "module" : "system-tables",
+ "en" : "Branch Parent Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

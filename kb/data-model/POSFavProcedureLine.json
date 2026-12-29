@@ -1,0 +1,21 @@
+{
+ "entity" : "POSFavProcedureLine",
+ "table" : "POSFavProcedureLine",
+ "module" : "system-tables",
+ "en" : "POS Fav Procedure Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "posProcedure",
+   "column" : "posProcedure",
+   "ar" : "إجراء نقطة البيع",
+   "en" : "POS Procedure",
+   "type" : "Enum",
+   "enum" : "POSProcedures"
+  }
+ ]
+}

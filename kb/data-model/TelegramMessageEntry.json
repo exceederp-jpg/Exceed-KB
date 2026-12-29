@@ -1,0 +1,73 @@
+{
+ "entity" : "TelegramMessageEntry",
+ "table" : "TelegramMessageEntry",
+ "module" : "system-tables",
+ "en" : "Telegram Message Entry",
+ "fields" : [
+  {
+   "id" : "body",
+   "column" : "body",
+   "ar" : "Body",
+   "en" : "Body",
+   "type" : "BigText"
+  },
+  {
+   "id" : "chatId",
+   "column" : "chatId",
+   "ar" : "معرف المحادثة (Chat ID)",
+   "en" : "Chat ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "message",
+   "columns" : [
+    "messageActualCode",
+    " messageCode",
+    " messageEntityType",
+    " messageId"
+   ],
+   "ar" : "الرسالة",
+   "en" : "Message",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "messageState",
+   "column" : "messageState",
+   "ar" : "حالة الرسالة",
+   "en" : "Message Status",
+   "type" : "Enum",
+   "enum" : "TelegramMessageState"
+  },
+  {
+   "id" : "ownerRecord",
+   "columns" : [
+    "ownerRecordActualCode",
+    " ownerRecordCode",
+    " ownerRecordEntityType",
+    " ownerRecordId"
+   ],
+   "ar" : "منشئ من",
+   "en" : "Owner Record",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "submittedOn",
+   "column" : "submittedOn",
+   "ar" : "التاريخ",
+   "en" : "Submitted On",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "telegramMessageId",
+   "column" : "telegramMessageId",
+   "ar" : "معرف رسالة تيليجرام",
+   "en" : "Telegram Message ID",
+   "type" : "Text"
+  }
+ ]
+}

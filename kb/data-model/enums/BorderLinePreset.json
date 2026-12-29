@@ -1,0 +1,20 @@
+{
+ "enum" : "BorderLinePreset",
+ "values" : [
+  {
+   "id" : "None",
+   "ar" : "بدون",
+   "en" : "None"
+  },
+  {
+   "id" : "Outline",
+   "ar" : "خطوط خارجية فقط",
+   "en" : "Outline Border only"
+  },
+  {
+   "id" : "Inside",
+   "ar" : "خطوط داخلية فقط",
+   "en" : "Inside Border only"
+  }
+ ]
+}

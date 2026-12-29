@@ -1,0 +1,21 @@
+{
+ "entity" : "NotificationSite",
+ "table" : "NotificationSite",
+ "module" : "system-tables",
+ "en" : "Notification Site",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "replicationSite",
+   "column" : "replicationSite_id",
+   "ar" : "موقع التكرار",
+   "en" : "Replication Site",
+   "type" : "Reference",
+   "refTo" : "ReplicationSite"
+  }
+ ]
+}

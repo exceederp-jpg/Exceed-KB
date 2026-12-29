@@ -1,0 +1,61 @@
+{
+ "entity" : "GrantedDevice",
+ "table" : "GrantedDevice",
+ "module" : "system-tables",
+ "en" : "Granted Device",
+ "fields" : [
+  {
+   "id" : "createdDate",
+   "column" : "createdDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "expiryDate",
+   "column" : "expiryDate",
+   "ar" : "تاريخ الانتهاء",
+   "en" : "Expiry Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "graceExpiry",
+   "column" : "graceExpiry",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lastAccessDate",
+   "column" : "lastAccessDate",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "loginId",
+   "column" : "loginId",
+   "ar" : "كود المستخدم",
+   "en" : "Login Id",
+   "type" : "Text"
+  },
+  {
+   "id" : "password",
+   "column" : "password",
+   "ar" : "كلمة المرور",
+   "en" : "Password",
+   "type" : "Password"
+  },
+  {
+   "id" : "previousTokenHash",
+   "column" : "previousTokenHash",
+   "type" : "Text"
+  },
+  {
+   "id" : "tokenHash",
+   "column" : "tokenHash",
+   "type" : "Text"
+  }
+ ]
+}

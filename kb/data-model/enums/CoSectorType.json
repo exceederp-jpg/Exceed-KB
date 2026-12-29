@@ -1,0 +1,25 @@
+{
+ "enum" : "CoSectorType",
+ "values" : [
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  },
+  {
+   "id" : "Services",
+   "ar" : "خدمي",
+   "en" : "Services"
+  },
+  {
+   "id" : "Commercial",
+   "ar" : "تجاري",
+   "en" : "Commercial"
+  },
+  {
+   "id" : "Industrial",
+   "ar" : "صناعي",
+   "en" : "Industrial"
+  }
+ ]
+}

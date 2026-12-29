@@ -1,0 +1,20 @@
+{
+ "enum" : "AllowanceType",
+ "values" : [
+  {
+   "id" : "Applicaple",
+   "ar" : "مطبق",
+   "en" : "Applicable"
+  },
+  {
+   "id" : "Insured",
+   "ar" : "مؤمن",
+   "en" : "Insured"
+  },
+  {
+   "id" : "None",
+   "ar" : "بدون",
+   "en" : "None"
+  }
+ ]
+}

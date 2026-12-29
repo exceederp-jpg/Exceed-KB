@@ -1,0 +1,38 @@
+{
+ "entity" : "ItemMeasure",
+ "table" : "ItemMeasure",
+ "module" : "system-tables",
+ "en" : "Item Measure",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "invItem",
+   "column" : "invItem_id",
+   "ar" : " الصنف",
+   "en" : " Item",
+   "type" : "Reference",
+   "refTo" : "InvItem"
+  },
+  {
+   "id" : "lastUsed",
+   "column" : "lastUsed",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "measures",
+   "column" : "measures",
+   "ar" : "الأبعاد",
+   "en" : "Measures",
+   "type" : "Measures"
+  },
+  {
+   "id" : "originEntity",
+   "column" : "originEntity",
+   "type" : "ID"
+  }
+ ]
+}

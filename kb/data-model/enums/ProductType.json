@@ -1,0 +1,15 @@
+{
+ "enum" : "ProductType",
+ "values" : [
+  {
+   "id" : "BYProduct",
+   "ar" : "منتج آخر",
+   "en" : "By Product"
+  },
+  {
+   "id" : "COProduct",
+   "ar" : "منتج ثانوي",
+   "en" : "Co Product"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "VehicleState",
+ "values" : [
+  {
+   "id" : "Added",
+   "ar" : "مضافة",
+   "en" : "Added"
+  },
+  {
+   "id" : "Removed",
+   "ar" : "محذوفة",
+   "en" : "Removed"
+  },
+  {
+   "id" : "Accredited",
+   "ar" : "معتمدة",
+   "en" : "Accredited"
+  }
+ ]
+}

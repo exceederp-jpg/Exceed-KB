@@ -1,0 +1,21 @@
+{
+ "entity" : "POSTakingMainLine",
+ "table" : "POSTakingMainLine",
+ "module" : "system-tables",
+ "en" : "POS Taking Main Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "POSSalesHeaderField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "FATakingStatus",
+ "values" : [
+  {
+   "id" : "Started",
+   "ar" : "بدأ",
+   "en" : "Started"
+  },
+  {
+   "id" : "Ended",
+   "ar" : "منتهي",
+   "en" : "Ended"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "entity" : "NamaUserLastInfo",
+ "table" : "NamaUserLastInfo",
+ "module" : "system-tables",
+ "en" : "Nama User Last Info",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lastLoginDimensions",
+   "column" : "lastLoginDimensions",
+   "type" : "Text"
+  }
+ ]
+}

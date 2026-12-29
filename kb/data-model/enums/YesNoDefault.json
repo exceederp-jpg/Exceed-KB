@@ -1,0 +1,20 @@
+{
+ "enum" : "YesNoDefault",
+ "values" : [
+  {
+   "id" : "Yes",
+   "ar" : "نعم",
+   "en" : "Yes"
+  },
+  {
+   "id" : "No",
+   "ar" : "لا",
+   "en" : "No"
+  },
+  {
+   "id" : "DefaultValue",
+   "ar" : "Default Value",
+   "en" : "Default Value"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "JOSalesOrderLineType",
+ "values" : [
+  {
+   "id" : "Sub",
+   "ar" : "فرعية",
+   "en" : "Sub"
+  },
+  {
+   "id" : "Main",
+   "ar" : "رئيسية",
+   "en" : "Main"
+  }
+ ]
+}

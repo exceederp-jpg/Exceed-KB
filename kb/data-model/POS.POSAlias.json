@@ -1,0 +1,32 @@
+{
+ "entity" : "POS.POSAlias",
+ "table" : "POSAlias",
+ "module" : "pos-app",
+ "en" : "POS Alias",
+ "fields" : [
+  {
+   "id" : "entityCode",
+   "column" : "entityCode",
+   "ar" : " الكود",
+   "en" : " Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "entityId",
+   "column" : "entityId",
+   "type" : "ID"
+  },
+  {
+   "id" : "entityType",
+   "column" : "entityType",
+   "ar" : "النوع",
+   "en" : "Entity Type",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

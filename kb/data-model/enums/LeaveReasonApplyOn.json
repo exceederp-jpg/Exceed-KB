@@ -1,0 +1,35 @@
+{
+ "enum" : "LeaveReasonApplyOn",
+ "values" : [
+  {
+   "id" : "Vacation",
+   "ar" : "الإجازة",
+   "en" : "Vacation"
+  },
+  {
+   "id" : "Leave",
+   "ar" : "انصراف",
+   "en" : "Leave"
+  },
+  {
+   "id" : "Reward",
+   "ar" : "مكافأة",
+   "en" : "Reward"
+  },
+  {
+   "id" : "Penalty",
+   "ar" : "جزاء",
+   "en" : "Penalty"
+  },
+  {
+   "id" : "Suspension",
+   "ar" : "وقف عن العمل",
+   "en" : "Suspension"
+  },
+  {
+   "id" : "Mission",
+   "ar" : "مأمورية",
+   "en" : "Mission"
+  }
+ ]
+}

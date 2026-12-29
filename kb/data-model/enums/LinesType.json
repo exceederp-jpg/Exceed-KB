@@ -1,0 +1,20 @@
+{
+ "enum" : "LinesType",
+ "values" : [
+  {
+   "id" : "Materials",
+   "ar" : "مواد خام",
+   "en" : "Materials"
+  },
+  {
+   "id" : "IndirectMaterials",
+   "ar" : "مواد خام مساعدة",
+   "en" : "Indirect Materials"
+  },
+  {
+   "id" : "OutputsMaterials",
+   "ar" : "مخرجات",
+   "en" : "Output Materials"
+  }
+ ]
+}

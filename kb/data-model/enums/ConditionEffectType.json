@@ -1,0 +1,20 @@
+{
+ "enum" : "ConditionEffectType",
+ "values" : [
+  {
+   "id" : "Addition",
+   "ar" : "إضافة",
+   "en" : "Addition"
+  },
+  {
+   "id" : "Deduction",
+   "ar" : "استقطاع",
+   "en" : "Deduction"
+  },
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  }
+ ]
+}

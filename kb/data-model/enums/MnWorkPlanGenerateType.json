@@ -1,0 +1,20 @@
+{
+ "enum" : "MnWorkPlanGenerateType",
+ "values" : [
+  {
+   "id" : "BasedOnContractPriority",
+   "ar" : "إنشاء خطة الصيانة بناء على فترة العقد",
+   "en" : "Generate Work Plan Based On Contract Priority"
+  },
+  {
+   "id" : "BasedOnVisitTypeAndPriority",
+   "ar" : "إنشاء خطة الصيانة بناء على نوع الزيارة مع اعتبار فترة العقد",
+   "en" : "Generate Work Plan Based On Visit Type And Contract Priority"
+  },
+  {
+   "id" : "BasedOnVisitType",
+   "ar" : "إنشاء خطة الصيانة بناء على نوع الزيارة فقط",
+   "en" : "Generate Work Plan Based On Visit Type"
+  }
+ ]
+}

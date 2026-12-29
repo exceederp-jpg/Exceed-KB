@@ -1,0 +1,35 @@
+{
+ "enum" : "VacationFactor",
+ "values" : [
+  {
+   "id" : "PreVacation",
+   "ar" : "سابق لعطلة",
+   "en" : "Pre-Vacation"
+  },
+  {
+   "id" : "PostVacation",
+   "ar" : "لاحق لعطلة",
+   "en" : "Post-Vacation"
+  },
+  {
+   "id" : "PreOrPostVacation",
+   "ar" : "سابق أو لاحق لعطلة",
+   "en" : "Pre or Post Vacation"
+  },
+  {
+   "id" : "WithInVacation",
+   "ar" : "وسط عطلة",
+   "en" : "Within Vacation"
+  },
+  {
+   "id" : "MidWeek",
+   "ar" : "وسط أسبوع",
+   "en" : "Mid Week"
+  },
+  {
+   "id" : "None",
+   "ar" : "بدون",
+   "en" : "None"
+  }
+ ]
+}

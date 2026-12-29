@@ -1,0 +1,52 @@
+{
+ "entity" : "TaskScheduleExecutionLog",
+ "table" : "TaskScheduleExecutionLog",
+ "module" : "system-tables",
+ "arPlural" : "سجل تشغيل المهمة",
+ "en" : "Task Schedule Execution Log",
+ "enPlural" : "Task Schedule Execution Log",
+ "fields" : [
+  {
+   "id" : "endTime",
+   "column" : "endTime",
+   "ar" : "إلى",
+   "en" : "End Time",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "errorMessage",
+   "column" : "errorMessage",
+   "ar" : "رسالة الخطأ",
+   "en" : "Error Message",
+   "type" : "BigText"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "startTime",
+   "column" : "startTime",
+   "ar" : "من",
+   "en" : "Start Time",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "TaskScheduleExecutionStatus"
+  },
+  {
+   "id" : "taskSchedule",
+   "column" : "taskSchedule_id",
+   "ar" : "جدولة المهام",
+   "en" : "Task Schedule",
+   "type" : "Reference",
+   "refTo" : "TaskSchedule"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "entity" : "PaymentSubsidiaryTypeLine",
+ "table" : "PaymentSubsidiaryTypeLine",
+ "module" : "system-tables",
+ "en" : "Payment Subsidiary Type Line",
+ "fields" : [
+  {
+   "id" : "entityTypeDF",
+   "column" : "entityTypeDF",
+   "ar" : "النوع",
+   "en" : "Type",
+   "type" : "EntityType"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

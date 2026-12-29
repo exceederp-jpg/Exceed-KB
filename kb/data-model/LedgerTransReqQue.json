@@ -1,0 +1,35 @@
+{
+ "entity" : "LedgerTransReqQue",
+ "table" : "LedgerTransReqQue",
+ "module" : "system-tables",
+ "en" : "Ledger Trans Req Que",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "requestId",
+   "column" : "requestId",
+   "ar" : "Request Id",
+   "en" : "Request Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "requestXML",
+   "column" : "requestXML",
+   "ar" : "ملف الإرسال",
+   "en" : "Request XML",
+   "type" : "BigText"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "QueueEntryStatus"
+  }
+ ]
+}

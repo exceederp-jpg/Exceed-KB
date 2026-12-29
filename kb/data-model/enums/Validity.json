@@ -1,0 +1,15 @@
+{
+ "enum" : "Validity",
+ "values" : [
+  {
+   "id" : "Valid",
+   "ar" : "سارية",
+   "en" : "Valid"
+  },
+  {
+   "id" : "Expired",
+   "ar" : "منتهي",
+   "en" : "Expired"
+  }
+ ]
+}

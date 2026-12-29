@@ -1,0 +1,46 @@
+{
+ "entity" : "WMSPickingDocItemTotalPartialEntry",
+ "table" : "WMSPickingDocItemTotalPartialEntry",
+ "module" : "system-tables",
+ "ar" : "إجماليات الأصناف الجزئية",
+ "en" : "Partial Item Totals",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "locator",
+   "column" : "locator_id",
+   "ar" : "الموقع",
+   "en" : "Locator",
+   "type" : "Reference",
+   "refTo" : "Locator"
+  },
+  {
+   "id" : "mainEntryId",
+   "column" : "mainEntryId",
+   "type" : "ID"
+  },
+  {
+   "id" : "pickedQty",
+   "column" : "pickedQty",
+   "ar" : "الكمية المجهزة",
+   "en" : "Picked Quantity",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "user",
+   "columns" : [
+    "userActualCode",
+    " userCode",
+    " userEntityType",
+    " userId"
+   ],
+   "ar" : "المستخدم",
+   "en" : "User",
+   "type" : "Genericreference"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "POSNewScreenBrowser",
+ "values" : [
+  {
+   "id" : "MicrosoftEdge",
+   "ar" : "مايكروسوفت إيدج",
+   "en" : "Microsoft Edge"
+  },
+  {
+   "id" : "GoogleChrome",
+   "ar" : "جوجل كروم",
+   "en" : "Google Chrome"
+  },
+  {
+   "id" : "WindowsDefaultBrowser",
+   "ar" : "المتصفح الافتراضي في ويندوز",
+   "en" : "Windows Default Browser"
+  }
+ ]
+}

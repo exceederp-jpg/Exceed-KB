@@ -1,0 +1,13 @@
+{
+ "entity" : "AnalysisSetParentLine",
+ "table" : "AnalysisSetParentLine",
+ "module" : "system-tables",
+ "en" : "Analysis Set Parent Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "OfferReplacementPolicy",
+ "values" : [
+  {
+   "id" : "Prevented",
+   "ar" : "ممنوع",
+   "en" : "Prevented"
+  },
+  {
+   "id" : "ReplaceAll",
+   "ar" : "استبدال الكل",
+   "en" : "Replace All"
+  },
+  {
+   "id" : "ReplaceFree",
+   "ar" : "استبدال بأصناف مجانية",
+   "en" : "Replace Free Items"
+  }
+ ]
+}

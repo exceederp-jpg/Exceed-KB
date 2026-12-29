@@ -1,0 +1,20 @@
+{
+ "enum" : "TotalPosition",
+ "values" : [
+  {
+   "id" : "NONE",
+   "ar" : "بدون",
+   "en" : "None"
+  },
+  {
+   "id" : "START",
+   "ar" : "بدء",
+   "en" : "Start"
+  },
+  {
+   "id" : "END",
+   "ar" : "انتهاء",
+   "en" : "End"
+  }
+ ]
+}

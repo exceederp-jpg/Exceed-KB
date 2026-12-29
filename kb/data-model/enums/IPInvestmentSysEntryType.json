@@ -1,0 +1,19 @@
+{
+ "enum" : "IPInvestmentSysEntryType",
+ "values" : [
+  {
+   "id" : "Capital"
+  },
+  {
+   "id" : "Status",
+   "ar" : "الحالة",
+   "en" : "Status"
+  },
+  {
+   "id" : "Profit"
+  },
+  {
+   "id" : "Update"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "enum" : "SalarySheetStatus",
+ "values" : [
+  {
+   "id" : "Draft",
+   "ar" : "مسودة",
+   "en" : "Draft"
+  },
+  {
+   "id" : "Stable",
+   "ar" : "ثابت",
+   "en" : "Stable"
+  },
+  {
+   "id" : "WaitingApproval",
+   "ar" : "بانتظار الموافقة",
+   "en" : "Waiting Approval"
+  },
+  {
+   "id" : "WithoutSalarySheet",
+   "ar" : "بدون سجل راتب",
+   "en" : "Without Salary Sheet"
+  }
+ ]
+}

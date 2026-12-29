@@ -1,0 +1,20 @@
+{
+ "enum" : "TestConclusion",
+ "values" : [
+  {
+   "id" : "Passed",
+   "ar" : "ناجح",
+   "en" : "Passed"
+  },
+  {
+   "id" : "PartialPassed",
+   "ar" : "ناجح جزئيا",
+   "en" : "Partially Passed"
+  },
+  {
+   "id" : "Failed",
+   "ar" : "راسب",
+   "en" : "Failed"
+  }
+ ]
+}

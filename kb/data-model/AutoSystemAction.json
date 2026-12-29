@@ -1,0 +1,44 @@
+{
+ "entity" : "AutoSystemAction",
+ "table" : "AutoSystemAction",
+ "module" : "system-tables",
+ "en" : "Auto System Action",
+ "fields" : [
+  {
+   "id" : "actionDescription",
+   "column" : "actionDescription",
+   "ar" : "الوصف",
+   "en" : "Action description",
+   "type" : "BigText"
+  },
+  {
+   "id" : "actionName",
+   "column" : "actionName",
+   "ar" : "الحدث",
+   "en" : "Action",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "submissionDate",
+   "column" : "submissionDate",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "targetRecord",
+   "columns" : [
+    "targetRecordActualCode",
+    " targetRecordCode",
+    " targetRecordEntityType",
+    " targetRecordId"
+   ],
+   "ar" : "السجل",
+   "en" : "Target Record",
+   "type" : "Genericreference"
+  }
+ ]
+}

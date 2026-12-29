@@ -1,0 +1,15 @@
+{
+ "enum" : "FacilityDescription",
+ "values" : [
+  {
+   "id" : "Main",
+   "ar" : "رئيسية",
+   "en" : "Main"
+  },
+  {
+   "id" : "Branch",
+   "ar" : "فرع",
+   "en" : "Branch"
+  }
+ ]
+}

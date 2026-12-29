@@ -1,0 +1,15 @@
+{
+ "enum" : "ReportPageOrientation",
+ "values" : [
+  {
+   "id" : "PORTRAIT",
+   "ar" : "PORTRAIT",
+   "en" : "Portrait"
+  },
+  {
+   "id" : "LANDSCAPE",
+   "ar" : "LANDSCAPE",
+   "en" : "Landscape"
+  }
+ ]
+}

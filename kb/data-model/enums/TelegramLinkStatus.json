@@ -1,0 +1,25 @@
+{
+ "enum" : "TelegramLinkStatus",
+ "values" : [
+  {
+   "id" : "Pending",
+   "ar" : "معلق",
+   "en" : "Pending"
+  },
+  {
+   "id" : "Linked",
+   "ar" : "تم الربط",
+   "en" : "Linked"
+  },
+  {
+   "id" : "OptedOut",
+   "ar" : "ألغى الاشتراك",
+   "en" : "Opted Out"
+  },
+  {
+   "id" : "NumberChanged",
+   "ar" : "تم تغيير الرقم",
+   "en" : "Number Changed"
+  }
+ ]
+}

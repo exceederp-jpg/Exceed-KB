@@ -1,0 +1,37 @@
+{
+ "entity" : "SysPORelatedDocLine",
+ "table" : "SysPORelatedDocLine",
+ "module" : "system-tables",
+ "en" : "Sys PO Related Doc Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "prodOrdId",
+   "column" : "prodOrdId",
+   "type" : "ID"
+  },
+  {
+   "id" : "relatedDoc",
+   "columns" : [
+    "relActualCode",
+    " relCode",
+    " relEntityType",
+    " relId"
+   ],
+   "ar" : "المستند",
+   "en" : "Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "Date"
+  }
+ ]
+}

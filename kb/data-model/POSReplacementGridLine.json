@@ -1,0 +1,29 @@
+{
+ "entity" : "POSReplacementGridLine",
+ "table" : "POSReplacementGridLine",
+ "module" : "system-tables",
+ "en" : "POS Replacement Grid Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "PosSalesGridField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "widthSize",
+   "column" : "widthSize",
+   "ar" : "مقاس العرض",
+   "en" : "Width Size",
+   "type" : "Enum",
+   "enum" : "GridSizeEnum"
+  }
+ ]
+}

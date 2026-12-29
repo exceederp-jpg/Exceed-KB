@@ -1,0 +1,18 @@
+{
+ "enum" : "TelegramMessageState",
+ "values" : [
+  {
+   "id" : "Sent",
+   "ar" : "تم إرساله",
+   "en" : "Sent"
+  },
+  {
+   "id" : "Failed",
+   "ar" : "فشل",
+   "en" : "Failed"
+  },
+  {
+   "id" : "Blocked"
+  }
+ ]
+}

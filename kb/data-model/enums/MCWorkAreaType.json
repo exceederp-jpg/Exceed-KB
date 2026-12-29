@@ -1,0 +1,50 @@
+{
+ "enum" : "MCWorkAreaType",
+ "values" : [
+  {
+   "id" : "UnitComponentBranch",
+   "ar" : "المكونات الفرعية الوحدات",
+   "en" : "Unit Component Branch"
+  },
+  {
+   "id" : "UnitComponent",
+   "ar" : "محتوى الوحدة",
+   "en" : "Unit component"
+  },
+  {
+   "id" : "Floor",
+   "ar" : "طابق",
+   "en" : "Floor"
+  },
+  {
+   "id" : "Unit",
+   "ar" : "وحدة",
+   "en" : "Unit"
+  },
+  {
+   "id" : "Building",
+   "ar" : "مبنى",
+   "en" : "Building"
+  },
+  {
+   "id" : "garage",
+   "ar" : "الجراج",
+   "en" : "Garage"
+  },
+  {
+   "id" : "Square",
+   "ar" : "مربع",
+   "en" : "Square"
+  },
+  {
+   "id" : "Block",
+   "ar" : "بلوك",
+   "en" : "Block"
+  },
+  {
+   "id" : "Land",
+   "ar" : "قطعة أرض",
+   "en" : "Land"
+  }
+ ]
+}

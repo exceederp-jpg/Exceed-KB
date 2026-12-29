@@ -1,0 +1,55 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Glob",
+      "Grep",
+      "Write(./output/**)",
+      "Edit(./output/**)",
+      "Bash(grep:*)",
+      "Bash(rg:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(ls:*)",
+      "Bash(wc:*)",
+      "Bash(sort:*)",
+      "Bash(uniq:*)"
+    ],
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Edit(./kb/**)",
+      "Write(./kb/**)",
+      "Edit(./.claude/**)",
+      "Write(./.claude/**)",
+      "Edit(./CLAUDE.md)",
+      "Write(./CLAUDE.md)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -Command '$d = $env:CLAUDE_PROJECT_DIR; if (-not $d) { $d = $PWD }; & (Join-Path $d .claude/hooks/scope-reminder.ps1); exit $LASTEXITCODE'",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -Command '$d = $env:CLAUDE_PROJECT_DIR; if (-not $d) { $d = $PWD }; & (Join-Path $d .claude/hooks/tool-guard.ps1); exit $LASTEXITCODE'",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

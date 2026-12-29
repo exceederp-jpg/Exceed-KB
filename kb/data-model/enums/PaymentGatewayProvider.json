@@ -1,0 +1,16 @@
+{
+ "enum" : "PaymentGatewayProvider",
+ "values" : [
+  {
+   "id" : "NearPay"
+  },
+  {
+   "id" : "InterPay"
+  },
+  {
+   "id" : "Geidea",
+   "ar" : "جيديا",
+   "en" : "Geidea"
+  }
+ ]
+}

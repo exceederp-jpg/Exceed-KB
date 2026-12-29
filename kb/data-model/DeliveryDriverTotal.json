@@ -1,0 +1,84 @@
+{
+ "entity" : "DeliveryDriverTotal",
+ "table" : "DeliveryDriverTotal",
+ "module" : "system-tables",
+ "en" : "Delivery Driver Total",
+ "fields" : [
+  {
+   "id" : "deliveryCar",
+   "column" : "deliveryCar_id",
+   "ar" : " سيارة توصيل",
+   "en" : " Delivery Car",
+   "type" : "Reference",
+   "refTo" : "DeliveryCar"
+  },
+  {
+   "id" : "deliveryDate",
+   "column" : "deliveryDate",
+   "ar" : "تاريخ التوصيل",
+   "en" : "Delivery Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "deliveryOrganization",
+   "column" : "deliveryOrganization_id",
+   "ar" : " منظمة التوصيل للسائقين",
+   "en" : " Delivery Organization File",
+   "type" : "Reference",
+   "refTo" : "DeliveryOrganization"
+  },
+  {
+   "id" : "deliveryRegion",
+   "column" : "deliveryRegion_id",
+   "ar" : "منطقة التوصيل",
+   "en" : "Delivery Region",
+   "type" : "Reference",
+   "refTo" : "AddressRegion"
+  },
+  {
+   "id" : "driver",
+   "column" : "driver_id",
+   "ar" : "السائق",
+   "en" : "Driver",
+   "type" : "Reference",
+   "refTo" : "Employee"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "maxQtyToDeliver",
+   "column" : "maxQtyToDeliver",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "remaining",
+   "column" : "remaining",
+   "ar" : "المتبقي",
+   "en" : "Remaining",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "requested",
+   "column" : "requested",
+   "ar" : "المطلوب",
+   "en" : "Requested",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "searchIdx",
+   "column" : "searchIdx",
+   "type" : "Text"
+  },
+  {
+   "id" : "workday",
+   "column" : "workday",
+   "ar" : "يوم عمل",
+   "en" : "Work day",
+   "type" : "Enum",
+   "enum" : "NamaDayOfWeek"
+  }
+ ]
+}

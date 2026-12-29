@@ -1,0 +1,15 @@
+{
+ "enum" : "POSSalesReturnType",
+ "values" : [
+  {
+   "id" : "Cash",
+   "ar" : "كاش",
+   "en" : "Cash"
+  },
+  {
+   "id" : "ToCreditNote",
+   "ar" : "إلى إشعار",
+   "en" : "To Credit Note"
+  }
+ ]
+}

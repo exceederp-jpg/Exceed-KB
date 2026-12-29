@@ -1,0 +1,20 @@
+{
+ "enum" : "QuantityToSendType",
+ "values" : [
+  {
+   "id" : "ZeroQuantityIfLessThanMin",
+   "ar" : "الكمية بصفر(تصفير الكمية في ماجنتو إذا وصلت الكمية إلى قيمة تساوي أو أقل من أقل كمية للإرسال)",
+   "en" : "Zero Quantity(If Quantity Reached to Less or equal Minimum Quantity)"
+  },
+  {
+   "id" : "QuantityMinusMinQty",
+   "ar" : "الكمية - أقل كمية للإرسال",
+   "en" : "Quantity - minQtyToSend"
+  },
+  {
+   "id" : "MaxOfQtyAndMinQty",
+   "ar" : "أعلى قيمة من الكمية وأقل كمية للإرسال",
+   "en" : "Maximum Of Quantity And Minimum Quantity"
+  }
+ ]
+}

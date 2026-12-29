@@ -1,0 +1,15 @@
+{
+ "enum" : "MCEquipmentCategory",
+ "values" : [
+  {
+   "id" : "Tool",
+   "ar" : "أداة",
+   "en" : "Tool"
+  },
+  {
+   "id" : "Equipment",
+   "ar" : "معدة",
+   "en" : "Equipment"
+  }
+ ]
+}

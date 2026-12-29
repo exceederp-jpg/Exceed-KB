@@ -1,0 +1,34 @@
+{
+ "entity" : "POS.ItemLine",
+ "table" : "ItemLine",
+ "module" : "pos-app",
+ "en" : "Item Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "itemCode",
+   "column" : "itemCode",
+   "ar" : " الكود",
+   "en" : " Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "itemName",
+   "column" : "itemName",
+   "ar" : "اسم الصنف",
+   "en" : "Item Name",
+   "type" : "Text"
+  },
+  {
+   "id" : "price",
+   "column" : "price",
+   "ar" : "السعر",
+   "en" : "Price",
+   "type" : "Text"
+  }
+ ]
+}

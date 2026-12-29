@@ -1,0 +1,29 @@
+{
+ "entity" : "DeliveryStatusEventLine",
+ "table" : "DeliveryStatusEventLine",
+ "module" : "system-tables",
+ "en" : "Delivery Status Event Line",
+ "fields" : [
+  {
+   "id" : "event",
+   "column" : "event_id",
+   "ar" : "event",
+   "en" : "Event",
+   "type" : "Reference",
+   "refTo" : "IPSEvent"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "DLVDeliveryDocumentStatus"
+  }
+ ]
+}

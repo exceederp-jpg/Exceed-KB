@@ -1,0 +1,42 @@
+{
+ "entity" : "AggrRewardPenaltieLine",
+ "table" : "AggrRewardPenaltieLine",
+ "module" : "system-tables",
+ "en" : "Aggr Reward Penaltie Line Ref",
+ "fields" : [
+  {
+   "id" : "employee",
+   "column" : "employee_id",
+   "ar" : "الموظف",
+   "en" : "Employee",
+   "type" : "Reference",
+   "refTo" : "Employee"
+  },
+  {
+   "id" : "finalValue",
+   "column" : "finalValue",
+   "ar" : "القيمة النهائية",
+   "en" : "Final Value",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "issuedValue",
+   "column" : "issuedValue",
+   "ar" : "ما تم صرفه",
+   "en" : "Issued Value",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "remainingValue",
+   "column" : "remainingValue",
+   "ar" : "المتبقي",
+   "en" : "Remaining Value",
+   "type" : "Decimal"
+  }
+ ]
+}

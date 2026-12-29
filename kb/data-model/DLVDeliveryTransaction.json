@@ -1,0 +1,88 @@
+{
+ "entity" : "DLVDeliveryTransaction",
+ "table" : "DLVDeliveryTransaction",
+ "module" : "system-tables",
+ "en" : "DLV Delivery Transaction",
+ "fields" : [
+  {
+   "id" : "creationDate",
+   "column" : "creationDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "deliveredBy",
+   "column" : "deliveredBy_id",
+   "type" : "Reference",
+   "refTo" : "Employee"
+  },
+  {
+   "id" : "deliveredByCar",
+   "column" : "deliveredByCar_id",
+   "type" : "Reference",
+   "refTo" : "DeliveryCar"
+  },
+  {
+   "id" : "deliveryDocument",
+   "columns" : [
+    "deliveryDocumentActualCode",
+    " deliveryDocumentCode",
+    " deliveryDocumentEntityType",
+    " deliveryDocumentId"
+   ],
+   "ar" : "المستند الموصل",
+   "en" : "Delivery Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "deliveryEntryId",
+   "column" : "deliveryEntryId",
+   "type" : "ID"
+  },
+  {
+   "id" : "deliveryStatus",
+   "column" : "deliveryStatus",
+   "ar" : "نوع الإجراء",
+   "en" : "Delivery Status",
+   "type" : "Enum",
+   "enum" : "DLVDeliveredStatus"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "origin",
+   "columns" : [
+    "originActualCode",
+    " originCode",
+    " originEntityType",
+    " originId"
+   ],
+   "ar" : " # المستند",
+   "en" : " Document #",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "retryDeliveryDateTime",
+   "column" : "retryDeliveryDateTime",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "shipment",
+   "column" : "shipment",
+   "ar" : " شحنة",
+   "en" : " Shipment",
+   "type" : "Text"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "Date"
+  }
+ ]
+}

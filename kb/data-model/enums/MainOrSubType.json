@@ -1,0 +1,15 @@
+{
+ "enum" : "MainOrSubType",
+ "values" : [
+  {
+   "id" : "Main",
+   "ar" : "رئيسية",
+   "en" : "Main"
+  },
+  {
+   "id" : "Sub",
+   "ar" : "فرعية",
+   "en" : "Sub"
+  }
+ ]
+}

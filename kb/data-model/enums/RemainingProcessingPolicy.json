@@ -1,0 +1,25 @@
+{
+ "enum" : "RemainingProcessingPolicy",
+ "values" : [
+  {
+   "id" : "AddToFirstInstallement",
+   "ar" : "يضاف للقسط الأول",
+   "en" : "Add To First Installment"
+  },
+  {
+   "id" : "AddToLastInstallement",
+   "ar" : "يضاف للقسط الأخير",
+   "en" : "Add To Last Installment"
+  },
+  {
+   "id" : "NewInstallementInFirst",
+   "ar" : "قسط أول منفرد",
+   "en" : "New Installment In First"
+  },
+  {
+   "id" : "NewInstallementInlast",
+   "ar" : "قسط أخير منفرد",
+   "en" : "New Installment In Last"
+  }
+ ]
+}

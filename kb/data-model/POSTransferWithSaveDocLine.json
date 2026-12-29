@@ -1,0 +1,20 @@
+{
+ "entity" : "POSTransferWithSaveDocLine",
+ "table" : "POSTransferWithSaveDocLine",
+ "module" : "system-tables",
+ "en" : "POS Transfer With Save Doc Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "type",
+   "column" : "type",
+   "ar" : "النوع",
+   "en" : "Type",
+   "type" : "EntityType"
+  }
+ ]
+}

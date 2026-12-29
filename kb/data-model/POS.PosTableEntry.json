@@ -1,0 +1,55 @@
+{
+ "entity" : "POS.PosTableEntry",
+ "table" : "PosTableEntry",
+ "module" : "pos-app",
+ "en" : "Pos Table Entry",
+ "fields" : [
+  {
+   "id" : "busyTable",
+   "column" : "busyTable",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "documentCode",
+   "column" : "documentCode",
+   "ar" : "رقم المستند",
+   "en" : "Document Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "documentId",
+   "column" : "documentId",
+   "type" : "ID"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "posTable",
+   "column" : "posTable_id",
+   "ar" : "طاولة نقاط البيع",
+   "en" : "POS Table",
+   "type" : "Reference",
+   "refTo" : "POS.POSTable"
+  },
+  {
+   "id" : "reservationFrom",
+   "column" : "reservationFrom",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "reservationTo",
+   "column" : "reservationTo",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "DateAndTime"
+  }
+ ]
+}

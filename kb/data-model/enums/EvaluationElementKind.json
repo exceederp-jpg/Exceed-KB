@@ -1,0 +1,15 @@
+{
+ "enum" : "EvaluationElementKind",
+ "values" : [
+  {
+   "id" : "Goal",
+   "ar" : "هدف",
+   "en" : "Goal"
+  },
+  {
+   "id" : "Competency",
+   "ar" : "جدارة",
+   "en" : "Competency"
+  }
+ ]
+}

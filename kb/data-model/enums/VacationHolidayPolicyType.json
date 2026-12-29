@@ -1,0 +1,20 @@
+{
+ "enum" : "VacationHolidayPolicyType",
+ "values" : [
+  {
+   "id" : "LikeBalance",
+   "ar" : "مثل الأرصدة",
+   "en" : "Like Balances"
+  },
+  {
+   "id" : "IncludedInBalance",
+   "ar" : "تشمل",
+   "en" : "Include"
+  },
+  {
+   "id" : "ExcludedFromBalance",
+   "ar" : "لا تشمل",
+   "en" : "Exclude"
+  }
+ ]
+}

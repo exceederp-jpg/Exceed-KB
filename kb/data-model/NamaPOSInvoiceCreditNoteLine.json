@@ -1,0 +1,27 @@
+{
+ "entity" : "NamaPOSInvoiceCreditNoteLine",
+ "table" : "NamaPOSInvoiceCreditNoteLine",
+ "module" : "system-tables",
+ "en" : "Nama POS Invoice Credit Note Line",
+ "fields" : [
+  {
+   "id" : "creditNoteCode",
+   "column" : "creditNoteCode",
+   "ar" : "رقم",
+   "en" : "Credit Note Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "creditNoteValue",
+   "column" : "creditNoteValue",
+   "ar" : "قيمة",
+   "en" : "Credit Note Value",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

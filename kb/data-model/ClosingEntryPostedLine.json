@@ -1,0 +1,38 @@
+{
+ "entity" : "ClosingEntryPostedLine",
+ "table" : "ClosingEntryPostedLine",
+ "module" : "system-tables",
+ "en" : "Closing Entry Posted Line",
+ "fields" : [
+  {
+   "id" : "closingEntry_id",
+   "column" : "closingEntry_id",
+   "type" : "ID"
+  },
+  {
+   "id" : "entry",
+   "column" : "entry_id",
+   "ar" : "سند القيد",
+   "en" : "Journal Entry",
+   "type" : "Reference",
+   "refTo" : "JournalEntry"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lineNumber",
+   "column" : "lineNumber",
+   "ar" : "رقم السطر",
+   "en" : "Line Number",
+   "type" : "Integer"
+  },
+  {
+   "id" : "replEntryId",
+   "column" : "replEntryId",
+   "type" : "ID"
+  }
+ ]
+}

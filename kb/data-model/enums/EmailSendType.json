@@ -1,0 +1,15 @@
+{
+ "enum" : "EmailSendType",
+ "values" : [
+  {
+   "id" : "SendReport",
+   "ar" : "إرسال تقرير",
+   "en" : "Send Report"
+  },
+  {
+   "id" : "SendForm",
+   "ar" : "إرسال نموذج",
+   "en" : "Send Form"
+  }
+ ]
+}

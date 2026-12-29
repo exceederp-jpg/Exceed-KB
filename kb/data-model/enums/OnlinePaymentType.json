@@ -1,0 +1,25 @@
+{
+ "enum" : "OnlinePaymentType",
+ "values" : [
+  {
+   "id" : "KNet",
+   "ar" : "K-Net",
+   "en" : "K-Net"
+  },
+  {
+   "id" : "MyFatoorah",
+   "ar" : "My Fatoorah",
+   "en" : "My Fatoorah"
+  },
+  {
+   "id" : "Geidea",
+   "ar" : "جيديا",
+   "en" : "Geidea"
+  },
+  {
+   "id" : "Tamara",
+   "ar" : "تمارا",
+   "en" : "Tamara"
+  }
+ ]
+}

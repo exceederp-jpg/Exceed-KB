@@ -1,0 +1,15 @@
+{
+ "enum" : "PostponeType",
+ "values" : [
+  {
+   "id" : "PostponeInstallment",
+   "ar" : "تأجيل",
+   "en" : "Postpone Installment"
+  },
+  {
+   "id" : "RescheduleInstallment",
+   "ar" : "إعادة جدولة",
+   "en" : "Reschedule Installment"
+  }
+ ]
+}

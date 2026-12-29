@@ -1,0 +1,35 @@
+{
+ "enum" : "TaxAuthorityEntityStatusType",
+ "values" : [
+  {
+   "id" : "Sent",
+   "ar" : "تم إرساله",
+   "en" : "Sent"
+  },
+  {
+   "id" : "NotSent",
+   "ar" : "لم يرسل بعد",
+   "en" : "Not Sent"
+  },
+  {
+   "id" : "NotValidSent",
+   "ar" : "لم يتم إرساله بشكل صحيح",
+   "en" : "Not Sent Correctly"
+  },
+  {
+   "id" : "Cancelled",
+   "ar" : "ملغي",
+   "en" : "Cancelled"
+  },
+  {
+   "id" : "Rejected",
+   "ar" : "مرفوض",
+   "en" : "Rejected"
+  },
+  {
+   "id" : "RejectedByReceiver",
+   "ar" : "مرفوض من المستلم",
+   "en" : "Rejected By Receiver"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "POSPaymentDocType",
+ "values" : [
+  {
+   "id" : "FromRegister",
+   "ar" : "من الماكينة",
+   "en" : "From Register"
+  },
+  {
+   "id" : "FromCurrentEmployee",
+   "ar" : "من الموظف الحالي",
+   "en" : "From Current Employee"
+  },
+  {
+   "id" : "ToCreditNote",
+   "ar" : "إلى إشعار",
+   "en" : "To Credit Note"
+  }
+ ]
+}

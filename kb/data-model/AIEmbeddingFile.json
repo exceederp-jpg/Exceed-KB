@@ -1,0 +1,47 @@
+{
+ "entity" : "AIEmbeddingFile",
+ "table" : "AIEmbeddingFile",
+ "module" : "system-tables",
+ "en" : "AI Embedding File",
+ "fields" : [
+  {
+   "id" : "createdByUser",
+   "columns" : [
+    "createdByUserActualCode",
+    " createdByUserCode",
+    " createdByUserEntityType",
+    " createdByUserId"
+   ],
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "creationDate",
+   "column" : "creationDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "embeddingFile",
+   "column" : "embeddingFile_id",
+   "type" : "Binary",
+   "refTo" : "LargeData"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "originalFile",
+   "column" : "originalFile_id",
+   "type" : "Binary",
+   "refTo" : "LargeData"
+  },
+  {
+   "id" : "originalFileHash",
+   "column" : "originalFileHash",
+   "type" : "Text"
+  }
+ ]
+}

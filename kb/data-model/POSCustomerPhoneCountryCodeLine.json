@@ -1,0 +1,34 @@
+{
+ "entity" : "POSCustomerPhoneCountryCodeLine",
+ "table" : "POSCustomerPhoneCountryCodeLine",
+ "module" : "system-tables",
+ "en" : "POS Customer Phone Country Code Line",
+ "fields" : [
+  {
+   "id" : "arabicName",
+   "column" : "arabicName",
+   "ar" : "الاسم العربي",
+   "en" : "Arabic Name",
+   "type" : "Text"
+  },
+  {
+   "id" : "countryCode",
+   "column" : "countryCode",
+   "ar" : "كود الدولة",
+   "en" : "Country Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "englishName",
+   "column" : "englishName",
+   "ar" : "الاسم الإنجليزي",
+   "en" : "English Name",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

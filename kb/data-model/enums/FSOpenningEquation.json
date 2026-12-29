@@ -1,0 +1,15 @@
+{
+ "enum" : "FSOpenningEquation",
+ "values" : [
+  {
+   "id" : "None",
+   "ar" : "بدون",
+   "en" : "None"
+  },
+  {
+   "id" : "OpenningBalanceAtTheFirstPeriod",
+   "ar" : "الرصيد الافتتاحي لأول فترة",
+   "en" : "Opening Balance At The First Period"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "AddingExpenseItemOptions",
+ "values" : [
+  {
+   "id" : "AlwaysAdd",
+   "ar" : "إضافة دائما",
+   "en" : "Always Add"
+  },
+  {
+   "id" : "IfFoundPreviousInCurrentProcess",
+   "ar" : "إذا ظهر سابقا في سطر في نفس العملية",
+   "en" : "If Found Previous In Line In Current Process"
+  },
+  {
+   "id" : "IfFoundBefore",
+   "ar" : "إذا ظهر سابقا في أي سطر لأي عملية",
+   "en" : "If Found Before In Any Line"
+  }
+ ]
+}

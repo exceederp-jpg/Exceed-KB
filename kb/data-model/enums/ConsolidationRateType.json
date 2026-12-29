@@ -1,0 +1,20 @@
+{
+ "enum" : "ConsolidationRateType",
+ "values" : [
+  {
+   "id" : "Closing",
+   "ar" : "إغلاق",
+   "en" : "Closing"
+  },
+  {
+   "id" : "Average",
+   "ar" : "متوسط",
+   "en" : "Average"
+  },
+  {
+   "id" : "Historical",
+   "ar" : "تاريخي",
+   "en" : "Historical"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "entity" : "AtheerRequestLog",
+ "table" : "AtheerRequestLog",
+ "module" : "system-tables",
+ "en" : "Atheer Request Log",
+ "fields" : [
+  {
+   "id" : "callType",
+   "column" : "callType",
+   "type" : "Text"
+  },
+  {
+   "id" : "doc",
+   "columns" : [
+    "docActualCode",
+    " docCode",
+    " docEntityType",
+    " docId"
+   ],
+   "ar" : "المستند",
+   "en" : "Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "magentoSite",
+   "column" : "magentoSite_id",
+   "ar" : " Magento Site",
+   "en" : " Magento Site",
+   "type" : "Reference",
+   "refTo" : "MAGMagentoSite"
+  },
+  {
+   "id" : "requestBody",
+   "column" : "requestBody",
+   "ar" : "Request Body",
+   "en" : "Request Body",
+   "type" : "BigText"
+  },
+  {
+   "id" : "requestDate",
+   "column" : "requestDate",
+   "ar" : "تاريخ الطلب",
+   "en" : "Request Date",
+   "type" : "DateAndTime"
+  }
+ ]
+}

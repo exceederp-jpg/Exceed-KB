@@ -1,0 +1,21 @@
+{
+ "entity" : "POSOrderReservationMainLine",
+ "table" : "POSOrderReservationMainLine",
+ "module" : "system-tables",
+ "en" : "POS Order Reservation Main Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "POSSalesHeaderField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "CRMCompOrSugestion",
+ "values" : [
+  {
+   "id" : "Complaint",
+   "ar" : "شكوى",
+   "en" : "Complaint"
+  },
+  {
+   "id" : "sugestion",
+   "ar" : "اقتراح",
+   "en" : "suggestion"
+  },
+  {
+   "id" : "Remark",
+   "ar" : "ملاحظة",
+   "en" : "Remark"
+  }
+ ]
+}

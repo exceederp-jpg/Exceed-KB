@@ -1,0 +1,25 @@
+{
+ "enum" : "MnCurrentStatusType",
+ "values" : [
+  {
+   "id" : "Reviewed",
+   "ar" : "تم المراجعة",
+   "en" : "Reviewed"
+  },
+  {
+   "id" : "PendingReview",
+   "ar" : "منتهي بانتظار المراجعة",
+   "en" : "Pending Review"
+  },
+  {
+   "id" : "Rejected",
+   "ar" : "مرفوض",
+   "en" : "Rejected"
+  },
+  {
+   "id" : "EndedWithCustomerApproval",
+   "ar" : "منتهي بموافقة العميل",
+   "en" : "Ended With Customer Approval"
+  }
+ ]
+}

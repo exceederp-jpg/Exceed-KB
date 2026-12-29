@@ -1,0 +1,176 @@
+{
+ "entity" : "DimensionsBalance",
+ "table" : "DimensionsBalance",
+ "module" : "system-tables",
+ "en" : "Dimensions Balance",
+ "fields" : [
+  {
+   "id" : "account",
+   "column" : "account_id",
+   "ar" : " حساب",
+   "en" : " Account",
+   "type" : "Reference",
+   "refTo" : "Account"
+  },
+  {
+   "id" : "analysisSet",
+   "column" : "analysisSet_id",
+   "ar" : "المجموعة التحليلية",
+   "en" : "Analysis set",
+   "type" : "Reference",
+   "refTo" : "AnalysisSet"
+  },
+  {
+   "id" : "branch",
+   "column" : "branch_id",
+   "ar" : "الفرع",
+   "en" : "Branch",
+   "type" : "Reference",
+   "refTo" : "Branch"
+  },
+  {
+   "id" : "credit.amount",
+   "column" : "creditAmount",
+   "ar" : " المبلغ",
+   "en" : " Amount",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "credit.currency",
+   "column" : "creditCurrency_id",
+   "ar" : "العملة",
+   "en" : "Currency",
+   "type" : "Reference",
+   "refTo" : "Currency"
+  },
+  {
+   "id" : "debit.amount",
+   "column" : "debitAmount",
+   "ar" : " المبلغ",
+   "en" : " Amount",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "debit.currency",
+   "column" : "debitCurrency_id",
+   "ar" : "العملة",
+   "en" : "Currency",
+   "type" : "Reference",
+   "refTo" : "Currency"
+  },
+  {
+   "id" : "department",
+   "column" : "department_id",
+   "ar" : "الإدارة",
+   "en" : "Department",
+   "type" : "Reference",
+   "refTo" : "Department"
+  },
+  {
+   "id" : "entityDimension",
+   "columns" : [
+    "entityDimensionActualCode",
+    " entityDimensionCode",
+    " entityDimensionEntityType",
+    " entityDimensionId"
+   ],
+   "ar" : "السجل",
+   "en" : "Entity Dimension",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "fiscalPeriod",
+   "column" : "fiscalPeriod_id",
+   "ar" : "الفترة",
+   "en" : "Fiscal Period",
+   "type" : "Reference",
+   "refTo" : "FiscalPeriod"
+  },
+  {
+   "id" : "fiscalYear",
+   "column" : "fiscalYear_id",
+   "ar" : "السنة المالية",
+   "en" : "Fiscal Year",
+   "type" : "Reference",
+   "refTo" : "FiscalYear"
+  },
+  {
+   "id" : "fromPurge",
+   "column" : "fromPurge",
+   "ar" : "From Purge",
+   "en" : "From Purge",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "ledger",
+   "column" : "ledger_id",
+   "ar" : "دفتر الحسابات",
+   "en" : "Ledger",
+   "type" : "Reference",
+   "refTo" : "Ledger"
+  },
+  {
+   "id" : "legalEntity",
+   "column" : "legalEntity_id",
+   "ar" : "الشركة",
+   "en" : "Legal Entity",
+   "type" : "Reference",
+   "refTo" : "LegalEntity"
+  },
+  {
+   "id" : "localCredit.amount",
+   "column" : "localCreditAmount",
+   "ar" : " المبلغ",
+   "en" : " Amount",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "localCredit.currency",
+   "column" : "localCreditCurrency_id",
+   "ar" : "العملة",
+   "en" : "Currency",
+   "type" : "Reference",
+   "refTo" : "Currency"
+  },
+  {
+   "id" : "localDebit.amount",
+   "column" : "localDebitAmount",
+   "ar" : " المبلغ",
+   "en" : " Amount",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "localDebit.currency",
+   "column" : "localDebitCurrency_id",
+   "ar" : "العملة",
+   "en" : "Currency",
+   "type" : "Reference",
+   "refTo" : "Currency"
+  },
+  {
+   "id" : "sector",
+   "column" : "sector_id",
+   "ar" : "القطاع",
+   "en" : "Sector",
+   "type" : "Reference",
+   "refTo" : "Sector"
+  },
+  {
+   "id" : "subsidiary",
+   "columns" : [
+    "subsidiaryActualCode",
+    " subsidiaryCode",
+    " subsidiaryEntityType",
+    " subsidiaryId"
+   ],
+   "ar" : "الذمة",
+   "en" : "Subsidiary",
+   "type" : "Genericreference"
+  }
+ ]
+}

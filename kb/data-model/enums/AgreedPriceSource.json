@@ -1,0 +1,20 @@
+{
+ "enum" : "AgreedPriceSource",
+ "values" : [
+  {
+   "id" : "AvgSuggestedPrice",
+   "ar" : "متوسط الأسعار المقترحة",
+   "en" : "Average Price | Suggested Prices"
+  },
+  {
+   "id" : "MinSuggestedPrice",
+   "ar" : "أقل سعر مقترح",
+   "en" : "Minimum Price | Suggested Prices"
+  },
+  {
+   "id" : "MaxSuggestedPrice",
+   "ar" : "أكبر سعر مقترح",
+   "en" : "Maximum Price | Suggested Prices"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "enum" : "BuyerPaymentType",
+ "values" : [
+  {
+   "id" : "FullRecovered",
+   "ar" : "مغطى كليا",
+   "en" : "Fully Recovered"
+  },
+  {
+   "id" : "PartialRecovered",
+   "ar" : "مغطى جزئيا",
+   "en" : "Partially Recovered"
+  },
+  {
+   "id" : "IrRecovered",
+   "ar" : "غير مغطى",
+   "en" : "Unrecovered"
+  }
+ ]
+}

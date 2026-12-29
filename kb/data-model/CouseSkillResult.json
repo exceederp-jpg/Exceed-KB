@@ -1,0 +1,29 @@
+{
+ "entity" : "CouseSkillResult",
+ "table" : "CouseSkillResult",
+ "module" : "system-tables",
+ "en" : "Couse Skill Result",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "level",
+   "column" : "level",
+   "ar" : "المستوى",
+   "en" : "Level",
+   "type" : "Enum",
+   "enum" : "SkillLevel"
+  },
+  {
+   "id" : "skill",
+   "column" : "skill_id",
+   "ar" : "المهارة",
+   "en" : "Skill",
+   "type" : "Reference",
+   "refTo" : "HRSkill"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "HOCounterType",
+ "values" : [
+  {
+   "id" : "Water",
+   "ar" : "مياه",
+   "en" : "Water"
+  },
+  {
+   "id" : "Electricity",
+   "ar" : "كهرباء",
+   "en" : "Electricity"
+  }
+ ]
+}

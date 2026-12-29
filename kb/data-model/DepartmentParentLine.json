@@ -1,0 +1,13 @@
+{
+ "entity" : "DepartmentParentLine",
+ "table" : "DepartmentParentLine",
+ "module" : "system-tables",
+ "en" : "Department Parent Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

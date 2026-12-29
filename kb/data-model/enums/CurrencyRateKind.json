@@ -1,0 +1,15 @@
+{
+ "enum" : "CurrencyRateKind",
+ "values" : [
+  {
+   "id" : "Closing",
+   "ar" : "إغلاق",
+   "en" : "Closing"
+  },
+  {
+   "id" : "Average",
+   "ar" : "متوسط",
+   "en" : "Average"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "entity" : "PosMinChargeLine",
+ "table" : "PosMinChargeLine",
+ "module" : "system-tables",
+ "en" : "Pos Min Charge Line",
+ "fields" : [
+  {
+   "id" : "fromDate",
+   "column" : "fromDate",
+   "ar" : "من تاريخ",
+   "en" : "From Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "invoiceClassification",
+   "column" : "invoiceClassification_id",
+   "ar" : "تصنيف الفاتورة",
+   "en" : "Invoice Classification",
+   "type" : "Reference",
+   "refTo" : "InvoiceClassification"
+  },
+  {
+   "id" : "minChargeValue",
+   "column" : "minChargeValue",
+   "ar" : "قيمة الحد الأدنى للطلب",
+   "en" : "Minimum Charge Value",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "toDate",
+   "column" : "toDate",
+   "ar" : "إلى تاريخ",
+   "en" : "To Date",
+   "type" : "Date"
+  }
+ ]
+}

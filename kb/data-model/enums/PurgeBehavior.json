@@ -1,0 +1,20 @@
+{
+ "enum" : "PurgeBehavior",
+ "values" : [
+  {
+   "id" : "DeleteAndCopyToArchiveDB",
+   "ar" : "نسخ إلى الأرشيف ثم حذف",
+   "en" : "Copy to the archive and delete"
+  },
+  {
+   "id" : "DeleteOnly",
+   "ar" : "حذف فقط",
+   "en" : "Delete only"
+  },
+  {
+   "id" : "MarkPurged",
+   "ar" : "تعليم كمحذوف",
+   "en" : "Mark purged"
+  }
+ ]
+}

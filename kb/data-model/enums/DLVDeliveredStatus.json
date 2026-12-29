@@ -1,0 +1,33 @@
+{
+ "enum" : "DLVDeliveredStatus",
+ "values" : [
+  {
+   "id" : "Delivered",
+   "ar" : "توصيل كلي",
+   "en" : "Totally Delivered"
+  },
+  {
+   "id" : "Initial",
+   "ar" : "مبدئي",
+   "en" : "Initial"
+  },
+  {
+   "id" : "Planned",
+   "ar" : "مخطّطة",
+   "en" : "Planned"
+  },
+  {
+   "id" : "NotDelivered",
+   "ar" : "بانتظار التوصيل",
+   "en" : "Not Delivered"
+  },
+  {
+   "id" : "Returned",
+   "ar" : "تم إرجاعه",
+   "en" : "Returned"
+  },
+  {
+   "id" : "FinallyReturned"
+  }
+ ]
+}

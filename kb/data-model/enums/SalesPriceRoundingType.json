@@ -1,0 +1,25 @@
+{
+ "enum" : "SalesPriceRoundingType",
+ "values" : [
+  {
+   "id" : "CEILING",
+   "ar" : "التقريب لأعلى",
+   "en" : "Ceiling"
+  },
+  {
+   "id" : "FLOOR",
+   "ar" : "التقريب لأسفل",
+   "en" : "Floor"
+  },
+  {
+   "id" : "HALF_UP",
+   "ar" : "لأقرب رقم",
+   "en" : "Half Up"
+  },
+  {
+   "id" : "NONE",
+   "ar" : "بدون",
+   "en" : "None"
+  }
+ ]
+}

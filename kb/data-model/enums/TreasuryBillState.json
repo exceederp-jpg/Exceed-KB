@@ -1,0 +1,15 @@
+{
+ "enum" : "TreasuryBillState",
+ "values" : [
+  {
+   "id" : "Closed",
+   "ar" : "مغلقة",
+   "en" : "Closed"
+  },
+  {
+   "id" : "Running",
+   "ar" : "جاري",
+   "en" : "Running"
+  }
+ ]
+}

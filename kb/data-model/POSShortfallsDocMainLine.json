@@ -1,0 +1,21 @@
+{
+ "entity" : "POSShortfallsDocMainLine",
+ "table" : "POSShortfallsDocMainLine",
+ "module" : "system-tables",
+ "en" : "POS Shortfalls Doc Main Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "POSSalesHeaderField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

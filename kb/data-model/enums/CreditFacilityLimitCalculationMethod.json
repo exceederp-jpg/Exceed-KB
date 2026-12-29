@@ -1,0 +1,15 @@
+{
+ "enum" : "CreditFacilityLimitCalculationMethod",
+ "values" : [
+  {
+   "id" : "RemainingOfOpenedCreditFacilities",
+   "ar" : "المتبقي من التسهيلات الائتمانية المفتوحة",
+   "en" : "Remaining Of Opened Credit Facilities"
+  },
+  {
+   "id" : "SumOfRemainingOfOpenedCreditFacilitiesAndTotalInterestValueTillEndOfCreditFacility",
+   "ar" : "مجموع المتبقي من التسهيلات الائتمانية المفتوحة و إجمالي قيمة الفائدة لنهاية التسهيل الائتماني",
+   "en" : "Sum Of Remaining Of Opened Credit Facilities And Total Interest Value Till End Of Credit Facility"
+  }
+ ]
+}

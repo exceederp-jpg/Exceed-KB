@@ -1,0 +1,15 @@
+{
+ "enum" : "GoPayAccountMethod",
+ "values" : [
+  {
+   "id" : "INDIVIDUAL",
+   "ar" : "فرد",
+   "en" : "Individual"
+  },
+  {
+   "id" : "BUSINESS",
+   "ar" : "عمل",
+   "en" : "Business"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "entity" : "EntityEffectLine",
+ "table" : "EntityEffectLine",
+ "module" : "system-tables",
+ "en" : "Entity Effect Line",
+ "fields" : [
+  {
+   "id" : "active",
+   "column" : "active",
+   "ar" : "فعال",
+   "en" : "Active",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "className",
+   "column" : "className",
+   "ar" : "اسم العنصر",
+   "en" : "Class Name",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "methodOrder",
+   "column" : "methodOrder",
+   "ar" : "الترتيب",
+   "en" : "Order",
+   "type" : "Integer"
+  },
+  {
+   "id" : "parameter",
+   "column" : "parameter",
+   "ar" : "المدخل",
+   "en" : "Parameter",
+   "type" : "Text"
+  }
+ ]
+}

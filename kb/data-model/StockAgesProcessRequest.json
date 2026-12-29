@@ -1,0 +1,28 @@
+{
+ "entity" : "StockAgesProcessRequest",
+ "table" : "StockAgesProcessRequest",
+ "module" : "system-tables",
+ "en" : "Stock Ages Process Request",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "invTransReqId",
+   "column" : "invTransReqId",
+   "type" : "ID"
+  },
+  {
+   "id" : "qtyTransId",
+   "column" : "qtyTransId",
+   "type" : "ID"
+  },
+  {
+   "id" : "stockAgesTransId",
+   "column" : "stockAgesTransId",
+   "type" : "ID"
+  }
+ ]
+}

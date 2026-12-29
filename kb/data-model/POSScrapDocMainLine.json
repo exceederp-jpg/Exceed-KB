@@ -1,0 +1,21 @@
+{
+ "entity" : "POSScrapDocMainLine",
+ "table" : "POSScrapDocMainLine",
+ "module" : "system-tables",
+ "en" : "POS Scrap Doc Main Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "POSSalesHeaderField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

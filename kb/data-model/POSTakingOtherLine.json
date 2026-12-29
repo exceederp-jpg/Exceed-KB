@@ -1,0 +1,21 @@
+{
+ "entity" : "POSTakingOtherLine",
+ "table" : "POSTakingOtherLine",
+ "module" : "system-tables",
+ "en" : "POS Taking Other Line",
+ "fields" : [
+  {
+   "id" : "field",
+   "column" : "field",
+   "ar" : "الحقل",
+   "en" : "Field",
+   "type" : "Enum",
+   "enum" : "POSSalesHeaderField"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

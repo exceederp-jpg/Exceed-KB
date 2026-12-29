@@ -1,0 +1,15 @@
+{
+ "enum" : "SIInsuranceCategoryType",
+ "values" : [
+  {
+   "id" : "WithDownPayment",
+   "ar" : "بتحمل",
+   "en" : "With Down Payment"
+  },
+  {
+   "id" : "WithoutDownPayment",
+   "ar" : "بدون تحمل",
+   "en" : "Without Down Payment"
+  }
+ ]
+}

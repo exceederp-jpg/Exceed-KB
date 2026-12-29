@@ -1,0 +1,15 @@
+{
+ "enum" : "FiscalPeriodStatus",
+ "values" : [
+  {
+   "id" : "Opened",
+   "ar" : "مفتوح",
+   "en" : "Opened"
+  },
+  {
+   "id" : "Closed",
+   "ar" : "مغلقة",
+   "en" : "Closed"
+  }
+ ]
+}

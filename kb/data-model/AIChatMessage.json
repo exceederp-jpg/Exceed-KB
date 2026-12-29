@@ -1,0 +1,59 @@
+{
+ "entity" : "AIChatMessage",
+ "table" : "AIChatMessage",
+ "module" : "system-tables",
+ "en" : "AI Chat Message",
+ "fields" : [
+  {
+   "id" : "content",
+   "column" : "content",
+   "ar" : "المحتوى",
+   "en" : "Content",
+   "type" : "BigText"
+  },
+  {
+   "id" : "createdAt",
+   "column" : "createdAt",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Created At",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "messageType",
+   "column" : "messageType",
+   "ar" : "Message Type",
+   "en" : "Message Type",
+   "type" : "Enum",
+   "enum" : "AIChatMessageType"
+  },
+  {
+   "id" : "metadata",
+   "column" : "metadata",
+   "type" : "BigText"
+  },
+  {
+   "id" : "session",
+   "column" : "session_id",
+   "ar" : "الجلسة",
+   "en" : "Session",
+   "type" : "",
+   "refTo" : "AIChatSession"
+  },
+  {
+   "id" : "tokenCount",
+   "column" : "tokenCount",
+   "type" : "Integer"
+  },
+  {
+   "id" : "userFeedback",
+   "column" : "userFeedback",
+   "type" : "Enum",
+   "enum" : "UserFeedback"
+  }
+ ]
+}

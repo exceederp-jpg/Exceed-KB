@@ -1,0 +1,18 @@
+{
+ "enum" : "TransactionRequestType",
+ "values" : [
+  {
+   "id" : "Create",
+   "ar" : "إنشاء",
+   "en" : "Create"
+  },
+  {
+   "id" : "Update"
+  },
+  {
+   "id" : "Delete",
+   "ar" : "حذف",
+   "en" : "Delete"
+  }
+ ]
+}

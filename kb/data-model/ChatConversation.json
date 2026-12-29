@@ -1,0 +1,95 @@
+{
+ "entity" : "ChatConversation",
+ "table" : "ChatConversation",
+ "module" : "system-tables",
+ "en" : "Chat Conversation",
+ "fields" : [
+  {
+   "id" : "chatConversationType",
+   "column" : "chatConversationType",
+   "type" : "Enum",
+   "enum" : "ChatConversationType"
+  },
+  {
+   "id" : "createdAt",
+   "column" : "createdAt",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Created At",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "endedAt",
+   "column" : "endedAt",
+   "ar" : "تاريخ الإنهاء",
+   "en" : "Ended At",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "endedBy",
+   "column" : "endedBy",
+   "ar" : "أنهاها",
+   "en" : "Ended By",
+   "type" : "Text"
+  },
+  {
+   "id" : "groupOwner",
+   "columns" : [
+    "groupOwnerActualCode",
+    " groupOwnerCode",
+    " groupOwnerEntityType",
+    " groupOwnerId"
+   ],
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "groupTitle",
+   "column" : "groupTitle",
+   "ar" : "المعرف",
+   "en" : "Id",
+   "type" : "Text"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "isActive",
+   "column" : "isActive",
+   "ar" : "فعال",
+   "en" : "Active",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "kitNetChatGroupConfigLineId",
+   "column" : "kitNetChatGroupConfigLineId",
+   "type" : "ID"
+  },
+  {
+   "id" : "lastMessageAt",
+   "column" : "lastMessageAt",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "lastMessagePreview",
+   "column" : "lastMessagePreview",
+   "type" : "BigText"
+  },
+  {
+   "id" : "lastMessageType",
+   "column" : "lastMessageType",
+   "type" : "Enum",
+   "enum" : "ChatMessageType"
+  },
+  {
+   "id" : "participantCount",
+   "column" : "participantCount",
+   "type" : "Integer"
+  },
+  {
+   "id" : "updatedAt",
+   "column" : "updatedAt",
+   "type" : "DateAndTime"
+  }
+ ]
+}

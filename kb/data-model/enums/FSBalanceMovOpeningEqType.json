@@ -1,0 +1,20 @@
+{
+ "enum" : "FSBalanceMovOpeningEqType",
+ "values" : [
+  {
+   "id" : "BalanceAtTheBeginingOfThePeriod",
+   "ar" : "رصيد أول الفترة (افتتاحي)",
+   "en" : "Balance At The Beginning Of The Period (Opening)"
+  },
+  {
+   "id" : "NetValueOfTheTransactionThroughThePeriodOnly",
+   "ar" : "صافي الحركة خلال الفترة فقط",
+   "en" : "Net Value Of The Transaction Through The Period Only"
+  },
+  {
+   "id" : "BalanceAtTheEndOfThePeriod",
+   "ar" : "الرصيد في آخر الفترة",
+   "en" : "Balance At The End Of The Period"
+  }
+ ]
+}

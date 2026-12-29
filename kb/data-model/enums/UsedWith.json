@@ -1,0 +1,20 @@
+{
+ "enum" : "UsedWith",
+ "values" : [
+  {
+   "id" : "CallsOnly",
+   "ar" : "الاتصالات فقط",
+   "en" : "Calls Only"
+  },
+  {
+   "id" : "QuestionairOnly",
+   "ar" : "الاستبيانات فقط",
+   "en" : "Questionnaire Only"
+  },
+  {
+   "id" : "Both",
+   "ar" : "أي منهما",
+   "en" : "Both"
+  }
+ ]
+}

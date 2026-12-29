@@ -1,0 +1,40 @@
+{
+ "enum" : "LCState",
+ "values" : [
+  {
+   "id" : "LCInitial",
+   "ar" : "مبدئي",
+   "en" : "Initial"
+  },
+  {
+   "id" : "Opened",
+   "ar" : "مفتوح",
+   "en" : "Opened"
+  },
+  {
+   "id" : "Shipped",
+   "ar" : "تم شحنه",
+   "en" : "Shipped"
+  },
+  {
+   "id" : "InPort",
+   "ar" : "في الميناء",
+   "en" : "In Port"
+  },
+  {
+   "id" : "Released",
+   "ar" : "تم الإفراج عنه",
+   "en" : "Released"
+  },
+  {
+   "id" : "Received",
+   "ar" : "تم تسليمه",
+   "en" : "Received"
+  },
+  {
+   "id" : "Closed",
+   "ar" : "مغلقة",
+   "en" : "Closed"
+  }
+ ]
+}

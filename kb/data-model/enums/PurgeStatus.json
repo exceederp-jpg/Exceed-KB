@@ -1,0 +1,35 @@
+{
+ "enum" : "PurgeStatus",
+ "values" : [
+  {
+   "id" : "Initial",
+   "ar" : "مبدئي",
+   "en" : "Initial"
+  },
+  {
+   "id" : "Planning",
+   "ar" : "تخطيط",
+   "en" : "Planning"
+  },
+  {
+   "id" : "Purging",
+   "ar" : "جاري الحذف",
+   "en" : "Purging"
+  },
+  {
+   "id" : "CleaningUp",
+   "ar" : "جاري التنظيف",
+   "en" : "Cleaning up"
+  },
+  {
+   "id" : "Finished",
+   "ar" : "منتهي",
+   "en" : "Finished"
+  },
+  {
+   "id" : "Failed",
+   "ar" : "فشل",
+   "en" : "Failed"
+  }
+ ]
+}

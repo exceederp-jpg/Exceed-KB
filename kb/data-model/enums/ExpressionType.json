@@ -1,0 +1,15 @@
+{
+ "enum" : "ExpressionType",
+ "values" : [
+  {
+   "id" : "FieldValue",
+   "ar" : "قيمة الحقل",
+   "en" : "Field Value"
+  },
+  {
+   "id" : "FieldTotal",
+   "ar" : "إجمالي الحقل",
+   "en" : "Field Total"
+  }
+ ]
+}

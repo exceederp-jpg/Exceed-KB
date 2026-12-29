@@ -1,0 +1,69 @@
+{
+ "entity" : "TelegramBotInfo",
+ "table" : "TelegramBotInfo",
+ "module" : "system-tables",
+ "en" : "Telegram Bot Info",
+ "fields" : [
+  {
+   "id" : "chatId",
+   "column" : "chatId",
+   "ar" : "معرف المحادثة (Chat ID)",
+   "en" : "Chat ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "contact",
+   "columns" : [
+    "contactActualCode",
+    " contactCode",
+    " contactEntityType",
+    " contactId"
+   ],
+   "ar" : "جهة اتصال",
+   "en" : "Contact",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "messagingConfig",
+   "column" : "messagingConfig_id",
+   "ar" : "إعدادات المراسلة",
+   "en" : "Messaging Configuration",
+   "type" : "Reference",
+   "refTo" : "TelegramBotConfiguration"
+  },
+  {
+   "id" : "phoneNumber",
+   "column" : "phoneNumber",
+   "ar" : "رقم الهاتف",
+   "en" : "Phone Number",
+   "type" : "Text"
+  },
+  {
+   "id" : "receivedOn",
+   "column" : "receivedOn",
+   "ar" : "تاريخ الاستلام",
+   "en" : "Received On",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "TelegramLinkStatus"
+  },
+  {
+   "id" : "telegramUserId",
+   "column" : "telegramUserId",
+   "ar" : "معرف مستخدم تيليجرام",
+   "en" : "Telegram User ID",
+   "type" : "Text"
+  }
+ ]
+}

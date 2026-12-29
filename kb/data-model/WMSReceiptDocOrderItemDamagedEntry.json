@@ -1,0 +1,49 @@
+{
+ "entity" : "WMSReceiptDocOrderItemDamagedEntry",
+ "table" : "WMSReceiptDocOrderItemDamagedEntry",
+ "module" : "system-tables",
+ "ar" : "الأصناف المستلمة التالفة",
+ "en" : "Damaged Receipt Items",
+ "fields" : [
+  {
+   "id" : "damageQty",
+   "column" : "damageQty",
+   "ar" : "الكمية التالفة",
+   "en" : "Damage Quantity",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "damagedPhoto",
+   "column" : "damagedPhoto_id",
+   "ar" : "صورة التالف",
+   "en" : "Damaged Photo",
+   "type" : "Binary",
+   "refTo" : "LargeData"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "mainEntryId",
+   "column" : "mainEntryId",
+   "type" : "ID"
+  },
+  {
+   "id" : "notPutawayQty",
+   "column" : "notPutawayQty",
+   "ar" : "كمية غير مُخزّنة",
+   "en" : "Not Putaway Qty",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "pallet",
+   "column" : "pallet_id",
+   "ar" : "طبلية",
+   "en" : "Pallet",
+   "type" : "Reference",
+   "refTo" : "WMSPallet"
+  }
+ ]
+}

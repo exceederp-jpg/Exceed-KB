@@ -1,0 +1,163 @@
+{
+ "entity" : "SFDARSDDocStatus",
+ "table" : "SFDARSDDocStatus",
+ "module" : "system-tables",
+ "ar" : "حالة المستند في هيئة تتبع الدواء",
+ "arPlural" : "حالات المستندات في هيئة تتبع الدواء",
+ "en" : "SFDA RSD Document Status",
+ "enPlural" : "SFDA RSD Documents Statuses",
+ "fields" : [
+  {
+   "id" : "errorDescription",
+   "column" : "errorDescription",
+   "ar" : "وصف الخطأ",
+   "en" : "Error Description",
+   "type" : "BigText"
+  },
+  {
+   "id" : "errorMessage",
+   "column" : "errorMessage",
+   "ar" : "رسالة الخطأ",
+   "en" : "Error Message",
+   "type" : "BigText"
+  },
+  {
+   "id" : "executionDate",
+   "column" : "executionDate",
+   "ar" : "تاريخ التنفيذ",
+   "en" : "Execution Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "failedLinesCount",
+   "column" : "failedLinesCount",
+   "ar" : "عدد السطور غير الناجحة",
+   "en" : "Failed Lines Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "failedReportsCount",
+   "column" : "failedReportsCount",
+   "ar" : "عدد مرات الإرسال غير الناجحة",
+   "en" : "Failed Reports Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "isCancel",
+   "column" : "isCancel",
+   "ar" : "إلغاء",
+   "en" : "Cancel",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "linesCount",
+   "column" : "linesCount",
+   "ar" : "عدد السطور",
+   "en" : "Lines Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "notificationId",
+   "column" : "notificationId",
+   "ar" : "Notification ID",
+   "en" : "Notification ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "operation",
+   "column" : "operation",
+   "ar" : "عملية",
+   "en" : "Operation",
+   "type" : "Enum",
+   "enum" : "SFDARSDOperation"
+  },
+  {
+   "id" : "origin",
+   "columns" : [
+    "originActualCode",
+    " originCode",
+    " originEntityType",
+    " originId"
+   ],
+   "ar" : " # المستند",
+   "en" : " Document #",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "partnerGLN",
+   "column" : "partnerGLN",
+   "ar" : "رقم GLN للطرف الآخر",
+   "en" : "Partner GLN",
+   "type" : "Text"
+  },
+  {
+   "id" : "reportsCount",
+   "column" : "reportsCount",
+   "ar" : "عدد مرات الإرسال",
+   "en" : "Reports Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "requester",
+   "columns" : [
+    "requesterActualCode",
+    " requesterCode",
+    " requesterEntityType",
+    " requesterId"
+   ],
+   "ar" : "محرر الطلب",
+   "en" : "Requester",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "rsdConfig",
+   "column" : "rsdConfig_id",
+   "ar" : "إعدادات تتبع الأدوية",
+   "en" : "RSD Configuration",
+   "type" : "Reference",
+   "refTo" : "SFDARSDConfig"
+  },
+  {
+   "id" : "stakeholderWarehouse",
+   "column" : "stakeholderWarehouse_id",
+   "ar" : "مخزن الجهة المُبلِّغة",
+   "en" : "Stakeholder Warehouse",
+   "type" : "Reference",
+   "refTo" : "Warehouse"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "TaskStatus"
+  },
+  {
+   "id" : "submitionDate",
+   "column" : "submitionDate",
+   "ar" : "تاريخ الحدث",
+   "en" : "Submission Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "successLinesCount",
+   "column" : "successLinesCount",
+   "ar" : "عدد السطور الناجحة",
+   "en" : "Successful Lines Count",
+   "type" : "Integer"
+  },
+  {
+   "id" : "trials",
+   "column" : "trials",
+   "ar" : "عدد محاولات",
+   "en" : "Trials",
+   "type" : "Integer"
+  }
+ ]
+}

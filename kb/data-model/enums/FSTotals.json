@@ -1,0 +1,25 @@
+{
+ "enum" : "FSTotals",
+ "values" : [
+  {
+   "id" : "None",
+   "ar" : "بدون",
+   "en" : "None"
+  },
+  {
+   "id" : "BalanceAtTheLastPeriod",
+   "ar" : "الرصيد في الفترة الأخيرة",
+   "en" : "Balance At The Last Period"
+  },
+  {
+   "id" : "SumOfAllColumns",
+   "ar" : "إجمالي كل الأعمدة",
+   "en" : "Sum Of All Columns"
+  },
+  {
+   "id" : "SumOfAllColumnsExceptOpen",
+   "ar" : "إجمالي كل الأعمدة عدا الافتتاحي",
+   "en" : "Sum Of All Columns Except Open"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "SFDARSDEnvironment",
+ "values" : [
+  {
+   "id" : "TestEnvironment",
+   "ar" : "تجربة",
+   "en" : "Test Environment"
+  },
+  {
+   "id" : "ProductionEnvironment",
+   "ar" : "فعلي",
+   "en" : "Production Environment"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "entity" : "FALCItemExpenseLine",
+ "table" : "FALCItemExpenseLine",
+ "module" : "system-tables",
+ "en" : "FALC Item Expense Line",
+ "fields" : [
+  {
+   "id" : "fixedAsset",
+   "column" : "fixedAsset_id",
+   "ar" : "الأصل الثابت",
+   "en" : "Fixed Asset",
+   "type" : "Reference",
+   "refTo" : "FixedAsset"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "qtyInInvoice",
+   "column" : "qtyInInvoice",
+   "ar" : "الكمية في الفاتورة",
+   "en" : "Quantity In Invoice",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "qtyInReceiptDoc",
+   "column" : "qtyInReceiptDoc",
+   "ar" : "الكمية في سند التوريد",
+   "en" : "Quantity In Receipt Document",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "totalExpense",
+   "column" : "totalExpense",
+   "ar" : "إجمالي المصروفات",
+   "en" : "Total Expense",
+   "type" : "Decimal"
+  }
+ ]
+}

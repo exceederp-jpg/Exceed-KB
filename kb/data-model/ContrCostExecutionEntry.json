@@ -1,0 +1,161 @@
+{
+ "entity" : "ContrCostExecutionEntry",
+ "table" : "ContrCostExecutionEntry",
+ "module" : "system-tables",
+ "en" : "Contr Cost Execution Entry",
+ "fields" : [
+  {
+   "id" : "analysisCard",
+   "columns" : [
+    "analysisCardActualCode",
+    " analysisCardCode",
+    " analysisCardEntityType",
+    " analysisCardId"
+   ],
+   "ar" : "كارت التحليل",
+   "en" : "Term Analysis Card",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "cost",
+   "column" : "cost",
+   "ar" : "التكلفة",
+   "en" : "Cost",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "costExecution",
+   "columns" : [
+    "costExecutionActualCode",
+    " costExecutionCode",
+    " costExecutionEntityType",
+    " costExecutionId"
+   ],
+   "ar" : "حصر التكاليف",
+   "en" : "Cost Execution",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "costSourceEntry_id",
+   "column" : "costSourceEntry_id",
+   "type" : "ID"
+  },
+  {
+   "id" : "costType",
+   "column" : "costType",
+   "ar" : "نوع التكلفة",
+   "en" : "Cost Type",
+   "type" : "Enum",
+   "enum" : "CostType"
+  },
+  {
+   "id" : "dimensions.analysisSet",
+   "column" : "analysisSet_id",
+   "ar" : "المجموعة التحليلية",
+   "en" : "Analysis set",
+   "type" : "Reference",
+   "refTo" : "AnalysisSet"
+  },
+  {
+   "id" : "dimensions.branch",
+   "column" : "branch_id",
+   "ar" : "الفرع",
+   "en" : "Branch",
+   "type" : "Reference",
+   "refTo" : "Branch"
+  },
+  {
+   "id" : "dimensions.department",
+   "column" : "department_id",
+   "ar" : "الإدارة",
+   "en" : "Department",
+   "type" : "Reference",
+   "refTo" : "Department"
+  },
+  {
+   "id" : "dimensions.legalEntity",
+   "column" : "legalEntity_id",
+   "ar" : "الشركة",
+   "en" : "Legal Entity",
+   "type" : "Reference",
+   "refTo" : "LegalEntity"
+  },
+  {
+   "id" : "dimensions.sector",
+   "column" : "sector_id",
+   "ar" : "القطاع",
+   "en" : "Sector",
+   "type" : "Reference",
+   "refTo" : "Sector"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lineId",
+   "column" : "lineId",
+   "ar" : "م",
+   "en" : "S",
+   "type" : "ID"
+  },
+  {
+   "id" : "lineNumber",
+   "column" : "lineNumber",
+   "ar" : "رقم السطر",
+   "en" : "Line Number",
+   "type" : "Integer"
+  },
+  {
+   "id" : "owner",
+   "columns" : [
+    "ownerActualCode",
+    " ownerCode",
+    " ownerEntityType",
+    " ownerId"
+   ],
+   "ar" : " مالك المستند",
+   "en" : " Document Owner",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "projContract",
+   "columns" : [
+    "projContractActualCode",
+    " projContractCode",
+    " projContractEntityType",
+    " projContractId"
+   ],
+   "ar" : "عقد المشروع",
+   "en" : "Project Contract",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "quantity",
+   "column" : "quantity",
+   "ar" : "الكمية",
+   "en" : "Quantity",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "termAnalysisCode",
+   "column" : "termAnalysisCode",
+   "type" : "Text"
+  },
+  {
+   "id" : "termCode",
+   "column" : "termCode",
+   "ar" : "كود البند",
+   "en" : "Term Code",
+   "type" : "Text"
+  },
+  {
+   "id" : "valueDate",
+   "column" : "valueDate",
+   "ar" : "التاريخ الفعلي",
+   "en" : "Value Date",
+   "type" : "Date"
+  }
+ ]
+}

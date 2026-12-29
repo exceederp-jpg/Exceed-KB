@@ -1,0 +1,13 @@
+{
+ "entity" : "LegalEntityParentLine",
+ "table" : "LegalEntityParentLine",
+ "module" : "system-tables",
+ "en" : "Legal Entity Parent Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

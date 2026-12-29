@@ -1,0 +1,20 @@
+{
+ "enum" : "AUAccountChartClass",
+ "values" : [
+  {
+   "id" : "BalanceSheet",
+   "ar" : "ميزانية",
+   "en" : "Balance Sheet"
+  },
+  {
+   "id" : "IncomeStatement",
+   "ar" : "قائمة دخل",
+   "en" : "Income Statement"
+  },
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  }
+ ]
+}

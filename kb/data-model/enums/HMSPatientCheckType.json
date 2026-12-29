@@ -1,0 +1,15 @@
+{
+ "enum" : "HMSPatientCheckType",
+ "values" : [
+  {
+   "id" : "OutPatientCheck",
+   "ar" : "عيادات خارجية",
+   "en" : "Outpatient Clinic"
+  },
+  {
+   "id" : "InPatientCheck",
+   "ar" : "عيادات داخلية",
+   "en" : "Inpatient Clinic"
+  }
+ ]
+}

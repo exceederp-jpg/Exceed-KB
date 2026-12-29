@@ -1,0 +1,35 @@
+{
+ "enum" : "ShipmentState",
+ "values" : [
+  {
+   "id" : "LCInitial",
+   "ar" : "مبدئي",
+   "en" : "Initial"
+  },
+  {
+   "id" : "Opened",
+   "ar" : "مفتوح",
+   "en" : "Opened"
+  },
+  {
+   "id" : "ShipmentInExporterPort",
+   "ar" : "البضاعة بميناء المصدر",
+   "en" : "Shipment in Exporter Port"
+  },
+  {
+   "id" : "ShipmentInTheWay",
+   "ar" : "البضاعة بالطريق",
+   "en" : "Shipment on the Way"
+  },
+  {
+   "id" : "ShipmentInLocalPort",
+   "ar" : "البضاعة بالميناء المحلي",
+   "en" : "Shipment in Local Port"
+  },
+  {
+   "id" : "Closed",
+   "ar" : "مغلقة",
+   "en" : "Closed"
+  }
+ ]
+}

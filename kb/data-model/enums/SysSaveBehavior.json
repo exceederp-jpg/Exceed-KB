@@ -1,0 +1,15 @@
+{
+ "enum" : "SysSaveBehavior",
+ "values" : [
+  {
+   "id" : "SaveAsDraft",
+   "ar" : "الحفظ كمسودة",
+   "en" : "Save As Draft"
+  },
+  {
+   "id" : "SaveAndCommit",
+   "ar" : "الحفظ نهائياً",
+   "en" : "Save And Commit"
+  }
+ ]
+}

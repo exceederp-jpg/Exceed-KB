@@ -1,0 +1,25 @@
+{
+ "entity" : "AUFilePhaseLine",
+ "table" : "AUFilePhaseLine",
+ "module" : "system-tables",
+ "en" : "AU File Phase Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "mainPhase",
+   "column" : "mainPhase_id",
+   "type" : "Reference",
+   "refTo" : "AUPhase"
+  },
+  {
+   "id" : "subPhase",
+   "column" : "subPhase_id",
+   "type" : "Reference",
+   "refTo" : "AUPhase"
+  }
+ ]
+}

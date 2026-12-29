@@ -1,0 +1,35 @@
+{
+ "enum" : "TaskType",
+ "values" : [
+  {
+   "id" : "EMail",
+   "ar" : "EMail",
+   "en" : "Email"
+  },
+  {
+   "id" : "SMS",
+   "ar" : "الرسائل القصيرة",
+   "en" : "SMS"
+  },
+  {
+   "id" : "CreateNotification",
+   "ar" : "Create Notification",
+   "en" : "Create Notification"
+  },
+  {
+   "id" : "FCMPushNotification",
+   "ar" : "FCM Push Notification",
+   "en" : "FCM Push Notification"
+  },
+  {
+   "id" : "WhatsAppMessage",
+   "ar" : "WhatsApp Message",
+   "en" : "WhatsApp Message"
+  },
+  {
+   "id" : "TelegramMessage",
+   "ar" : "رسالة تيليجرام",
+   "en" : "Telegram Message"
+  }
+ ]
+}

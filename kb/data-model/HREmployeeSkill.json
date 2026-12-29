@@ -1,0 +1,34 @@
+{
+ "entity" : "HREmployeeSkill",
+ "table" : "HREmployeeSkill",
+ "module" : "system-tables",
+ "en" : "HR Employee Skill",
+ "fields" : [
+  {
+   "id" : "dateOfSkill",
+   "column" : "dateOfSkill",
+   "type" : "Date"
+  },
+  {
+   "id" : "employee",
+   "column" : "employee_id",
+   "ar" : "الموظف",
+   "en" : "Employee",
+   "type" : "Reference",
+   "refTo" : "Employee"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "skill",
+   "column" : "skill_id",
+   "ar" : "المهارة",
+   "en" : "Skill",
+   "type" : "Reference",
+   "refTo" : "HRSkill"
+  }
+ ]
+}

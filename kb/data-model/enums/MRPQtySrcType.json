@@ -1,0 +1,15 @@
+{
+ "enum" : "MRPQtySrcType",
+ "values" : [
+  {
+   "id" : "TotalAvailable",
+   "ar" : "إجمالي المتاح",
+   "en" : "Total Available"
+  },
+  {
+   "id" : "PredictedPurchase",
+   "ar" : "المتوقع دخوله",
+   "en" : "Predicted Purchase"
+  }
+ ]
+}

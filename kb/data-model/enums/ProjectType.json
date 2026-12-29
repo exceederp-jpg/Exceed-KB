@@ -1,0 +1,25 @@
+{
+ "enum" : "ProjectType",
+ "values" : [
+  {
+   "id" : "CRMOffres",
+   "ar" : "عرض",
+   "en" : "Offer"
+  },
+  {
+   "id" : "preparement",
+   "ar" : "تجهيز",
+   "en" : "preparation"
+  },
+  {
+   "id" : "Training",
+   "ar" : "تدريب",
+   "en" : "Training"
+  },
+  {
+   "id" : "TroubleTicket",
+   "ar" : "دعم",
+   "en" : "Trouble Ticket"
+  }
+ ]
+}

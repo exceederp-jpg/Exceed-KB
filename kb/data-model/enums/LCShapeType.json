@@ -1,0 +1,20 @@
+{
+ "enum" : "LCShapeType",
+ "values" : [
+  {
+   "id" : "Transferable",
+   "ar" : "قابل للتحويل",
+   "en" : "Transferable"
+  },
+  {
+   "id" : "Circular",
+   "ar" : "دائري",
+   "en" : "Circular"
+  },
+  {
+   "id" : "BackToBack",
+   "ar" : "ظهير",
+   "en" : "Back to Back"
+  }
+ ]
+}

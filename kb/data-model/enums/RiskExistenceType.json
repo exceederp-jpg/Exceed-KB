@@ -1,0 +1,15 @@
+{
+ "enum" : "RiskExistenceType",
+ "values" : [
+  {
+   "id" : "PoliticsExist",
+   "ar" : "السياسة موجودة",
+   "en" : "Policy Exists"
+  },
+  {
+   "id" : "PoliticsNotExist",
+   "ar" : "السياسة غير موجودة",
+   "en" : "Policy Does Not Exist"
+  }
+ ]
+}

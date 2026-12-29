@@ -1,0 +1,10 @@
+{
+ "enum" : "DataMirrorTargetKind",
+ "values" : [
+  {
+   "id" : "Supabase",
+   "ar" : "Supabase",
+   "en" : "Supabase"
+  }
+ ]
+}

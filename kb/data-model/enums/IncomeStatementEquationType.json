@@ -1,0 +1,35 @@
+{
+ "enum" : "IncomeStatementEquationType",
+ "values" : [
+  {
+   "id" : "Revenue",
+   "ar" : "الإيرادات",
+   "en" : "Revenue"
+  },
+  {
+   "id" : "CostOfRevenue",
+   "ar" : "تكلفة الإيرادات",
+   "en" : "Cost Of Revenue"
+  },
+  {
+   "id" : "Expenses",
+   "ar" : "المصروفات",
+   "en" : "Expenses"
+  },
+  {
+   "id" : "OtherRevenue",
+   "ar" : "الإيرادات الأخرى",
+   "en" : "Other Revenue"
+  },
+  {
+   "id" : "NotInvolved",
+   "ar" : "غير معني",
+   "en" : "Not Involved"
+  },
+  {
+   "id" : "Taxes",
+   "ar" : "الضرائب",
+   "en" : "Taxes"
+  }
+ ]
+}

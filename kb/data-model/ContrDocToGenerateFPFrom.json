@@ -1,0 +1,20 @@
+{
+ "entity" : "ContrDocToGenerateFPFrom",
+ "table" : "ContrDocToGenerateFPFrom",
+ "module" : "system-tables",
+ "en" : "Contr Doc To Generate FP From",
+ "fields" : [
+  {
+   "id" : "doc",
+   "column" : "doc",
+   "ar" : "المستند",
+   "en" : "Document",
+   "type" : "EntityType"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

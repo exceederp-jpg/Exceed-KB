@@ -1,0 +1,25 @@
+{
+ "entity" : "DocToCreateFPLine",
+ "table" : "DocToCreateFPLine",
+ "module" : "system-tables",
+ "en" : "Doc To Create FP Line",
+ "fields" : [
+  {
+   "id" : "doc",
+   "columns" : [
+    "docActualCode",
+    " docCode",
+    " docEntityType",
+    " docId"
+   ],
+   "ar" : "المستند",
+   "en" : "Document",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  }
+ ]
+}

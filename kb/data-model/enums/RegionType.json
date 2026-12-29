@@ -1,0 +1,30 @@
+{
+ "enum" : "RegionType",
+ "values" : [
+  {
+   "id" : "Country",
+   "ar" : "دولة",
+   "en" : "Country"
+  },
+  {
+   "id" : "State",
+   "ar" : "محافظة",
+   "en" : "State"
+  },
+  {
+   "id" : "City",
+   "ar" : "مدينة",
+   "en" : "City"
+  },
+  {
+   "id" : "Area",
+   "ar" : "حي",
+   "en" : "Area"
+  },
+  {
+   "id" : "Street",
+   "ar" : "شارع",
+   "en" : "Street"
+  }
+ ]
+}

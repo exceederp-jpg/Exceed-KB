@@ -1,0 +1,66 @@
+{
+ "entity" : "VacationsSysLine",
+ "table" : "VacationsSysLine",
+ "module" : "system-tables",
+ "en" : "Vacations Sys Line",
+ "fields" : [
+  {
+   "id" : "actualReturnDate",
+   "column" : "actualReturnDate",
+   "type" : "Date"
+  },
+  {
+   "id" : "employee",
+   "column" : "employee_id",
+   "ar" : "الموظف",
+   "en" : "Employee",
+   "type" : "Reference",
+   "refTo" : "Employee"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "returnDate",
+   "column" : "returnDate",
+   "ar" : "تاريخ العودة",
+   "en" : "Return Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "slaveSysLine",
+   "column" : "slaveSysLine",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "startDate",
+   "column" : "startDate",
+   "ar" : "تاريخ البداية",
+   "en" : "Start Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "vacationDays",
+   "column" : "vacationDays",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "vacationReason",
+   "column" : "vacationReason_id",
+   "ar" : "سبب الإجازة",
+   "en" : "Vacation Reason",
+   "type" : "Reference",
+   "refTo" : "LeaveReason"
+  },
+  {
+   "id" : "vacationType",
+   "column" : "vacationType_id",
+   "ar" : "نوع الإجازة",
+   "en" : "Vacation Type",
+   "type" : "Reference",
+   "refTo" : "VacationType"
+  }
+ ]
+}

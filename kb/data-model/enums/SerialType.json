@@ -1,0 +1,15 @@
+{
+ "enum" : "SerialType",
+ "values" : [
+  {
+   "id" : "First",
+   "ar" : "الأول",
+   "en" : "First"
+  },
+  {
+   "id" : "Second",
+   "ar" : "الثاني",
+   "en" : "Second"
+  }
+ ]
+}

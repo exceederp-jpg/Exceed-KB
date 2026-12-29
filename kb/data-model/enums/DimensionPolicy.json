@@ -1,0 +1,20 @@
+{
+ "enum" : "DimensionPolicy",
+ "values" : [
+  {
+   "id" : "Required",
+   "ar" : "إجباري",
+   "en" : "Required"
+  },
+  {
+   "id" : "Optional",
+   "ar" : "اختياري",
+   "en" : "Optional"
+  },
+  {
+   "id" : "Prevented",
+   "ar" : "ممنوع",
+   "en" : "Prevented"
+  }
+ ]
+}

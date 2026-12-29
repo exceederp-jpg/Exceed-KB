@@ -1,0 +1,55 @@
+{
+ "entity" : "POSOnlineOrderEntry",
+ "table" : "POSOnlineOrderEntry",
+ "module" : "system-tables",
+ "en" : "POS Online Order Entry",
+ "fields" : [
+  {
+   "id" : "creationDate",
+   "column" : "creationDate",
+   "ar" : "تاريخ الإنشاء",
+   "en" : "Creation Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "customer",
+   "column" : "customer_id",
+   "ar" : "العميل",
+   "en" : "Customer",
+   "type" : "Reference",
+   "refTo" : "Customer"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "lastUpdateDate",
+   "column" : "lastUpdateDate",
+   "ar" : "تاريخ آخر تحديث",
+   "en" : "Last Update Date",
+   "type" : "DateAndTime"
+  },
+  {
+   "id" : "orderJson",
+   "column" : "orderJson",
+   "ar" : "بيانات الطلب (JSON)",
+   "en" : "Order Json",
+   "type" : "BigText"
+  },
+  {
+   "id" : "registerId",
+   "column" : "registerId",
+   "type" : "ID"
+  },
+  {
+   "id" : "status",
+   "column" : "status",
+   "ar" : "الحالة",
+   "en" : "Status",
+   "type" : "Enum",
+   "enum" : "OrderStatus"
+  }
+ ]
+}

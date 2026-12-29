@@ -1,0 +1,35 @@
+{
+ "enum" : "LCActionType",
+ "values" : [
+  {
+   "id" : "Promot",
+   "ar" : "التعزيز",
+   "en" : "Promot"
+  },
+  {
+   "id" : "Clearance",
+   "ar" : "تخليص جمركي",
+   "en" : "Clearance Company"
+  },
+  {
+   "id" : "Cancellation",
+   "ar" : "إلغاء",
+   "en" : "Cancellation"
+  },
+  {
+   "id" : "InsurancePolicy",
+   "ar" : "بوليصة تأمين",
+   "en" : "Insurance Policy"
+  },
+  {
+   "id" : "ShippingPolicy",
+   "ar" : "بوليصة شحن",
+   "en" : "Shipping Policy"
+  },
+  {
+   "id" : "Other",
+   "ar" : "أخرى",
+   "en" : "Other"
+  }
+ ]
+}

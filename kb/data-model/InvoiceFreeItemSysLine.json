@@ -1,0 +1,481 @@
+{
+ "entity" : "InvoiceFreeItemSysLine",
+ "table" : "InvoiceFreeItemSysLine",
+ "module" : "system-tables",
+ "en" : "Invoice Free Item Sys Line",
+ "fields" : [
+  {
+   "id" : "capabilityId",
+   "column" : "capabilityId",
+   "ar" : "معرف الصلاحية",
+   "en" : "Capability Id",
+   "type" : "ID"
+  },
+  {
+   "id" : "considerStopOtherDiscounts",
+   "column" : "considerStopOtherDiscounts",
+   "ar" : "عدم التطبيق في حال وجود عروض بها إيقاف التخفيضات الأخرى",
+   "en" : "Consider Stop Other Discounts When Applying Coupon",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "currency",
+   "column" : "currency_id",
+   "ar" : "العملة",
+   "en" : "Currency",
+   "type" : "Reference",
+   "refTo" : "Currency"
+  },
+  {
+   "id" : "dimensions.analysisSet",
+   "column" : "dimensionsAnalysisSet_id",
+   "ar" : "المجموعة التحليلية",
+   "en" : "Analysis set",
+   "type" : "Reference",
+   "refTo" : "AnalysisSet"
+  },
+  {
+   "id" : "dimensions.branch",
+   "column" : "dimensionsBranch_id",
+   "ar" : "الفرع",
+   "en" : "Branch",
+   "type" : "Reference",
+   "refTo" : "Branch"
+  },
+  {
+   "id" : "dimensions.department",
+   "column" : "dimensionsDepartment_id",
+   "ar" : "الإدارة",
+   "en" : "Department",
+   "type" : "Reference",
+   "refTo" : "Department"
+  },
+  {
+   "id" : "dimensions.legalEntity",
+   "column" : "dimensionsLegalEntity_id",
+   "ar" : "الشركة",
+   "en" : "Legal Entity",
+   "type" : "Reference",
+   "refTo" : "LegalEntity"
+  },
+  {
+   "id" : "dimensions.sector",
+   "column" : "dimensionsSector_id",
+   "ar" : "القطاع",
+   "en" : "Sector",
+   "type" : "Reference",
+   "refTo" : "Sector"
+  },
+  {
+   "id" : "empTargetId",
+   "column" : "empTargetId",
+   "type" : "ID"
+  },
+  {
+   "id" : "empTargetType",
+   "column" : "empTargetType",
+   "type" : "EntityType"
+  },
+  {
+   "id" : "emptyAnalysisSet",
+   "column" : "emptyAnalysisSet",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "emptyBranch",
+   "column" : "emptyBranch",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "emptyDepartment",
+   "column" : "emptyDepartment",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "emptySector",
+   "column" : "emptySector",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "freeItemData.freeItem",
+   "columns" : [
+    "tActualCode",
+    " tCode",
+    " tEntityType",
+    " tId"
+   ],
+   "ar" : "الصنف المجاني",
+   "en" : "Free Item",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.activePerc",
+   "column" : "freeActivePerc",
+   "ar" : "النسبة الفعالة",
+   "en" : "Active Percentage",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.box",
+   "column" : "freeBox",
+   "ar" : "صندوق",
+   "en" : "Box",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.color",
+   "column" : "freeColor",
+   "ar" : "اللون",
+   "en" : "Color",
+   "type" : "Color"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.inactivePerc",
+   "column" : "freeInactivePerc",
+   "ar" : "النسبة الغير فعالة",
+   "en" : "Inactive Percentage",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.locator",
+   "column" : "freeLocator_id",
+   "ar" : "الموقع",
+   "en" : "Locator",
+   "type" : "Reference",
+   "refTo" : "Locator"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.lotId",
+   "column" : "freeLotId",
+   "ar" : "كود الشحنة",
+   "en" : "Lot ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.measures",
+   "column" : "freeMeasures",
+   "ar" : "الأبعاد",
+   "en" : "Measures",
+   "type" : "Measures"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.revisionId",
+   "column" : "freeRevisionId",
+   "ar" : "الإصدار",
+   "en" : "ID",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.secondSerial",
+   "column" : "freeSecondSerial",
+   "ar" : "الرقم المسلسل الثاني",
+   "en" : "Second Serial",
+   "type" : "BigText"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.serialNumber",
+   "column" : "freeSerialNumber",
+   "ar" : "الرقم المسلسل",
+   "en" : "Serial Number",
+   "type" : "BigText"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.size",
+   "column" : "freeSize",
+   "ar" : "المقاس",
+   "en" : "Size",
+   "type" : "Text"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.subItem",
+   "column" : "freeSubItem_id",
+   "ar" : " السيارة",
+   "en" : " Customer Car",
+   "type" : "Reference",
+   "refTo" : "SubItem"
+  },
+  {
+   "id" : "freeItemData.freeItemDimensions.warehouse",
+   "column" : "freeWarehouse_id",
+   "ar" : "المخزن",
+   "en" : "Warehouse",
+   "type" : "Reference",
+   "refTo" : "Warehouse"
+  },
+  {
+   "id" : "freeItemData.freeItemGenericDimension.analysisSet",
+   "column" : "freeAnalysisSet_id",
+   "ar" : "المجموعة التحليلية",
+   "en" : "Analysis set",
+   "type" : "Reference",
+   "refTo" : "AnalysisSet"
+  },
+  {
+   "id" : "freeItemData.freeItemGenericDimension.branch",
+   "column" : "freeBranch_id",
+   "ar" : "الفرع",
+   "en" : "Branch",
+   "type" : "Reference",
+   "refTo" : "Branch"
+  },
+  {
+   "id" : "freeItemData.freeItemGenericDimension.department",
+   "column" : "freeDepartment_id",
+   "ar" : "الإدارة",
+   "en" : "Department",
+   "type" : "Reference",
+   "refTo" : "Department"
+  },
+  {
+   "id" : "freeItemData.freeItemGenericDimension.legalEntity",
+   "column" : "freeLegalEntity_id",
+   "ar" : "الشركة",
+   "en" : "Legal Entity",
+   "type" : "Reference",
+   "refTo" : "LegalEntity"
+  },
+  {
+   "id" : "freeItemData.freeItemGenericDimension.sector",
+   "column" : "freeSector_id",
+   "ar" : "القطاع",
+   "en" : "Sector",
+   "type" : "Reference",
+   "refTo" : "Sector"
+  },
+  {
+   "id" : "freeItemData.freePolicy",
+   "column" : "freePolicy",
+   "ar" : " السياسة",
+   "en" : " Policy",
+   "type" : "Enum",
+   "enum" : "FreeOfferPolicy"
+  },
+  {
+   "id" : "freeItemData.freeQty.uom",
+   "column" : "freeQtyUom_id",
+   "ar" : "الوحدة",
+   "en" : "Unit",
+   "type" : "Reference",
+   "refTo" : "UOM"
+  },
+  {
+   "id" : "freeItemData.freeQty.value",
+   "column" : "freeQtyValue",
+   "ar" : "الكمية",
+   "en" : " Quantity",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "freeItemData.manual",
+   "column" : "manual",
+   "ar" : "يدوي",
+   "en" : "Manual",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "freeItemData.maxQty",
+   "column" : "maxQty",
+   "ar" : "أقصى كمية",
+   "en" : "Max Qty",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "freeItemData.offerApplyRules",
+   "column" : "offerApplyRules_id",
+   "ar" : "يطبق على",
+   "en" : "Applied On",
+   "type" : "Reference",
+   "refTo" : "OfferApplyRules"
+  },
+  {
+   "id" : "freeItemData.replacePolicy",
+   "column" : "replacePolicy",
+   "ar" : "سياسة الاستبدال",
+   "en" : "Replacement Policy",
+   "type" : "Enum",
+   "enum" : "OfferReplacementPolicy"
+  },
+  {
+   "id" : "freeItemData.soldQty",
+   "column" : "soldQty",
+   "ar" : "المباع",
+   "en" : "Sold Qty",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "freeItemData.taxable",
+   "column" : "taxable",
+   "ar" : "خاضع للضريبة",
+   "en" : "Taxable",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "fromDate",
+   "column" : "fromDate",
+   "ar" : "من تاريخ",
+   "en" : "From Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "fromDateStartTime",
+   "column" : "fromDateStartTime",
+   "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+   "en" : "Start Time (First Day Only)",
+   "type" : "Time"
+  },
+  {
+   "id" : "fromTime",
+   "column" : "fromTime",
+   "ar" : "من وقت",
+   "en" : "From-Time",
+   "type" : "Time"
+  },
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "ignoreOtherOffers",
+   "column" : "ignoreOtherOffers",
+   "ar" : "لا يُعتد بعروض الأصناف مع هذا العرض",
+   "en" : "Ignore Item Offers",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "invoiceClassification",
+   "column" : "invoiceClassification_id",
+   "ar" : "تصنيف الفاتورة",
+   "en" : "Invoice Classification",
+   "type" : "Reference",
+   "refTo" : "InvoiceClassification"
+  },
+  {
+   "id" : "lineNumber",
+   "column" : "lineNumber",
+   "ar" : "رقم السطر",
+   "en" : "Line Number",
+   "type" : "Integer"
+  },
+  {
+   "id" : "maxInvoiceValue",
+   "column" : "maxInvoiceValue",
+   "ar" : "قيمة الفاتورة | أقل من",
+   "en" : "Invoice Value | less than",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "priceClassifier1",
+   "column" : "priceClassifier1_id",
+   "ar" : "محدد سعر 1",
+   "en" : "Price Classifier 1",
+   "type" : "Reference",
+   "refTo" : "SalesPriceClassifier1"
+  },
+  {
+   "id" : "priceClassifier2",
+   "column" : "priceClassifier2_id",
+   "ar" : "محدد سعر 2",
+   "en" : "Price Classifier 2",
+   "type" : "Reference",
+   "refTo" : "SalesPriceClassifier2"
+  },
+  {
+   "id" : "priceClassifier3",
+   "column" : "priceClassifier3_id",
+   "ar" : "محدد سعر 3",
+   "en" : "Price Classifier 3",
+   "type" : "Reference",
+   "refTo" : "SalesPriceClassifier3"
+  },
+  {
+   "id" : "priceClassifier4",
+   "column" : "priceClassifier4_id",
+   "ar" : "محدد سعر 4",
+   "en" : "Price Classifier 4",
+   "type" : "Reference",
+   "refTo" : "SalesPriceClassifier4"
+  },
+  {
+   "id" : "priceClassifier5",
+   "column" : "priceClassifier5_id",
+   "ar" : "محدد سعر 5",
+   "en" : "Price Classifier 5",
+   "type" : "Reference",
+   "refTo" : "SalesPriceClassifier5"
+  },
+  {
+   "id" : "priority",
+   "column" : "priority",
+   "ar" : "الأولوية",
+   "en" : "Priority",
+   "type" : "Long"
+  },
+  {
+   "id" : "refId",
+   "column" : "refId",
+   "type" : "ID"
+  },
+  {
+   "id" : "stopOtherDiscounts",
+   "column" : "stopOtherDiscounts",
+   "ar" : "إيقاف التخفيضات الأخرى",
+   "en" : "stop other discounts",
+   "type" : "Boolean"
+  },
+  {
+   "id" : "subsidiary",
+   "columns" : [
+    "subsidiaryActualCode",
+    " subsidiaryCode",
+    " subsidiaryEntityType",
+    " subsidiaryId"
+   ],
+   "ar" : "الذمة",
+   "en" : "Subsidiary",
+   "type" : "Genericreference"
+  },
+  {
+   "id" : "targetId",
+   "column" : "targetId",
+   "ar" : "Target ID",
+   "en" : "Target ID",
+   "type" : "ID"
+  },
+  {
+   "id" : "targetType",
+   "column" : "targetType",
+   "ar" : " النوع المستهدف",
+   "en" : " Tooltip Target Type",
+   "type" : "EntityType"
+  },
+  {
+   "id" : "toDate",
+   "column" : "toDate",
+   "ar" : "إلى تاريخ",
+   "en" : "To Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "toDateEndTime",
+   "column" : "toDateEndTime",
+   "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+   "en" : "End Time (Last Day Only)",
+   "type" : "Time"
+  },
+  {
+   "id" : "toTime",
+   "column" : "toTime",
+   "ar" : "إلى وقت",
+   "en" : "To-Time",
+   "type" : "Time"
+  },
+  {
+   "id" : "totalValue",
+   "column" : "totalValue",
+   "ar" : "الإجمالي | القيمة",
+   "en" : "Total Value",
+   "type" : "Decimal"
+  }
+ ]
+}

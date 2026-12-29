@@ -1,0 +1,17 @@
+{
+ "enum" : "AttachedFileContentType",
+ "values" : [
+  {
+   "id" : "PDF"
+  },
+  {
+   "id" : "DOC"
+  },
+  {
+   "id" : "IMAGE"
+  },
+  {
+   "id" : "UNKNOWN"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "enum" : "PercentBasis",
+ "values" : [
+  {
+   "id" : "FirstYearRent",
+   "ar" : "قيمة الإيجار لأول سنة",
+   "en" : "First Year Rent Value"
+  },
+  {
+   "id" : "TheSameYearRent",
+   "ar" : "قيمة الإيجار لنفس السنة",
+   "en" : "Rent Value Of the Same Year"
+  }
+ ]
+}

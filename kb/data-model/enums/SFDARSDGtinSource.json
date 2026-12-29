@@ -1,0 +1,20 @@
+{
+ "enum" : "SFDARSDGtinSource",
+ "values" : [
+  {
+   "id" : "ItemCode",
+   "ar" : "كود الصنف",
+   "en" : "Item Code"
+  },
+  {
+   "id" : "ItemAltCode",
+   "ar" : "الكود البديل للصنف",
+   "en" : "Item Alt Code"
+  },
+  {
+   "id" : "LineBarcode",
+   "ar" : "الباركود المدخل بالسطر",
+   "en" : "Line Barcode"
+  }
+ ]
+}

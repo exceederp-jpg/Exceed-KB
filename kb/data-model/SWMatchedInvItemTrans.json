@@ -1,0 +1,35 @@
+{
+ "entity" : "SWMatchedInvItemTrans",
+ "table" : "SWMatchedInvItemTrans",
+ "module" : "system-tables",
+ "en" : "SW Matched Inv Item Trans",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "inTransId",
+   "column" : "inTransId",
+   "type" : "ID"
+  },
+  {
+   "id" : "outTransId",
+   "column" : "outTransId",
+   "type" : "ID"
+  },
+  {
+   "id" : "qty",
+   "column" : "qty",
+   "ar" : "الكمية",
+   "en" : "Qty",
+   "type" : "Decimal"
+  },
+  {
+   "id" : "searchIndex",
+   "column" : "searchIndex",
+   "type" : "Text"
+  }
+ ]
+}

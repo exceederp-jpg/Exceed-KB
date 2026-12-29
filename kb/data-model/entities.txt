@@ -1,0 +1,1975 @@
+# entity | table | module | English | Arabic
+AIChatMessage | table AIChatMessage | system-tables | AI Chat Message | 
+AIChatSession | table AIChatSession | system-tables | AI Chat Session | 
+AIEmbeddingFile | table AIEmbeddingFile | system-tables | AI Embedding File | 
+AINamaDocsFile | table AINamaDocsFile | ai | AI Nama Docs Utility Manager | مدير أدوات توثيق نما للذكاء الاصطناعي
+AIReleaseUpdateSchedule | table AIReleaseUpdateSchedule | system-tables | AI Release Update Schedule | 
+AUAccount | table AUAccount | auditing | Auditing Account | حساب مراجعة
+AUAccountsChartType | table AUAccountsChartType | auditing | Auditing Accounts Chart Type | نوع شجرة حسابات مراجعة
+AUAdjustments | table AUAdjustments | auditing | Adjustment | تسوية
+AUAnalysis | table AUAnalysis | auditing | Analytical Model | نموذج المراجعة التحليلية
+AUAnalysisPoint | table AUAnalysisPoint | auditing | Analytical Model Point | نقاط نماذج المراجعة التحليلية
+AUAnalyticalProcedure | table AUAnalyticalProcedure | auditing | Analytical Procedure | إجراء التحليلية
+AUAuditingFile | table AUAuditingFile | auditing | Auditing File | ملف مراجعة
+AUAuditingRisk | table AUAuditingRisk | auditing | Risk | خطر
+AUAuditingType | table AUAuditingType | auditing | Auditing Operation | عملية
+AUBasicProcedure | table AUBasicProcedure | auditing | Basic Procedure | إجراء الأساسية
+AUCharaterizationProcedure | table AUCharaterizationProcedure | auditing | Characterization Procedure | إجراء التوصيف
+AUCheckProcedure | table AUCheckProcedure | auditing | Check Procedure | إجراء فحص ما قبل الإصدار
+AUControlProcedure | table AUControlProcedure | auditing | Control Procedure | إجراء الرقابة
+AUCustomerAccMapping | table AUCustomerAccMapping | auditing | Customer Account Mapping | مطابقة حسابات عميل
+AUCycle | table AUCycle | auditing | Cycle | دورة
+AUDetailedProcedure | table AUDetailedProcedure | auditing | Detailed Procedure | إجراء التفصيلية
+AUFSA | table AUFSA | auditing | Financial Statement Area | FSA
+AUFilePhaseLine | table AUFilePhaseLine | system-tables | AU File Phase Line | 
+AUIndependency | table AUIndependency | auditing | Independency Model | نموذج الاستقلالية
+AULinkingLetter | table AULinkingLetter | auditing | Linking Letter | خطاب الارتباط
+AUManual | table AUManual | auditing | Manual | دليل مراجعة
+AUMateriality | table AUMateriality | auditing | Materiality Model | نموذج الأهمية النسبية
+AUP0Procedure | table AUP0Procedure | auditing | Boot Planning Procedure | إجراء  مرحلة التمهيد للتخطيط
+AUP1Procedure | table AUP1Procedure | auditing | Planning Procedure | إجراء مرحلة التخطيط
+AUP4Procedure | table AUP4Procedure | auditing | Completion Procedure | إجراء مرحلة الاستكمال
+AUPhase | table AUPhase | auditing | Phase | مرحلة مراجعة
+AUPolicies | table AUPolicies | auditing | Policy and clarification | سياسة أو إيضاح
+AURelativeWeightsList | table AURelativeWeightsList | auditing | Sample Size Determination List | نموذج مصفوفة المخاطر وحجم العينة
+AUReportsProcedure | table AUReportsProcedure | auditing | Reports Procedure | إجراء إصدار التقارير
+AURiskMatrix | table AURiskMatrix | auditing | Risk Matrix | مصفوفة مخاطر
+AUTeamWork | table AUTeamWork | auditing | Team Work | فريق عمل
+AUTeamWorkReq | table AUTeamWorkReq | auditing | Team Work Request | طلب إنشاء فريق عمل
+AUTestDef | table AUTestDef | auditing | Test Definition | تعريف اختبار
+AUTrialBalance | table AUTrialBalance | auditing | Trial Balance | ميزان مراجعة
+AUWorkProgram | table AUWorkProgram | auditing | Work Program | برنامج عمل
+AUWorkSheet | table AUWorkSheet | auditing | Work Sheet | ورقة عمل
+AccDistribution | table AccDistribution | accounting | Account Distribution | توزيع حسابات
+AccessoriesKit | table AccessoriesKit | srvcenter | Accessories Kit | مجموعة ملحقات
+Account | table Account | accounting | Account | حساب
+AccountCategory | table AccountCategory | accounting | Account Category | تصنيف حساب
+AccountChartType | table AccountChartType | accounting | Account Chart Type | نوع شجرة حسابات
+AccountTaxCategory | table AccountTaxCategory | accounting | Account Tax Category | تصنيف حساب ضريبي
+AccountingCalendar | table AccountingCalendar | basic | Calendar | تقويم
+AccountsBag | table AccountsBag | basic | Accounts Bag | حقيبة حسابات
+AccountsChart | table AccountsChart | accounting | Accounts Chart | شجرة حسابات
+ActionsHistory | table ActionsHistory | system-tables | Actions History | 
+Activity | table Activity | supplychain | Activity | نشاط
+ActualOverheadCalculator | table ActualOverheadCalculator | manufacturing | Actual Overhead Calculator | طريقة حساب فعلي للمصاريف الغير مباشرة
+ActualProductionOverhead | table ActualProductionOverhead | manufacturing | Actual Production Overhead | تكاليف الإنتاج الغير مباشرة الفعلية
+AdditionalCost | table AdditionalCost | basic | Expense item | بند مصروف
+AdditionalCostLine | table AdditionalCostLine | system-tables | Additional Cost Line | 
+AddressRegion | table AddressRegion | basic | Address Region | منطقة
+AggFATransferRequest | table AggFATransferRequest | fixedassets | Aggregated Fixed Asset Transfer Request | طلب نقل أصل مجمع
+AggFiringDocument | table AggFiringDocument | humanresource-payroll | Aggregated Firing Document | سند إنهاء خدمة مجمع
+AggFiringRequest | table AggFiringRequest | humanresource-payroll | Aggregated Firing Request | طلب إنهاء خدمة مجمعة
+AggHRLoanDocument | table AggHRLoanDocument | humanresource-payroll | Aggregated Loan Document | سند سلفة مجمعة
+AggHRLoanInstallReschedule | table AggHRLoanInstallReschedule | humanresource-payroll | Aggregated Loan Installment Reschedule | سند إعادة جدولة أقساط سلفة مجمع
+AggTreasuryBillProofDoc | table AggTreasuryBillProofDoc | accounting-investment-documents | Aggregate Treasury Bill Proof Document | إثبات عائد أذون خزانة مجمع
+AggrAdditionDeduction | table AggrAdditionDeduction | fixedassets | Aggregated Addition Deduction Document | مستند إضافة واستبعاد مجمع
+AggrAssemblyDocument | table AggrAssemblyDocument | supplychain-assembly | Aggregated Packaging Document | سند تعبئة متعدد
+AggrDuesLiquidationDoc | table AggrDuesLiquidationDoc | humanresource-advanced | Aggregated Dues Liquidation Document | سند تصفية مستحقات مجمعة
+AggrEmpProvisionsRecalc | table AggrEmpProvisionsRecalc | humanresource-advanced | Employee Provisions Recalculation Aggregated Document | سند إعادة احتساب مخصصات موظف مجمع
+AggrFADepreciation | table AggrFADepreciation | fixedassets | Aggregated Depreciation Document | سند إهلاك مجمع
+AggrFADisposalDoc | table AggrFADisposalDoc | fixedassets | Aggregated Fixed Asset Disposal Document | سند تخلص مجمع
+AggrFAPropertiesDocument | table AggrFAPropertiesDocument | fixedassets | Aggregated Fixed Asset Properties Document | سند خصائص أصل مجمع
+AggrFATransferDoc | table AggrFATransferDoc | fixedassets | Aggregated Fixed Asset Transfer Document | سند نقل أصل مجمع
+AggrHOExitReEntryVisaReq | table AggrHOExitReEntryVisaReq | humanresource-gulf-visa | Aggregated Exit ReEntry Visa Request | طلب تأشيرة خروج وعودة مجمع
+AggrHOSponsorshipTransferDoc | table AggrHOSponsorshipTransferDoc | humanresource-gulf-visa | Aggregated Sponsorship Transfer Document | طلب نقل كفالة مجمع
+AggrRECollectDoc | table AggrRECollectDoc | realestate-rent | Aggregated Collect Document | سند تحصيل مجمع
+AggrResidenceRenewReq | table AggrResidenceRenewReq | humanresource-gulf-visa | Aggregated Residence Renew Request | طلب تجديد إقامة مجمع
+AggrRewardAndPenaltieDoc | table AggrRewardAndPenaltieDoc | humanresource-payroll | Aggregated Reward And Penalty Document | سند مكافأة - جزاء مجمع
+AggrRewardPenaltieLine | table AggrRewardPenaltieLine | system-tables | Aggr Reward Penaltie Line Ref | 
+AggrStockTransferReq | table AggrStockTransferReq | supplychain-inventory | Aggregated Stock Transfer Request | طلب تحويل مخزني مجمع
+AggrUpdateEmpInfo | table AggrUpdateEmpInfo | humanresource-payroll | Aggregated Update Employee Info | سند تحديث بيانات موظف مجمع
+AggregatedInvestmentDocROIProof | table AggregatedInvestmentDocROIProof | realestate-agri-investmnent | Aggregated Investment Document ROI Proof | مستند إثبات عائد سندات استثمار مجمع
+AggregatedJobOffer | table AggregatedJobOffer | humanresource-payroll | Aggregated Job Offer | عرض وظيفي مجمع
+AggregatedLeavePermission | table AggregatedLeavePermission | humanresource-payroll | Aggregated Leave Permission | إذن انصراف مجمع
+AggregatedMissionDocument | table AggregatedMissionDocument | humanresource-payroll | Aggregated Mission Document | سند مأمورية مجمع
+AggregatedProductDelivery | table AggregatedProductDelivery | manufacturing | Aggregated Product Delivery | تسليم منتج مجمع
+AggregatedProductionOrder | table AggregatedProductionOrder | manufacturing | Aggregated Production Order | سند أوامر الإنتاج المجمعة
+AggregatedProductionOrderClosing | table AggregatedProductionOrderClosing | manufacturing | Aggregated Production Order Closing | سند إغلاق أوامر إنتاج مجمع
+AggregatedVacationCompensation | table AggregatedVacationCompensation | humanresource-payroll | Aggregated Vacation Compensation | صرف بدل إجازة مجمع
+AggregatedVacationDocument | table AggregatedVacationDocument | humanresource-payroll | Aggregated Vacation Document | سند إجازة مجمع
+AggregatedVacationRequest | table AggregatedVacationRequest | humanresource-payroll | Aggregated Vacation Request | طلب إجازة مجمع
+AggregatedVacationStartingDoc | table AggregatedVacationStartingDoc | humanresource-payroll | Aggregated Vacation work Starting document | سند مباشرة عمل إجازة مجمعة
+AgingAllocation | table AgingAllocation | accounting | Aging Allocation | تسوية أعمار الديون
+AgrInvestContrProfitClaim | table AgrInvestContrProfitClaim | realestate-agri-investmnent | Agricultural Investment Contract Profit Claim | مستند استحقاق أرباح عقد استثمار زراعي
+AgrInvestmentContract | table AgrInvestmentContract | realestate-agri-investmnent | Agricultural Investment Contract | عقد استثمار زراعي
+AgrInvestmentContractCategory | table AgrInvestmentContractCategory | realestate-agri-investmnent | Agricultural Investment Contract Category | تصنيف عقد استثمار زراعي
+Alias | table Alias | system-tables | Alias | 
+AllManualDebtLines | table AllManualDebtLines | system-tables | All Manual Debt Lines | 
+AllowedEmployeeStatusesForLoanDocument | table AllowedEmployeeStatusesForLoanDocument | system-tables | Allowed Employee Statuses For Loan Document | 
+AlwataniaInvoiceLog | table AlwataniaInvoiceLog | system-tables | Alwatania Invoice Log | 
+AlwataniaMasterDataLog | table AlwataniaMasterDataLog | system-tables | Alwatania Master Data Log | 
+AnalysisSet | table AnalysisSet | basic | Analysis Set | مجموعة تحليلية
+AnalysisSetParentLine | table AnalysisSetParentLine | system-tables | Analysis Set Parent Line | 
+AnnualIncreasesDoc | table AnnualIncreasesDoc | humanresource-payroll | Annual Increases Document | مستند الزيادة السنوية
+AppFormElement | table AppFormElement | contracting | AppForm Element | بند نموذج طلب
+ApplicationForm | table ApplicationForm | contracting | Application Form | نموذج طلب
+ApprovalCase | table ApprovalCase | system-tables | Approval Case | Approval Case
+ApprovalReason | table ApprovalReason | basic | Approval Reason | سبب الموافقة
+AssemblyAltMaterial | table AssemblyAltMaterial | supplychain-assembly | Assembly Alternative Material | خامات التجميع البديلة
+AssemblyBOM | table AssemblyBOM | supplychain-assembly | Assembly BOM | طريقة تجميع أصناف
+AssemblyComponent | table AssemblyComponent | supplychain-assembly | Components | مكون
+AssemblyDocument | table AssemblyDocument | supplychain-assembly | Assembly Document | سند تجميع
+AssemblyMachine | table AssemblyMachine | supplychain-assembly | Assembly Machine | ماكينة تجميع
+AssemblyPlannedDocLine | table AssemblyPlannedDocLine | system-tables | Assembly Planned Doc Line | 
+AssemblyProcessFile | table AssemblyProcessFile | supplychain-assembly | Assembly Process File | ملف عملية تجميع
+AssemblyRequest | table AssemblyRequest | supplychain-assembly | Assembly Request | طلب تجميع
+AtheerRequestLog | table AtheerRequestLog | system-tables | Atheer Request Log | 
+AttachmentInfo | table AttachmentInfo | system-tables | All Attachments In System | كل المرفقات بالنظام
+AttendanceIndicatorWaiver | table AttendanceIndicatorWaiver | humanresource-payroll | Attendance Indicator Waiver | إعفاء من مؤشرات الحضور
+AttendanceMachineConfigStats | table AttendanceMachineConfigStats | system-tables | Attendance Machine Config Stats | 
+AttendanceMachineCronLog | table AttendanceMachineCronLog | system-tables | Attendance Machine Cron Log | 
+AttendanceMachineLogInbox | table AttendanceMachineLogInbox | system-tables | Attendance Machine Log Inbox | صندوق وارد سجلات جهاز الحضور
+AttendancePlan | table AttendancePlan | humanresource-payroll | Attendance Plan | خطة الدوام
+AttendanceShift | table AttendanceShift | humanresource-payroll | Shift | ملف الدوام
+AttendantsCategory | table AttendantsCategory | housing | Attendants Category | فئة الحضور
+AutoSalesPricing | table AutoSalesPricing | supplychain-sales | Auto Sales Pricing | ملف تسعير مبيعات آلي
+AutoSystemAction | table AutoSystemAction | system-tables | Auto System Action | 
+BICrossFilter | table BICrossFilter | basic | BI Cross Filter | فلتر تفاعلي للوحات
+BIPeriodComparisonConfig | table BIPeriodComparisonConfig | basic | BI Period Comparison Config | إعدادات مقارنة الفترات
+BLCChanging | table BLCChanging | accounting-blc | Bank LC Changing | تعديل اعتماد بنكي
+BLCClosingDoc | table BLCClosingDoc | accounting-blc | Bank LC Closing | إنهاء اعتماد بنكي
+BLCEntry | table BLCEntry | system-tables | BLC Entry | 
+BLCOpeningDoc | table BLCOpeningDoc | accounting-blc | Bank LC Opening | فتح اعتماد بنكي
+BLCReq | table BLCReq | accounting-blc | Bank LC Request | طلب اعتماد بنكي
+BOM | table BOM | manufacturing | BOM | مكونات منتج
+Bank | table Bank | accounting-banks | Bank | بنك
+BankAccount | table BankAccount | accounting-banks | Bank Account | حساب بنكي
+BankAdjustment | table BankAdjustment | accounting-banks | Bank Adjustment | تسوية بنكية
+BankLC | table BankLC | accounting-blc | Bank LC | اعتماد بنكي
+BankLCType | table BankLCType | accounting-financial-commitments-regulation | Bank Letter Of Credit Type | نوع الاعتماد البنكي
+BankLoan | table BankLoan | accounting-loans | Bank Loan | قرض بنكي
+BankLoanChangingDoc | table BankLoanChangingDoc | accounting-loans | Bank Loan Changing Document | تعديل قرض
+BankLoanRequest | table BankLoanRequest | accounting-loans | Bank Loan Request | طلب إضافة قرض
+BankLoanScheduling | table BankLoanScheduling | accounting-loans | Bank Loan Scheduling | جدولة قرض بنكي
+BankLoanType | table BankLoanType | accounting-loans | Bank Loan Type | نوع القرض
+BankNotice | table BankNotice | accounting-banks | Bank Notice | إشعار بنكي
+BankPortfolio | table BankPortfolio | accounting-banks | Bank Portfolio | حافظة بنكية
+BankReconciliation | table BankReconciliation | accounting-banks | Bank Reconciliation | مذكرة تسوية بنكية
+BankTransfer | table BankTransfer | accounting-banks | Bank Transfer | تحويل بنكي
+BlockTree | table BlockTree | system-tables | Block Tree | 
+Branch | table Branch | basic | Branch | فرع
+BranchParentLine | table BranchParentLine | system-tables | Branch Parent Line | 
+BudgetScenario | table BudgetScenario | basic | Budget Scenario | سيناريو موازنة
+BulkMessage | table BulkMessage | basic | Bulk message | رسالة مجمعة
+BusinessRequestStatus | table BusinessRequestStatus | system-tables | Business Request Status | Business Request Status
+CNTRTermCostEntry | table CNTRTermCostEntry | system-tables | CNTR Term Cost Entry | 
+CPADiscipline | table CPADiscipline | ecpa | CPA Discipline | تخصص
+CPAInvoiceAggregateLine | table CPAInvoiceAggregateLine | system-tables | CPA Invoice Aggregate Line | 
+CPAPhasesDisciplineGroup | table CPAPhasesDisciplineGroup | ecpa | CPA Phases Discipline Group | مجموعة المراحل والتخصصات
+CPAProcedure | table CPAProcedure | ecpa | Procedure | الإجراء
+CPAProjExpenseDoc | table CPAProjExpenseDoc | ecpa |  Project Expense Document |  سند مصروف
+CPAProjExpenseReq | table CPAProjExpenseReq | ecpa |  Project Expense Request |  طلب مصروف
+CPAProject | table CPAProject | ecpa | Managed Project | مشروع إداري
+CPAProjectClass | table CPAProjectClass | ecpa | CPA Project Class | تصنيف المشروع
+CPAProjectExpenseItem | table CPAProjectExpenseItem | ecpa |  Project Expense Item |  بند مصروف مشروع
+CPAProjectInvoice | table CPAProjectInvoice | ecpa | Project Invoice | فاتورة المشروع
+CPAProjectMileStone | table CPAProjectMileStone | ecpa | Project Milestone | مرحلة
+CPAProjectReturn | table CPAProjectReturn | ecpa | Project Return | مردود فاتورة المشاريع
+CPAProjectStage | table CPAProjectStage | ecpa | Project Stage | مرحلة مشروع
+CPAProjectStageExtension | table CPAProjectStageExtension | ecpa | Project Stage Extension | تمديد مرحلة مشروع
+CPAProjectSubType | table CPAProjectSubType | ecpa | Project Sub Type | نوع مشروع فرعي
+CPAProjectType | table CPAProjectType | ecpa | Project Type | نوع المشروع
+CPASalesQuotation | table CPASalesQuotation | ecpa | CPA Projects Sales Quotation | عرض أسعار مشروع
+CPAStageExtensionReason | table CPAStageExtensionReason | ecpa | Stage Extension Reason | سبب تمديد مرحلة
+CPAStageExtensionReasonType | table CPAStageExtensionReasonType | ecpa | Stage Extension Reason Type | نوع سبب تمديد مرحلة
+CPATask | table CPATask | ecpa | Task | مهمة مشروع
+CPATaskType | table CPATaskType | ecpa | Task Type | نوع المهمة
+CPATemplateProject | table CPATemplateProject | ecpa | Template Project | قالب مشروع
+CPATimeSheet | table CPATimeSheet | ecpa |  Tasks Executing |  تنفيذ مهام
+CPATimeSheetApproval | table CPATimeSheetApproval | ecpa | TimeSheet Approval | موافقة على تنفيذ مهمة
+CPATimeSheetRequest | table CPATimeSheetRequest | ecpa | Time Sheet Request | طلب تنفيذ مهام
+CQCActivityInspectionReq | table CQCActivityInspectionReq | contracting-qc | Activity Inspection Request | Activity Inspection Request
+CQCCleaningAndFlushing | table CQCCleaningAndFlushing | contracting-qc | Cleaning And Flushing | Cleaning And Flushing
+CQCHydroStaticFireSysTest | table CQCHydroStaticFireSysTest | contracting-qc | Hydrostatic Test Report For Fire Protection System | HydroStatic Test Report For Fire Protection System
+CQCITP | table CQCITP | contracting-qc | ITP | ITP
+CQCITPRegister | table CQCITPRegister | contracting-qc | ITP Register | ITP Register
+CQCMRRRegister | table CQCMRRRegister | contracting-qc | MRR Register | MRR Register
+CQCMaterialReceipt | table CQCMaterialReceipt | contracting-qc | Material Receipt | Material Receipt
+CQCPostConcreteInspection | table CQCPostConcreteInspection | contracting-qc | Post-Concrete Inspection | Post-Concrete Inspection
+CQCPreConcreteInspection | table CQCPreConcreteInspection | contracting-qc | Pre-Concrete Inspection | Pre-Concrete Inspection
+CQCUndergroundPipingChecks | table CQCUndergroundPipingChecks | contracting-qc | Underground Piping Check List | Underground Piping Check List
+CRMActivityType | table CRMActivityType | crm | Activity Type | نوع النشاط
+CRMAgent | table CRMAgent | crm | Agent | وكيل
+CRMAnalysis | table CRMAnalysis | crm | Analysis | تحليل
+CRMAssigningToSysEntry | table CRMAssigningToSysEntry | system-tables | CRM Assigning To Sys Entry | 
+CRMCall | table CRMCall | crm | CRM Call | اتصال
+CRMCampaign | table CRMCampaign | crm | CRM Campaign | حملة
+CRMCampaignType | table CRMCampaignType | crm | Campaign Type | نوع حملة
+CRMCompetitor | table CRMCompetitor | crm | Competitor Company | شركة منافسة
+CRMCompetitorItem | table CRMCompetitorItem | crm | Competitor Company Item | صنف شركة منافسة
+CRMComplaint | table CRMComplaint | crm | Complaint - Suggestion | شكوى - اقتراح
+CRMComplaintSource | table CRMComplaintSource | crm | Complaint Source | مصدر شكوى
+CRMComplaintType | table CRMComplaintType | crm | Complaint Type | نوع شكوى
+CRMComplianSourceLine | table CRMComplianSourceLine | system-tables | CRM Complian Source Line | 
+CRMDevelopmentRequest | table CRMDevelopmentRequest | crm | Development request | طلب تطوير
+CRMFAQ | table CRMFAQ | crm | CRM FAQ | سؤال شائع
+CRMFollowUp | table CRMFollowUp | crm | Follow Up Document | سند متابعة
+CRMIndustry | table CRMIndustry | crm | CRM Industry | مجال خيط البيع
+CRMLead | table CRMLead | crm | CRM Lead | خيط بيع
+CRMLeadClassification | table CRMLeadClassification | crm | Lead Classification | تصنيف العميل المرتقب
+CRMLeadMovement | table CRMLeadMovement | system-tables | CRM Lead Movement | 
+CRMMainCategory | table CRMMainCategory | crm | Main Category | التصنيف الرئيسي
+CRMMarketingPlan | table CRMMarketingPlan | crm | Marketing Plan document | خطة تسويق
+CRMMediator | table CRMMediator | crm | mediator | وسيط
+CRMOffers | table CRMOffers | crm | Offer | CRM عرض
+CRMPotential | table CRMPotential | crm | CRM Potential | فرصة
+CRMProblem | table CRMProblem | crm | Problem | مشكلة شائعة
+CRMProblemClassification | table CRMProblemClassification | crm | Problem Classification | تصنيف مشكلة
+CRMProject | table CRMProject | crm | CRM Project | CRM مشروع
+CRMQuestion | table CRMQuestion | crm | Question | سؤال
+CRMQuestionair | table CRMQuestionair | crm | Questionnaire | استبيان
+CRMQuestionairTemplate | table CRMQuestionairTemplate | crm | Questionnaire Template | قالب استبيان
+CRMRejectionReason | table CRMRejectionReason | crm | Rejection Reason | سبب الرفض
+CRMServiceContract | table CRMServiceContract | crm | CRM Service Contract | عقد خدمة
+CRMTargetPlan | table CRMTargetPlan | crm | Operation goal | هدف تشغيل
+CRMTask | table CRMTask | crm | CRM Task | مهمة خدمة عملاء
+CRMTicketExecution | table CRMTicketExecution | crm | Ticket Execution | تنفيذ طلب دعم
+CRMTroubleTicket | table CRMTroubleTicket | crm | Trouble Ticket | طلب دعم
+CRMTroubleTicketFollowUp | table CRMTroubleTicketFollowUp | crm | Ticket Follow Up | متابعة طلب دعم
+CRMUpdateContractStatus | table CRMUpdateContractStatus | crm | CRM Update Contract Status | تغيير حالة عقد خدمة
+CRMVisit | table CRMVisit | crm | Visit | الزيارة
+CRMVisitRequest | table CRMVisitRequest | crm | Visit Request | طلب زيارة
+CRMWarranty | table CRMWarranty | crm | CRM Warranty | ضمان
+CRMWorkPlan | table CRMWorkPlan | crm | Work Plan | خطة عمل
+CRTNCorrugatingFactor | table CRTNCorrugatingFactor | manufacturing-crtn-pln | CRTN Corrugating Factor | معامل التضليع
+CRTNCorrugatingType | table CRTNCorrugatingType | manufacturing-crtn-pln | CRTN Corrugating Type | نوع التضليع
+CRTNFluting | table CRTNFluting | manufacturing-crtn-pln | CRTN Fluting | الريجة
+CRTNJoinType | table CRTNJoinType | manufacturing-crtn-pln | CRTN Join Type | نوع التقفيل
+CRTNLoadingType | table CRTNLoadingType | manufacturing-crtn-pln | CRTN Loading Type | نوع التحميل
+CRTNMaterialIssue | table CRTNMaterialIssue | manufacturing-crtn-pln | Carton Material Issue | صرف خامات كرتون
+CRTNMaterialPlanning | table CRTNMaterialPlanning | manufacturing-crtn-pln | CRTN Material Planning | تخطيط خامات الكرتون
+CRTNOrder | table CRTNOrder | manufacturing-crtn-pln | Carton Order | طلبية كرتون
+CRTNPattern | table CRTNPattern | manufacturing-crtn-pln | CRTN Pattern | نمط الكرتونة
+CRTNPrintingType | table CRTNPrintingType | manufacturing-crtn-pln | Printing Type | نوع الطباعة
+CRTNSalesInvoice | table CRTNSalesInvoice | manufacturing-crtn-pln | Carton Sales Invoice | فاتورة مبيعات كرتون
+CRTNSlottingType | table CRTNSlottingType | manufacturing-crtn-pln | CRTN Slotting Type | نوع التفتيح
+CRTNSpecification | table CRTNSpecification | manufacturing-crtn-pln | CRTN Specification | مواصفات الكرتونة
+CRTNType | table CRTNType | manufacturing-crtn-pln | CRTN Type | نوع الكرتونة
+CSHCloseShift | table CSHCloseShift | accounting-cashier | Close Shift | سند غلق وردية
+CSHOpenShift | table CSHOpenShift | accounting-cashier | Open Shift | سند فتح وردية
+CSHPaymentVoucher | table CSHPaymentVoucher | accounting-cashier | Cashier Payment Voucher | سند صرف كاشير
+CSHReceiptVoucher | table CSHReceiptVoucher | accounting-cashier | Cashier Receipt Voucher | سند قبض كاشير
+CalculationFormula | table CalculationFormula | supplychain | Calculation Formula | صيغة حسابية
+CandidateJobOffer | table CandidateJobOffer | humanresource-payroll | Candidate Job Offer | عرض وظيفي لمتقدم للعمل
+CapabilityUsageSysLine | table CapabilityUsageSysLine | system-tables | Capability Usage Sys Line | 
+Car | table Car | basic | Car | سيارة
+CarAction | table CarAction | humanresource-car-management | Car Action | إجراء سيارة
+CarActionRequest | table CarActionRequest | humanresource-car-management | Car Action Request | طلب إجراء سيارة
+CarBrand | table CarBrand | basic | Car Brand | ماركة سيارة
+CarInfoUpdater | table CarInfoUpdater | humanresource-car-management | Car Info Updater | تحديث بيانات سيارة
+CarInfoUpdaterRequest | table CarInfoUpdaterRequest | humanresource-car-management | Car Info Updater Request | طلب تحديث بيانات سيارة
+CarInsuranceAddingDoc | table CarInsuranceAddingDoc | humanresource-car-insurance | Car Insurance Adding Document | سند إضافة تأمين سيارات
+CarInsuranceAddingReq | table CarInsuranceAddingReq | humanresource-car-insurance | Car Insurance Adding Request | طلب إضافة تأمين سيارة
+CarInsuranceInstallmentProofDoc | table CarInsuranceInstallmentProofDoc | humanresource-car-insurance | Car Insurance Installment Proof Document | قيد إثبات استحقاق قسط تأمين السيارة
+CarInsuranceOfferDoc | table CarInsuranceOfferDoc | humanresource-car-insurance | Car Insurance Offer Document | سند عرض تأمين سيارات
+CarInsuranceOfferReq | table CarInsuranceOfferReq | humanresource-car-insurance | Car Insurance Offer Request | طلب عرض تأمين سيارات
+CarInsurancePolicy | table CarInsurancePolicy | humanresource-car-insurance | Cars Insurance Policy | بوليصة تأمين سيارات
+CarInsuranceRemovingDoc | table CarInsuranceRemovingDoc | humanresource-car-insurance | Car Insurance Removing Document | سند حذف سيارات من التأمين
+CarInsuranceRemovingReq | table CarInsuranceRemovingReq | humanresource-car-insurance | Car Insurance Removing Request | طلب حذف سيارات من التأمين
+CarModel | table CarModel | basic | Car Model | موديل سيارة
+CarProblem | table CarProblem | humanresource-car-management | Car Problem | عطل سيارة
+CashierTransactionEntry | table CashierTransactionEntry | system-tables | Cashier Transaction Entry | 
+ChangeEmployeeState | table ChangeEmployeeState | humanresource-payroll | Change Employee State | تغيير حالة موظف
+ChargeItem | table ChargeItem | housing | Charge Item | صنف شحن إلكتروني
+ChargeItemInvoice | table ChargeItemInvoice | housing | Charge Item Invoice | فاتورة شحن إلكتروني
+ChartTree | table ChartTree | system-tables | Chart Tree | 
+ChatConversation | table ChatConversation | system-tables | Chat Conversation | 
+ChatMessage | table ChatMessage | system-tables | Chat Message | 
+ChatParticipant | table ChatParticipant | system-tables | Chat Participant | 
+ClonePayReceiptEntry | table ClonePayReceiptEntry | system-tables | Clone Pay Receipt Entry | 
+ClosingEntry | table ClosingEntry | accounting | Closing Entry | قيد ختامي
+ClosingEntryBatch | table ClosingEntryBatch | system-tables | Closing Entry Batch | 
+ClosingEntryDocLine | table ClosingEntryDocLine | system-tables | Closing Entry Doc Line | 
+ClosingEntryPostedLine | table ClosingEntryPostedLine | system-tables | Closing Entry Posted Line | 
+ComponentCalcFormula | table ComponentCalcFormula | humanresource-payroll |  Component Calculation Formula |  معادلة حساب المفرد
+ConsolidatedPVRequest | table ConsolidatedPVRequest | accounting | Consolidated PV Request | طلب صرف مجمع
+ConsolidatedPurchaseReq | table ConsolidatedPurchaseReq | supplychain-purchases | Consolidated Purchase Request | طلب شراء مجمع
+ConsolidatedRVRequest | table ConsolidatedRVRequest | accounting | Consolidated Receipt Voucher Request | طلب قبض مجمع
+ContPaymentTransactionEntry | table ContPaymentTransactionEntry | system-tables | Cont Payment Transaction Entry | 
+Contact | table Contact | basic | Contact | جهة اتصال
+ContactInfoEntry | table ContactInfoEntry | system-tables | Contact Info Entry | 
+ContrCostExecutionEntry | table ContrCostExecutionEntry | system-tables | Contr Cost Execution Entry | 
+ContrDocToGenerateFPFrom | table ContrDocToGenerateFPFrom | system-tables | Contr Doc To Generate FP From | 
+ContrEmployeeEquipInvoice | table ContrEmployeeEquipInvoice | contracting | Contracting Employee And Equipment Issue Invoice | فاتورة صرف عمالة ومعدات
+ContrEmployeeEquipmentAlloc | table ContrEmployeeEquipmentAlloc | contracting | Employee And Equipment Project Allocation | تسكين موظفين ومعدات على مشروع
+ContrEmployeeEquipmentCost | table ContrEmployeeEquipmentCost | contracting | Employee And Equipment Project Cost Distribution | توزيع تكاليف الموظفين والمعدات على المشاريع
+ContrInvoicePaymentLine | table ContrInvoicePaymentLine | system-tables | Contr Invoice Payment Line | 
+ContrMatIssueStatusEntry | table ContrMatIssueStatusEntry | system-tables | Contr Mat Issue Status Entry | 
+ContrMaterialDiscountEntry | table ContrMaterialDiscountEntry | system-tables | Contr Material Discount Entry | 
+ContrOrderPaymentLine | table ContrOrderPaymentLine | system-tables | Contr Order Payment Line | 
+ContrTermCategory | table ContrTermCategory | contracting | Term Category | تصنيف بند مقاولة
+ContrTermCategory2 | table ContrTermCategory2 | basic | Term Category 2 | تصنيف بند مقاولة 2
+ContrWorkArea | table ContrWorkArea | contracting | Work Area | منطقة عمل مقاولات
+ContractTemplate | table ContractTemplate | contracting | Contract Template | نموذج عقد مقاولات
+ContractingAdvisory | table ContractingAdvisory | contracting | Advisory | استشاري
+ContractingAssay | table ContractingAssay | contracting | Contracting Assay | مقايسة مقاولات
+ContractingBudgetExecution | table ContractingBudgetExecution | contracting | Contracting Budget Execution Document | حصر كميات موازنة
+ContractingCondition | table ContractingCondition | contracting | Contracting Condition | شرط قياسي
+ContractingConditionsGroup | table ContractingConditionsGroup | contracting | Standard Conditions Group | مجموعة الشروط القياسية
+ContractingCostExecution | table ContractingCostExecution | contracting | Contracting Cost Execution | حصر تكاليف مقاولات
+ContractingCostSalaryComponents | table ContractingCostSalaryComponents | system-tables | Contracting Cost Salary Components | 
+ContractingCostSourceEntry | table ContractingCostSourceEntry | system-tables | Contracting Cost Source Entry | 
+ContractingDirectCost | table ContractingDirectCost | contracting | Contracting Direct Cost | بند تكلفة مقاولات
+ContractingEstateCostEntry | table ContractingEstateCostEntry | system-tables | Contracting Estate Cost Entry | 
+ContractingEstimatedBudget | table ContractingEstimatedBudget | contracting | Contracting Estimated Budget | موازنة مقاولات تقديرية
+ContractingExecutiveBudget | table ContractingExecutiveBudget | contracting | Contracting Executive Budget | موازنة مقاولات تنفيذية
+ContractingFineEntry | table ContractingFineEntry | system-tables | Contracting Fine Entry | 
+ContractingFineReason | table ContractingFineReason | contracting | Contracting Fine Reason | سبب غرامة مقاولات
+ContractingJobOrder | table ContractingJobOrder | contracting | Contracting Job Order | أمر شغل مقاولات
+ContractingMaterialIssue | table ContractingMaterialIssue | contracting | Contracting Material Issue | صرف خامات مقاولات
+ContractingMaterialIssueReq | table ContractingMaterialIssueReq | contracting | Contracting Material Issue Req | طلب صرف خامات مقاولات
+ContractingMaterialReturn | table ContractingMaterialReturn | contracting | Contracting Material Return | رد خامات مقاولات
+ContractingMaterialsQuotation | table ContractingMaterialsQuotation | contracting | Contracting Materials Quotation | عرض سعر خامات مقاولات
+ContractingOffer | table ContractingOffer | contracting | Contracting Offer | عرض سعر المقاولات
+ContractingPaymentRootEntry | table ContractingPaymentRootEntry | system-tables | Contracting Payment Root Entry | 
+ContractingPhase | table ContractingPhase | contracting | Contracting Phase | مرحلة مقاولة
+ContractingPhasesGroup | table ContractingPhasesGroup | contracting | Phases Group | مجموعة مراحل
+ContractingPriceList | table ContractingPriceList | contracting | Contracting Price list | قائمة أسعار المقاولات
+ContractingPriceListSysLine | table ContractingPriceListSysLine | system-tables | Contracting Price List Sys Line | 
+ContractingPurchaseOrder | table ContractingPurchaseOrder | contracting | Contractor Purchase Order | أمر شراء مقاولات
+ContractingPurchaseRequest | table ContractingPurchaseRequest | contracting | Contracting Purchase Request | طلب شراء مقاولات
+ContractingStandardTerm | table ContractingStandardTerm | contracting | Standard Term | بند قياسي
+ContractingTask | table ContractingTask | contracting | Contracting Task | مهمة مقاولات
+ContractingTaxExtractTerm | table ContractingTaxExtractTerm | contracting | Contracting Tax Extract Term | بند مستخلص ضريبي
+ContractingUOM | table ContractingUOM | contracting | Contracting UOM | وحدة قياس مقاولات
+Contractor | table Contractor | contracting | Contractor | مقاول باطن
+ContractorAdvancePayment | table ContractorAdvancePayment | contracting | Contractor Advance Payment | دفعة مقاول باطن مقدمة
+ContractorClassification | table ContractorClassification | contracting | Contractor Classification | فئة مقاول باطن
+ContractorContrExtract | table ContractorContrExtract | contracting | Contractor Contract Extract | مستخلص مقاول باطن
+ContractorContract | table ContractorContract | contracting | Contractor Contract | عقد مقاول باطن
+ContractorContractExecution | table ContractorContractExecution | contracting | Contractor Contract Execution | حصر كميات مقاول باطن
+ContractorContractFine | table ContractorContractFine | contracting | Contractor Contract Fine | سند غرامة عقد مقاول باطن
+ContractorContractOffer | table ContractorContractOffer | contracting | Contractor Contract Offer | عرض سعر مقاول باطن
+ContractorContractUpdate | table ContractorContractUpdate | contracting | Contractor Contract Update | تعديل عقد مقاول باطن
+ContractorMaterialIssue | table ContractorMaterialIssue | contracting | Contractor Material Issue | صرف خامات مقاول باطن
+ContractorMaterialIssueRequest | table ContractorMaterialIssueRequest | contracting | Contractor Material Issue Request | طلب صرف خامات مقاول باطن
+ContractorMaterialReturn | table ContractorMaterialReturn | contracting | Contractor Material Return | مردود خامات مقاول باطن
+ContractorOtherPayment | table ContractorOtherPayment | contracting | Contractor Other Payment | دفعة مقاول باطن أخرى
+CostInTrans | table CostInTrans | system-tables | Cost Transaction | قيد تكاليف الاستلام
+CostOutTrans | table CostOutTrans | system-tables |  Cost Transaction | قيد تكاليف الصرف
+CostOverdraftLine | table CostOverdraftLine | system-tables | Cost Overdraft Line | 
+CostReturnReservation | table CostReturnReservation | system-tables | Cost Return Reservation | 
+CostRevaluation | table CostRevaluation | supplychain-inventory | Cost Revaluation | إعادة تقييم المخزون
+CouponsSalesOrder | table CouponsSalesOrder | supplychain-sales | Coupons Sales Order | أمر بيع قسائم
+CouponsSalesOrderReturn | table CouponsSalesOrderReturn | supplychain-sales | Coupons Sales Order Return | مردود أمر بيع قسائم
+CourseEnrollment | table CourseEnrollment | humanresource-training | Course Enrollment | تسجيل المتدربين بدورة
+CourseEvaluation | table CourseEvaluation | humanresource-training | Course Evaluation | تقييم دورة تدريبية
+CouseSkillResult | table CouseSkillResult | system-tables | Couse Skill Result | 
+CreditFacility | table CreditFacility | accounting-loans | Credit Facility | تسهيل ائتماني
+CreditFacilityIssuance | table CreditFacilityIssuance | accounting-loans | Credit Facility Issuance | إصدار تسهيل ائتماني
+CreditFacilityPayEntry | table CreditFacilityPayEntry | system-tables | Credit Facility Payment Entry | الجدول النظامي لسداد التسهيل الائتماني
+CreditFacilityPayment | table CreditFacilityPayment | accounting-loans | Credit Facility Payment | مستند سداد تسهيل ائتماني
+CreditFacilityTermination | table CreditFacilityTermination | accounting-loans | Credit Facility Termination | مستند إنهاء تسهيل ائتماني
+CreditNote | table CreditNote | accounting | Credit Note | إشعار دائن
+Currency | table Currency | basic | Currency | عملة
+CurrencyCrossRate | table CurrencyCrossRate | system-tables | Currency Cross Rate | 
+CurrencyDiffJournal | table CurrencyDiffJournal | accounting | Currency Diff Journal | سند قيد فرق عملة
+CustodySysLine | table CustodySysLine | system-tables | Custody Sys Line | 
+CustodyType | table CustodyType | fixedassets-custody |  Custody Type |  نوع العهدة
+Customer | table Customer | basic | Customer | عميل
+CustomerCategory | table CustomerCategory | basic | Customer Category | تصنيف عميل
+CustomerClass | table CustomerClass | basic | Customers' Class | فئة عملاء
+CustomerClass1 | table CustomerClass1 | basic | Customers' Class 1 | فئة عميل 1
+CustomerClass2 | table CustomerClass2 | basic | Customers' Class 2 | فئة عميل 2
+CustomerClass3 | table CustomerClass3 | basic | Customers' Class 3 | فئة عميل 3
+CustomerClass4 | table CustomerClass4 | basic | Customers' Class 4 | فئة عميل 4
+CustomerClass5 | table CustomerClass5 | basic | Customers' Class 5 | فئة عميل 5
+CustomerKeywordTemplateLine | table CustomerKeywordTemplateLine | system-tables | Customer Keyword Template Line | 
+CustomerPortalAssociation | table CustomerPortalAssociation | basic-customer-portal | Customer Portal Association | ربط عملاء بوابة العملاء
+CustomerSubmittal | table CustomerSubmittal | contracting | Customer Submittal | اعتماد العميل للصنف
+CustomerTransEntry | table CustomerTransEntry | system-tables | Customer Trans Entry | 
+CustomersReqsShortageDoc | table CustomersReqsShortageDoc | supplychain-sales | Customers Requests Shortage Document | مستند نواقص طلبات العملاء
+DLVDeliveryArea | table DLVDeliveryArea | basic-mobile-shipment-delivery | Shipment Delivery Area | منطقة توصيل شحنات
+DLVDeliveryDocument | table DLVDeliveryDocument | basic-mobile-shipment-delivery | Shipment Delivery Document | سند توصيل شحنات
+DLVDeliveryEntry | table DLVDeliveryEntry | system-tables | DLV Delivery Entry | 
+DLVDeliveryPlan | table DLVDeliveryPlan | basic-mobile-shipment-delivery | Shipment Delivery Plan | خطة توصيل شحنات
+DLVDeliveryReturn | table DLVDeliveryReturn | basic-mobile-shipment-delivery | Delivery Return | مستند مرتجع توصيل
+DLVDeliveryStatusEventLine | table DLVDeliveryStatusEventLine | system-tables | DLV Delivery Status Event Line | 
+DLVDeliveryTransaction | table DLVDeliveryTransaction | system-tables | DLV Delivery Transaction | 
+DLVDriverCarAreaAssignment | table DLVDriverCarAreaAssignment | basic-mobile-shipment-delivery | DLV Driver Car Area Assignment | مستند تسكين سائق و سيارة توصيل على منطقة توصيل
+DMSCompressedFileToDocs | table DMSCompressedFileToDocs | basic-dms | Compressed File To DMS Document | ملف مضغوط إلى مستندات أرشيفية
+DMSDocMovement | table DMSDocMovement | basic-dms | Document Movement | حركة المستند
+DMSDocument | table DMSDocument | basic-dms | DMS Document | مستند أرشيفي
+DMSFolder | table DMSFolder | basic-dms | DMS Folder | مجلد
+DMSFolderMovement | table DMSFolderMovement | basic-dms | Folder Movement | حركة المجلد
+DMSHistoryLine | table DMSHistoryLine | system-tables | DMS History Line | 
+DMSLocation | table DMSLocation | basic-dms | DMS Location | أرشيف
+DMSTopic | table DMSTopic | basic-dms | Document Management System Topic | موضوع المستند
+DailyEngineeringDoings | table DailyEngineeringDoings | contracting | Daily Engineering Doing | مستند الأعمال الهندسية اليومية
+DailyLaborBook | table DailyLaborBook | contracting | Daily Labor Book | مستند السركي
+DailySalary | table DailySalary | humanresource-payroll | Daily Salary | أجر يومي
+DashBoard | table DashBoard | basic | Dash Board | لوحة
+DashBoardGroup | table DashBoardGroup | basic | Dashboard Group | مجموعة  لوحات
+DashBoardWidget | table DashBoardWidget | basic | DashBoard Widget | عنصر اللوحة
+DashBoardWidgetWizard | table DashBoardWidgetWizard | basic | Dashboard Widget Wizard | أداة إنشاء عنصر لوحة
+DataMirrorEntry | table DataMirrorEntry | system-tables | Data Mirror Entry | قيد مرآة البيانات
+DataMirrorIdRegistry | table DataMirrorIdRegistry | system-tables | Data Mirror Id Registry | سجل أرقام مرآة البيانات
+DataMirrorTable | table DataMirrorTable | integrations | Data Mirror Table | جدول مرآة البيانات
+DataMirrorTableState | table DataMirrorTableState | system-tables | Data Mirror Table State | حالة جدول مرآة البيانات
+DataMirrorTarget | table DataMirrorTarget | integrations | Data Mirror Target | وجهة مرآة البيانات
+DataSource | table DataSource | basic | Data Source | مصدر بيانات
+DatabaseCleaner | table DatabaseCleaner | basic | Database Cleaner | تفريغ البيانات
+DatabaseCleanerFailureEntry | table DatabaseCleanerFailureEntry | system-tables | Database Cleaner Failure Entry | 
+DatanuumRequestLog | table DatanuumRequestLog | system-tables | Datanuum Request Log | 
+DatesOverrider | table DatesOverrider | basic | Dates Overrider | تغيير التواريخ
+DayTicketEntry | table DayTicketEntry | system-tables | Day Ticket Entry | 
+DebitNote | table DebitNote | accounting | Debit Note | إشعار مدين
+DebtLine | table DebtLine | system-tables | Debt Line | 
+DebtLineMatcher | table DebtLineMatcher | system-tables | Debt Line Matcher | 
+Delegation | table Delegation | basic | Delegation | تفويض
+DeliveryCancellationDoc | table DeliveryCancellationDoc | supplychain-sales | Delivery Cancellation Document | سند إلغاء توصيل
+DeliveryCar | table DeliveryCar | basic | Delivery Car | سيارة توصيل
+DeliveryDocument | table DeliveryDocument | supplychain-sales | Delivery Document | سند توصيل
+DeliveryDriverTotal | table DeliveryDriverTotal | system-tables | Delivery Driver Total | 
+DeliveryDriverTransaction | table DeliveryDriverTransaction | system-tables | Delivery Driver Transaction | 
+DeliveryNumber | table DeliveryNumber | supplychain-sales | Delivery Number | مخالصة
+DeliveryOrganization | table DeliveryOrganization | supplychain-delivery-queues | Delivery Organization File | منظمة التوصيل للسائقين
+DeliveryQueue | table DeliveryQueue | supplychain-delivery-queues | Delivery Queue | طابور تسليم
+DeliveryQueueEntry | table DeliveryQueueEntry | system-tables | Delivery Queue Entry | 
+DeliveryStatusEventLine | table DeliveryStatusEventLine | system-tables | Delivery Status Event Line | 
+DeliverySysEntry | table DeliverySysEntry | system-tables | Delivery Sys Entry | 
+DeliveryTransactionEntry | table DeliveryTransactionEntry | system-tables | Delivery Transaction Entry | 
+Department | table Department | basic | Department | إدارة
+DepartmentParentLine | table DepartmentParentLine | system-tables | Department Parent Line | 
+DepartmentSection | table DepartmentSection | basic |  Department Section |  القسم الوظيفي
+DetailedRemark | table DetailedRemark | basic | Detailed Remark | ملحوظة مفصلة
+DiggingBackFilingCheckList | table DiggingBackFilingCheckList | contracting | Digging And Backfilling CheckList | Digging And BackFiling CheckList
+DimensionsBalance | table DimensionsBalance | system-tables | Dimensions Balance | 
+DiscountCoupon | table DiscountCoupon | supplychain-sales | Discount Coupon | قسيمة خصومات
+DiscountCouponBook | table DiscountCouponBook | supplychain-sales | Discount Coupon Book | دفتر قسيمة خصومات
+DiscountCouponType | table DiscountCouponType | supplychain-sales | Discount Coupon Type | نوع قسيمة خصومات
+DiscountSysLine | table DiscountSysLine | system-tables | Discount Sys Line | 
+DiscountUpdate | table DiscountUpdate | supplychain-purchases | Discount Update | تعديل الخصومات
+DiscountsReCalcDocument | table DiscountsReCalcDocument | supplychain-purchases | Discounts Recalculation | إعادة حساب الخصومات
+DiscussionRecord | table DiscussionRecord | system-tables | Discussion Record | 
+DistributeContractingCostOnRealEstateTask | table DistributeContractingCostOnRealEstateTask | system-tables | Distribute Contracting Cost On Real Estate Task | 
+DocCategory | table DocCategory | basic | Record Category | تصنيف سجل
+DocToCreateFPLine | table DocToCreateFPLine | system-tables | Doc To Create FP Line | 
+DocToGenerateFPFrom | table DocToGenerateFPFrom | system-tables | Doc To Generate FP From | 
+DocsToPayFromPosEntry | table DocsToPayFromPosEntry | system-tables | Docs To Pay From Pos Entry | 
+DocsToPayFromPosTransaction | table DocsToPayFromPosTransaction | system-tables | Docs To Pay From Pos Transaction | 
+DocumentBook | table DocumentBook | basic | Document Book | دفتر مستند
+DocumentCancelDocument | table DocumentCancelDocument | basic | Document Cancel Document | مستند إلغاء مستند
+DraftSequenceEntity | table DraftSequenceEntity | system-tables | Draft Sequence Entity | 
+DuesLiquidationComponent | table DuesLiquidationComponent | humanresource-advanced | Liquidation Component | مكون التصفية
+DuesLiquidationDoc | table DuesLiquidationDoc | humanresource-advanced | Dues Liquidation Document | مستند تصفية مستحقات
+EDAttendance | table EDAttendance | education | Education Attendance | الحضور / الانصراف الدراسي
+EDBus | table EDBus | education | Bus | وسيلة نقل
+EDBusAction | table EDBusAction | education | Bus Action | إجراء سيارة مدرسية
+EDBusInfoUpdater | table EDBusInfoUpdater | education | Info Updater | تحديث بيانات سيارة مدرسية
+EDBusPickupPlan | table EDBusPickupPlan | education | School Bus Pickup Plan | خط سير سيارة مدرسية
+EDClassRoom | table EDClassRoom | education | Class Room | فصل
+EDContractor | table EDContractor | education | Education Contractor | المتعهد
+EDCourse | table EDCourse | education | Course | مادة دراسية
+EDCourseContract | table EDCourseContract | education | Course Contract | عقد دورة تدريبية
+EDCourseContractCancel | table EDCourseContractCancel | education | Course Contract Cancel | إلغاء عقد دورة تدريبية
+EDCourseDefinition | table EDCourseDefinition | education | Course Definition | تعريف دورة
+EDDailyMonitoring | table EDDailyMonitoring | education |  Daily Monitoring | متابعة يومية
+EDEducationalStage | table EDEducationalStage | education | Educational Stage | مرحلة تعليمية
+EDExpense | table EDExpense | education | Expense | مصاريف دراسية
+EDGuardian | table EDGuardian | education | Guardian | ولي أمر
+EDLeavePermission | table EDLeavePermission | education | Education Leave Permission | إذن انصراف دراسي
+EDLeaveReason | table EDLeaveReason | education | Education Leave Reason |  سبب الانصراف
+EDLecturer | table EDLecturer | education | Lecturer | المحاضر
+EDMainLevel | table EDMainLevel | education | Main Level | المستوى الرئيسي
+EDMarksBalance | table EDMarksBalance | education | Marks Balance | رصيد درجات
+EDMealDeliveryPlan | table EDMealDeliveryPlan | education | Education Meals Delivery Plan | خطة توصيل الوجبات المدرسية
+EDMealType | table EDMealType | education | Education Meal Type | نوع وجبة مدرسية
+EDMealsDetails | table EDMealsDetails | education | Education Meals Details | تفاصيل الوجبات المدرسية
+EDRank | table EDRank | education | Rank | صف
+EDSchoolTrip | table EDSchoolTrip | education | School Trip | رحلة مدرسية
+EDStageType | table EDStageType | education | Stage Type | نوع مرحلة
+EDStudent | table EDStudent | education | Student | طالب
+EDStudentInfoUpdater | table EDStudentInfoUpdater | education | Update Student Information | تحديث بيانات الطالب
+EDSubLevel | table EDSubLevel | education | Sub Level | المستوى الفرعي
+EInvoiceNotificationReceiver | table EInvoiceNotificationReceiver | basic-tax-e-invoice | E Invoice Notification Receiver | E Invoice Notification Receiver
+EInvoiceReceivedEventEntry | table EInvoiceReceivedEventEntry | system-tables | E Invoice Received Event Entry | 
+EInvoiceSubmissionEntry | table EInvoiceSubmissionEntry | system-tables | E Invoice Submission Entry | 
+EReceiptSubmissionSysEntry | table EReceiptSubmissionSysEntry | system-tables | E Receipt Submission Sys Entry | 
+EcommerceAppRegistryEntry | table EcommerceAppRegistryEntry | system-tables | Ecommerce App Registry Entry | 
+EcommerceShippingEventLogEntry | table EcommerceShippingEventLogEntry | system-tables | Ecommerce Shipping Event Log Entry | 
+EcommerceShippingSite | table EcommerceShippingSite | magento | Ecommerce Shipping Site | موقع شحن إلكتروني
+ElecAttendanceAllowedZone | table ElecAttendanceAllowedZone | basic-mobile-ess | Electronic Attendance Allowed Zone Document | مستند تحديد مناطق الحضور الإلكتروني
+ElectronicAttendance | table ElectronicAttendance | humanresource-payroll | Electronic Attendance | حضور إلكتروني
+ElectronicAttendanceZone | table ElectronicAttendanceZone | basic-mobile-ess | Electronic Attendance Zone | منطقة حضور إلكتروني
+ElectronicAttendanceZonesExclusion | table ElectronicAttendanceZonesExclusion | basic-mobile-ess | Electronic Attendance Zones Exclusion | استثناء من مناطق الحضور والانصراف
+ElectronicReceiptVoucher | table ElectronicReceiptVoucher | accounting-electronic-receipt | Electronic Receipt Voucher | سند قبض إلكتروني
+EltezamCodeTable | table EltezamCodeTable | integrations-ksa-estidamah-eltezam | MCS Eltezam Code Table | جدول أكواد التزام
+EltezamSubmissionDoc | table EltezamSubmissionDoc | integrations-ksa-estidamah-eltezam | MCS Eltezam Submission | إرسال بيانات التزام
+EltezamSysEntry | table EltezamSysEntry | system-tables | MCS Eltezam System Entry | قيد التزام النظامي
+EmpAttendanceSysLine | table EmpAttendanceSysLine | system-tables | Emp Attendance Sys Line | 
+EmpCommencementEntry | table EmpCommencementEntry | system-tables | Emp Commencement Entry | 
+EmpHealthInsurDelete | table EmpHealthInsurDelete | humanresource-gulf-health-insurance | Employee Health Insurance Delete | سند حذف تأمين موظف
+EmpHealthInsurDeleteReq | table EmpHealthInsurDeleteReq | humanresource-gulf-health-insurance | Employee Health Insurance Delete Request | طلب حذف تأمين موظف
+EmpProvisionsRecalcTermLine | table EmpProvisionsRecalcTermLine | system-tables | Emp Provisions Recalc Term Line | 
+EmpWorkPlace | table EmpWorkPlace | basic | Employee Work Place | مكان عمل
+Employee | table Employee | basic | Employee | موظف
+EmployeeAgenda | table EmployeeAgenda | basic | Employee Agenda | أجندة موظف
+EmployeeDepartment | table EmployeeDepartment | basic | Employee Department | إدارة موظف
+EmployeeEvaluation | table EmployeeEvaluation | humanresource-advanced | Employee Evaluation | تقييم موظف
+EmployeeEvaluationReq | table EmployeeEvaluationReq | humanresource-advanced | Employee Evaluation Request | طلب تقييم موظف
+EmployeeGroup | table EmployeeGroup | basic | Employee Group | مجموعة موظفين
+EmployeeHRInfo | table EmployeeHRInfo | humanresource-payroll | Employee HR Information | معلومات شئون الموظفين
+EmployeeHealthInsurance | table EmployeeHealthInsurance | humanresource-gulf-health-insurance | Employee Health Insurance | سند إضافة موظف للتأمين
+EmployeeHealthInsuranceReq | table EmployeeHealthInsuranceReq | humanresource-gulf-health-insurance | Employee Health Insurance Request | طلب إضافة موظف للتأمين
+EmployeeProvisionsOpening | table EmployeeProvisionsOpening | humanresource-advanced | Employee Provisions Opening Document | سند افتتاحي مخصصات موظف
+EmployeeProvisionsRecalc | table EmployeeProvisionsRecalc | humanresource-advanced | Employee Provisions Recalculation Document | سند إعادة احتساب مخصصات موظف
+EmployeeRelocate | table EmployeeRelocate | humanresource-advanced | Employee Relocate | سند نقل موظف
+EmployeeRelocateRequest | table EmployeeRelocateRequest | humanresource-advanced | Employee Relocate Request | طلب نقل موظف
+EmployeeStateSysEntry | table EmployeeStateSysEntry | system-tables | Employee State Sys Entry | 
+EmployementInformation | table EmployementInformation | humanresource-payroll | Employment Information | بيان توظيف
+EndStockTaking | table EndStockTaking | supplychain-inventory | End Stock Taking | نهاية الجرد
+EndStockTakingLineForList | table EndStockTakingLineForList | system-tables | End Stock Taking Line For List | 
+EndStockTakingTask | table EndStockTakingTask | system-tables | End Stock Taking Tasks | End Stock Taking Tasks
+EndTrainingCourse | table EndTrainingCourse | humanresource-training | End Training Course | إنهاء دورة تدريبية
+EntityEffectLine | table EntityEffectLine | system-tables | Entity Effect Line | 
+EntityHelp | table EntityHelp | basic | Entity Help | ملف مساعدة
+EntitySystemEntry | table EntitySystemEntry | system-tables | Entity System Entry | 
+EntityTypeList | table EntityTypeList | basic | Entity Type List | قائمة أنواع
+EntityTypeSysLine | table EntityTypeSysLine | system-tables | Entity Type Sys Line | 
+EntityVersion | table EntityVersion | system-tables | Entity Version | 
+EquipmentStatementDoc | table EquipmentStatementDoc | contracting | Equipment Statement Document | مستند بيان معدات
+ErrorMessage | table ErrorMessage | basic | Error Message | رسالة خطأ
+EstimatedAudienceCost | table EstimatedAudienceCost | housing | Estimated Audience Cost | تكلفة جمهور المشاركين التقديرية
+EvacuationApprovalDocument | table EvacuationApprovalDocument | humanresource-advanced | Evacuation Approval Document | الموافقة على إخلاء طرف
+EvacuationPartyDocument | table EvacuationPartyDocument | humanresource-advanced | Evacuation Party Document | سند إخلاء طرف
+EvaluationElement | table EvaluationElement | humanresource-advanced | Evaluation Element | عنصر تقييم
+EvaluationElementsGroup | table EvaluationElementsGroup | humanresource-advanced | Evaluation Elements Group | مجموعة نقاط تقييم
+ExchangeRate | table ExchangeRate | basic | Exchange Rate | سعر صرف
+ExchangeRateUpdate | table ExchangeRateUpdate | accounting-banks | Exchange Rate Update | سند تغيير سعر صرف
+ExcludedInstallmentsTypes | table ExcludedInstallmentsTypes | system-tables | Excluded Installments Types | 
+ExecutiveBudgetItemRequest | table ExecutiveBudgetItemRequest | contracting | Executive Budget Item Request | طلب شراء خامات من الموازنة التنفيذية
+ExpiredRewardPointsEffect | table ExpiredRewardPointsEffect | basic-external-reward-points | Expired Reward Points Effect | تسوية نقاط المكافأة منتهية الصلاحية
+ExpiredRewardPointsEffectCreation | table ExpiredRewardPointsEffectCreation | basic-external-reward-points | Expired Reward Points Effect Creation | إنشاء تسوية نقاط المكافأة منتهية الصلاحية
+ExternalAgency | table ExternalAgency | srvcenter-subitems | External Agency | معرض خارجي
+ExternalDeliveryOrder | table ExternalDeliveryOrder | crm-united-pharma-app | External Delivery Order | أمر توصيل خارجي
+ExtractCostSourceEntry | table ExtractCostSourceEntry | system-tables | Extract Cost Source Entry | 
+FAAdditionDeduction | table FAAdditionDeduction | fixedassets | Asset addition deduction | سند الإضافة و الاستبعاد
+FACheckListItem | table FACheckListItem | fixedassets-maintenance | CheckList Item | نقاط اختبار صيانة
+FAClassification1 | table FAClassification1 | fixedassets | Fixed Asset Classification1 | تصنيف أصل ثابت 1
+FAClassification2 | table FAClassification2 | fixedassets | Fixed Asset Classification2 | تصنيف أصل ثابت 2
+FAClassification3 | table FAClassification3 | fixedassets | Fixed Asset Classification3 | تصنيف أصل ثابت 3
+FAClassification4 | table FAClassification4 | fixedassets | Fixed Asset Classification4 | تصنيف أصل ثابت 4
+FAClassification5 | table FAClassification5 | fixedassets | Fixed Asset Classification5 | تصنيف أصل ثابت 5
+FAComponentType | table FAComponentType | fixedassets | Fixed Asset Component Type | نوع مكون أصل
+FACreationDoc | table FACreationDoc | contracting | Fixed Asset Creation Document | سند إنشاء أصول
+FACustody | table FACustody | fixedassets-custody | Custody | عهدة
+FACustodyDeliveryDoc | table FACustodyDeliveryDoc | fixedassets-custody | Custody Delivery Document | تسليم عهدة
+FACustodyDisposal | table FACustodyDisposal | fixedassets-custody | Custody Disposal | تخلص من العهدة
+FACustodyPurchaseDocument | table FACustodyPurchaseDocument | fixedassets-custody | Custody purchase document | شراء عهدة
+FACustodyTransferDocument | table FACustodyTransferDocument | fixedassets-custody | Custody transfer document | نقل عهدة
+FADeliveryReceiptDoc | table FADeliveryReceiptDoc | fixedassets-custody | Custodies Delivery Receipt Document | سند استلام وتسليم عهد
+FADepreciation | table FADepreciation | fixedassets | Depreciation Document | سند إهلاك
+FADisposalDocument | table FADisposalDocument | fixedassets | Fixed assets disposal document | تخلص من الأصل
+FAFixedAssetsTaking | table FAFixedAssetsTaking | fixedassets | Fixed Assets Taking Document | مستند جرد أصول
+FAInitialReceipt | table FAInitialReceipt | fixedassets | Fixed Asset Initial Receipt | سند استلام أصل مبدئي
+FALCCostDoc | table FALCCostDoc | fixedassets-lc | Fixed Asset Letter of Credit cost | سند تكليف اعتماد أصل
+FALCItemExpenseLine | table FALCItemExpenseLine | system-tables | FALC Item Expense Line | 
+FALCProformaInvoice | table FALCProformaInvoice | fixedassets-lc | Fixed Asset Proforma Invoice | فاتورة اعتماد مبدئية
+FALCScheduledPayLine | table FALCScheduledPayLine | system-tables | FALC Scheduled Pay Line | 
+FALcExpenseDocument | table FALcExpenseDocument | fixedassets-lc | Fixed Asset Expense Document | مصروف اعتماد أصل
+FALetterOfCredit | table FALetterOfCredit | fixedassets-lc | Fixed asset Letter of Credit | اعتماد أصول
+FALocation | table FALocation | fixedassets | Asset Location | موقع أصول
+FALocationEntry | table FALocationEntry | system-tables | FA Location Entry | 
+FAMaintenanceCheckList | table FAMaintenanceCheckList | fixedassets-maintenance | Maintenance CheckList | بنود الصيانة
+FAMaintenancePlan | table FAMaintenancePlan | fixedassets-maintenance | Maintenance plan | خطة الصيانة
+FAMaintenanceRecord | table FAMaintenanceRecord | fixedassets-maintenance | Maintenance Record | سجل صيانة
+FAMaintenanceRecordRequest | table FAMaintenanceRecordRequest | fixedassets-maintenance | Maintenance Record Request | طلب سجل صيانة
+FAMaintenanceType | table FAMaintenanceType | fixedassets-maintenance | Maintenance Type | نوع الصيانة
+FAMovementEntry | table FAMovementEntry | system-tables | FA Movement Entry | 
+FAMovementInDoc | table FAMovementInDoc | fixedassets | Fixed Asset Return Document | سند رجوع أصول
+FAMovementOutDoc | table FAMovementOutDoc | fixedassets | Fixed Asset Out Document | سند خروج أصول
+FAOpeningDocument | table FAOpeningDocument | fixedassets | Fixed Asset Opening Document | افتتاح أصل ثابت
+FAOpeningDocumentUpdate | table FAOpeningDocumentUpdate | fixedassets | Fixed Asset Opening Document Update | تعديل افتتاح أصل ثابت
+FAPartialDisposalDoc | table FAPartialDisposalDoc | fixedassets | Fixed Asset Partial Disposal Document | سند تخلص جزئي من أصل
+FAPreventAssetsDeprec | table FAPreventAssetsDeprec | fixedassets | Prevent Assets Depreciation Document | مستند منع إهلاك أصول
+FAPropertiesDocument | table FAPropertiesDocument | fixedassets | Fixed Asset Properties | خصائص أصل ثابت
+FAPropertiesEntry | table FAPropertiesEntry | system-tables | FA Properties Entry | 
+FAPurchaseDocument | table FAPurchaseDocument | fixedassets | Fixed Asset Purchase Document | سند شراء أصل ثابت
+FAPurchaseOffer | table FAPurchaseOffer | fixedassets | Fixed Asset Offer | عرض سعر أصل
+FAPurchaseOrder | table FAPurchaseOrder | fixedassets | Fixed Asset Purchase Order | أمر شراء أصل
+FAPurchaseRequest | table FAPurchaseRequest | fixedassets | Fixed Asset Purchase Request | طلب  شراء أصل
+FAReceiptDoc | table FAReceiptDoc | fixedassets-lc | Fixed Asset Receipt Document | مستند استلام أصل
+FARevaluation | table FARevaluation | fixedassets | Fixed Asset Revaluation | إعادة تقييم الأصول
+FAScheduleTemplateLine | table FAScheduleTemplateLine | system-tables | FA Schedule Template Line | 
+FATransferDocument | table FATransferDocument | fixedassets | Transfer document | سند نقل الأصل
+FATransferEntry | table FATransferEntry | system-tables | FA Transfer Entry | 
+FATransferRequest | table FATransferRequest | fixedassets | Fixed Asset Transfer Request | طلب نقل أصل
+FAType | table FAType | fixedassets | Fixed Asset Type | نوع أصل
+FPBook | table FPBook | accounting-banks | Commercial Paper Book | دفتر أوراق تجارية
+FPPartialPayment | table FPPartialPayment | accounting-banks | Commercial Papers Partial Payment | سند سداد جزئي
+FPReceiptRequest | table FPReceiptRequest | accounting-banks | Commercial Papers Receipt Request | طلب استلام أوراق تجارية
+FPTransfer | table FPTransfer | accounting-banks | FP Transfer | نقل ورقة مالية
+FRMBillOfLading | table FRMBillOfLading | frm | Bill of Lading | بوليصة شحن
+FRMBillOfLadingType | table FRMBillOfLadingType | frm | Bill of Lading Type | نوع بوليصة شحن
+FRMCommodity | table FRMCommodity | frm | Commodity | سلعة
+FRMContainer | table FRMContainer | frm | Container | حاوية
+FRMContainerSize | table FRMContainerSize | frm | Container Size | حجم حاوية
+FRMContainerType | table FRMContainerType | frm | Container Type | نوع حاوية
+FRMCountry | table FRMCountry | frm | Country | دولة
+FRMEditPurchasePriceList | table FRMEditPurchasePriceList | frm | Edit Purchase Price List | تعديل قائمة أسعار مشتريات خدمة
+FRMLocation | table FRMLocation | frm | FRM Location | موقع شحن
+FRMLocationClass | table FRMLocationClass | frm | FRM Location Class | فئة موقع شحن
+FRMLocationSection | table FRMLocationSection | frm | FRM Location Section | قسم موقع شحن
+FRMLocationType | table FRMLocationType | frm | FRM Location Type | نوع موقع شحن
+FRMOODelivery | table FRMOODelivery | frm | FRM Operation Order Delivery | مستند تسليم أمر تشغيل
+FRMOOReceipt | table FRMOOReceipt | frm | FRM Operation Order Receipt | مستند استلام أمر تشغيل
+FRMOOStatus | table FRMOOStatus | frm | FRM Operation Order Status | حالة أمر تشغيل
+FRMOOStatusSysEntry | table FRMOOStatusSysEntry | system-tables | FRMOO Status Sys Entry | 
+FRMOOTransfer | table FRMOOTransfer | frm | FRM Operation Order Transfer | مستند نقل أمر تشغيل
+FRMOceanVessel | table FRMOceanVessel | frm | Ocean Vessel | سفينة بحرية
+FRMOpUnInvoicedLine | table FRMOpUnInvoicedLine | system-tables | FRM Op Un Invoiced Line | 
+FRMOperationOrder | table FRMOperationOrder | frm | FRM Operation Order | أمر تشغيل
+FRMPPriceListElement | table FRMPPriceListElement | frm | Purchase Price Lists Element | عنصر قوائم أسعار شراء
+FRMPurchaseInvoice | table FRMPurchaseInvoice | frm | FRM Purchase Invoice | فاتورة مشتريات خدمة
+FRMPurchasePriceList | table FRMPurchasePriceList | frm | Service Purchase Price List | قائمة أسعار شراء خدمات
+FRMPurchaseReturn | table FRMPurchaseReturn | frm | FRM Purchase Return | مردود مشتريات خدمة
+FRMSPriceListElement | table FRMSPriceListElement | frm | Sales Price Lists Element | عنصر قوائم أسعار بيع
+FRMSailingSchedule | table FRMSailingSchedule | frm | Sailing Schedule | جدول إبحار
+FRMSalesInvoice | table FRMSalesInvoice | frm | FRM Sales Invoice | فاتورة مبيعات خدمة
+FRMSalesOrder | table FRMSalesOrder | frm | FRM Sales Order | أمر بيع خدمة
+FRMSalesPriceList | table FRMSalesPriceList | frm | Service Sales Price List | قائمة أسعار مبيعات خدمات
+FRMSalesReturn | table FRMSalesReturn | frm | FRM Sales Return | مردود مبيعات خدمة
+FRMServiceItem | table FRMServiceItem | frm | Service Item | بند خدمة
+FRMShippingType | table FRMShippingType | frm | Shipping Type | نوع شحن
+FRMStorageTransEntry | table FRMStorageTransEntry | system-tables | FRM Storage Trans Entry | 
+FRMUOM | table FRMUOM | frm | FRM UOM | وحدة شحن
+FSAccountGroup | table FSAccountGroup | accounting | FS Account Group | مجموعة حساب
+FSEquation | table FSEquation | accounting | FS Equation | معادلة
+FSIssueFile | table FSIssueFile | accounting | Issuing Financial Statement File | إصدار قائمة مالية
+FSIssueLinkConfig | table FSIssueLinkConfig | accounting | Issuing Financial Statement Link Configuration | إعدادات رابط إصدار قائمة مالية
+FSSettingsFile | table FSSettingsFile | accounting | FS Settings File | إعدادات قائمة مالية
+FacilityLimit | table FacilityLimit | accounting-financial-commitments-regulation | Facility Limit | حد التسهيلات
+FacilityLimitSysEntry | table FacilityLimitSysEntry | system-tables | Facility Limit Sys Entry | 
+FailedReplicationMessage | table FailedReplicationMessage | system-tables | Failed Replication Message | 
+FeatureSet | table FeatureSet | basic | Feature Set | مجموعة مميزات
+FieldDetailedAudit | table FieldDetailedAudit | system-tables | Field Detailed Audit | 
+FieldFiltering | table FieldFiltering | basic | Field Filtering | فلترة الحقول
+FieldHelpLine | table FieldHelpLine | system-tables | Field Help Line | 
+FifoCostMatcher | table FifoCostMatcher | system-tables | Fifo Cost Matcher | 
+FifoCostTrans | table FifoCostTrans | system-tables | Fifo Cost Trans | قيد تكاليف فيفو
+FinanceCompany | table FinanceCompany | srvcenter-insurance-and-installments | Finance Company | شركة تقسيط
+FinancialBudget | table FinancialBudget | accounting-budget | Financial Budget | موازنة مالية
+FinancialCommitment | table FinancialCommitment | accounting-financial-commitments-regulation | Financial Commitment | التزام مالي
+FinancialCommitmentCategory | table FinancialCommitmentCategory | accounting-financial-commitments-regulation | Financial Commitment Category | فئة التزام مالي
+FinancialCommitmentPayDoc | table FinancialCommitmentPayDoc | accounting-financial-commitments-regulation | Financial Commitment Payment Document | مستند دفع التزام مالي
+FinancialCommitmentReschedule | table FinancialCommitmentReschedule | accounting-financial-commitments-regulation | Financial Commitment Reschedule | مستند إعادة جدولة التزام مالي
+FinancialPaper | table FinancialPaper | accounting-banks | Commercial Paper | ورقة تجارية
+FinancialPaperAgio | table FinancialPaperAgio | accounting-banks | Agio | أجيو
+FinancialPaperAgioReturn | table FinancialPaperAgioReturn | accounting-banks | Commercial Paper Agio Return | سند رد إجيو
+FinancialPaperCancel | table FinancialPaperCancel | accounting-banks | Commercial Paper Cancel | إلغاء ورقة تجارية
+FinancialPaperStatusEntry | table FinancialPaperStatusEntry | system-tables | Financial Paper Status Entry | 
+FinishedProductPricing | table FinishedProductPricing | supplychain-purchases | Finished Product Pricing | تسعير منتج نهائي
+FinishingWorksCheckList | table FinishingWorksCheckList | contracting | Finishing Works CheckList | Finishing Works CheckList
+FiringDocument | table FiringDocument | humanresource-payroll | Firing Document | سند إنهاء الخدمة
+FiringRequest | table FiringRequest | humanresource-payroll | Firing Request | طلب إنهاء الخدمة
+FiscalPeriod | table FiscalPeriod | basic | Fiscal Period | فترة محاسبية
+FiscalYear | table FiscalYear | basic | Fiscal Year | سنة مالية
+FiscalYearStatusUpdate | table FiscalYearStatusUpdate | basic | Fiscal Year Status Update | تحديث حالة السنة المالية
+FixedAsset | table FixedAsset | fixedassets | Fixed Asset | أصل ثابت
+FixedDeposit | table FixedDeposit | accounting-loans | Fixed Deposit | وديعة بنكية
+FixedDepositChangingDoc | table FixedDepositChangingDoc | accounting-loans | Fixed Deposit Changing | سند تعديل وديعة
+FixedDepositInterestEntry | table FixedDepositInterestEntry | system-tables | Fixed Deposit Interest Entry | 
+FixedDepositIssue | table FixedDepositIssue | accounting-loans | Fixed Deposit Issue | إصدار وديعة
+FormDoc1 | table FormDoc1 | basic-forms-1-2 | Form Document 1 | نموذج 1
+FormDoc10 | table FormDoc10 | basic-forms-9-10 | Form Document 10 | نموذج 10
+FormDoc11 | table FormDoc11 | basic-forms-11-12 | Form Document 11 | نموذج 11
+FormDoc12 | table FormDoc12 | basic-forms-11-12 | Form Document 12 | نموذج 12
+FormDoc13 | table FormDoc13 | basic-forms-13-14 | Form Document 13 | نموذج 13
+FormDoc14 | table FormDoc14 | basic-forms-13-14 | Form Document 14 | نموذج 14
+FormDoc15 | table FormDoc15 | basic-forms-15-16 | Form Document 15 | نموذج 15
+FormDoc16 | table FormDoc16 | basic-forms-15-16 | Form Document 16 | نموذج 16
+FormDoc2 | table FormDoc2 | basic-forms-1-2 | Form Document 2 | نموذج 2
+FormDoc3 | table FormDoc3 | basic-forms-3-4 | Form Document 3 | نموذج 3
+FormDoc4 | table FormDoc4 | basic-forms-3-4 | Form Document 4 | نموذج 4
+FormDoc5 | table FormDoc5 | basic-forms-5-6 | Form Document 5 | نموذج 5
+FormDoc6 | table FormDoc6 | basic-forms-5-6 | Form Document 6 | نموذج 6
+FormDoc7 | table FormDoc7 | basic-forms-7-8 | Form Document 7 | نموذج 7
+FormDoc8 | table FormDoc8 | basic-forms-7-8 | Form Document 8 | نموذج 8
+FormDoc9 | table FormDoc9 | basic-forms-9-10 | Form Document 9 | نموذج 9
+FreeItemGroup | table FreeItemGroup | supplychain-sales | Free Group | مجموعة مجانية
+FreeItemSysLine | table FreeItemSysLine | system-tables | Free Item Sys Line | 
+FreezeProcessingDoc | table FreezeProcessingDoc | basic | Freeze Processing Document | Freeze Processing Document
+FreightLine | table FreightLine | frm | Freight Line | خط ملاحي
+FrozenCostAccounts | table FrozenCostAccounts | supplychain | Freeze Of Cost Effects On Accounts | إيقاف تأثير التكاليف على الحسابات
+FundType | table FundType | accounting-investment | Fund Type | نوع المحفظة
+GUITheme | table GUITheme | basic | New GUI Theme | New GUI Theme
+GeneralAnnouncement | table GeneralAnnouncement | basic | General Announcement | إعلانات عامة
+GenericReferenceOverrider | table GenericReferenceOverrider | basic | Fields and Entities Settings | إعدادات الحقول و الشاشات
+GlassJobOrder | table GlassJobOrder | supplychain-gjo | Glass Job Order | أمر شغل زجاج
+GlassJobOrderReq | table GlassJobOrderReq | supplychain-gjo | Glass Job Order Request | طلب أمر شغل زجاج
+GlassJobOrderStatusUpdate | table GlassJobOrderStatusUpdate | supplychain-gjo | Glass Job Order Status Update | تغيير حالة أمر شغل
+GlassOperationMap | table GlassOperationMap | supplychain-gjo | Operations | عمليات تشغيل زجاج
+GlassOrderList | table GlassOrderList | supplychain-gjo | Day Order | تشغيلة يوم
+GoPayAccount | table GoPayAccount | basic-go-pay-ksa | GoPay Account | حساب GoPay
+GoPayInvoiceEntry | table GoPayInvoiceEntry | system-tables | Go Pay Invoice Entry | 
+GoPayPaymentEntry | table GoPayPaymentEntry | system-tables | Go Pay Payment Entry | 
+GrantedDevice | table GrantedDevice | system-tables | Granted Device | 
+GrantedKitNetCustomerDevice | table GrantedKitNetCustomerDevice | system-tables | Granted Kit Net Customer Device | 
+HMSAccommodation | table HMSAccommodation | hms | Accommodation | تسكين مريض
+HMSAccommodationEntry | table HMSAccommodationEntry | system-tables | HMS Accommodation Entry | 
+HMSAccommodationExit | table HMSAccommodationExit | hms | Accommodation Exit | خروج مريض
+HMSAccommodationInvoice | table HMSAccommodationInvoice | hms | Accommodation Invoice | فاتورة إقامة
+HMSAccommodationTransfer | table HMSAccommodationTransfer | hms | Accommodation Transfer | نقل تسكين مريض
+HMSActualOverheadCalculation | table HMSActualOverheadCalculation | hms | Actual Overhead Calculation | سند حساب التكلفة الطبية الغير مباشرة الفعلية
+HMSAntibiotic | table HMSAntibiotic | hms | Antibiotic | مضاد حيوي
+HMSAttendantInvoice | table HMSAttendantInvoice | hms | Attendant Invoice | فاتورة مرافق
+HMSBed | table HMSBed | hms | Bed | سرير
+HMSBloodBank | table HMSBloodBank | hms | Blood Bank | بنك دم
+HMSBloodBankInvoice | table HMSBloodBankInvoice | hms | Blood Bank Invoice | فاتورة بنك الدم
+HMSBloodBankReturn | table HMSBloodBankReturn | hms | Blood Bank Return | مردودات بنوك الدم
+HMSBuilding | table HMSBuilding | hms | HMS Building | مبنى مستشفى
+HMSChangePatientPricePlan | table HMSChangePatientPricePlan | hms | Change Patient Price Plan | تغيير خطة أسعار مريض
+HMSClinic | table HMSClinic | hms | Clinic | عيادة
+HMSClosingInvoice | table HMSClosingInvoice | hms | Closing Patient Invoice | فاتورة مريض ختامية
+HMSCostList | table HMSCostList | hms | Medical Cost List | قائمة تكاليف طبية
+HMSDiscount | table HMSDiscount | hms | Medical Discount | خصم طبي
+HMSDisease | table HMSDisease | hms | Disease | مرض
+HMSDoctor | table HMSDoctor | hms | Doctor | طبيب
+HMSDocumentCategory | table HMSDocumentCategory | hms | Medical Document Category | تصنيف طبي
+HMSFeedingIssue | table HMSFeedingIssue | hms | Feeding Issue | صرف تغذية
+HMSFeedingType | table HMSFeedingType | hms | Feeding Type | نوع تغذية
+HMSFloor | table HMSFloor | hms | HMS Floor | طابق مستشفى
+HMSInsuranceApprovalEntry | table HMSInsuranceApprovalEntry | system-tables | HMS Insurance Approval Entry | 
+HMSInsuranceClass | table HMSInsuranceClass | hms | Insurance Classification | فئة تأمين
+HMSInsuranceCompany | table HMSInsuranceCompany | hms | Medical Insurance Company | شركة تأمين طبي
+HMSInsuranceCompanyClass | table HMSInsuranceCompanyClass | hms | Medical Insurance Company Class | فئة شركة تأمين طبي
+HMSLabTestCategory | table HMSLabTestCategory | hms | Laboratory Test Category | تصنيف تحليل طبي
+HMSLabTestInvoice | table HMSLabTestInvoice | hms | Laboratory Test Invoice | فاتورة تحليل طبي
+HMSLabTestRequest | table HMSLabTestRequest | hms | Lab Test Request | طلب تحليل
+HMSLabTestResult | table HMSLabTestResult | hms | Laboratory Test Result | نتيجة تحليل طبي
+HMSLabTestType | table HMSLabTestType | hms | Laboratory Test Type | نوع تحليل طبي
+HMSMedServiceCategory | table HMSMedServiceCategory | hms | Medical Service Category | تصنيف خدمات طبية
+HMSMedicalDevice | table HMSMedicalDevice | hms | Medical Device | جهاز تحليل
+HMSMedicalService | table HMSMedicalService | hms | Medical Service | الخدمة الطبية
+HMSMedicalSpecialty | table HMSMedicalSpecialty | hms | Medical Specialty | تخصص طبي
+HMSOutpatientReservation | table HMSOutpatientReservation | hms | Outpatient Reservation | حجز العيادة الخارجية
+HMSOutpatientSchedule | table HMSOutpatientSchedule | hms | Outpatient Schedule | موعد عيادة خارجية
+HMSOverheadItem | table HMSOverheadItem | hms | Medical Overhead Item | بند تكاليف طبية غير مباشرة
+HMSOverheadList | table HMSOverheadList | hms | Medical Overhead List | قائمة تكاليف طبية غير مباشرة
+HMSPackageItem | table HMSPackageItem | hms | Packages Items Deal | بند اتفاق عملية
+HMSPatient | table HMSPatient | hms | Patient | مريض
+HMSPatientAdmission | table HMSPatientAdmission | hms | Patient Admission | استمارة دخول مريض
+HMSPatientCheckInvoice | table HMSPatientCheckInvoice | hms | Check Invoice | فاتورة كشف
+HMSPatientClass | table HMSPatientClass | hms | Patient Classification | فئة مريض
+HMSPatientDiagnosis | table HMSPatientDiagnosis | hms | Patient Diagnosis | سند تشخيص مريض
+HMSPatientHealthStatus | table HMSPatientHealthStatus | hms | Patient Health Status | الحالة الصحية للمريض
+HMSPatientReception | table HMSPatientReception | hms | Patient Reception | استقبال المريض
+HMSPharmacy | table HMSPharmacy | hms | Pharmacy | صيدلية
+HMSPharmacyInvoice | table HMSPharmacyInvoice | hms | Pharmacy Invoice | فاتورة صيدلية
+HMSPharmacyReturn | table HMSPharmacyReturn | hms | Pharmacy Return | مردودات صيدليات
+HMSPhyTherapyCategory | table HMSPhyTherapyCategory | hms | Physical Therapy Category | تصنيف علاج طبيعي
+HMSPhysicalTherapyInvoice | table HMSPhysicalTherapyInvoice | hms | Physical Therapy Invoice | فاتورة العلاج الطبيعي
+HMSPhysicalTherapyType | table HMSPhysicalTherapyType | hms | Physical Therapy Type | نوع العلاج الطبيعي
+HMSProcedureType | table HMSProcedureType | hms | Procedure Type | نوع الإجراء
+HMSQuestion | table HMSQuestion | hms | Health Status Question | سؤال حالة صحية
+HMSQuestionnaireTemplate | table HMSQuestionnaireTemplate | hms | Health Status Questionnaire Template | قالب أسئلة حالة صحية
+HMSRadiologyCategory | table HMSRadiologyCategory | hms | Radiology Category | تصنيف أشعة
+HMSRadiologyInvoice | table HMSRadiologyInvoice | hms | Radiology Invoice | فاتورة أشعة
+HMSRadiologyReq | table HMSRadiologyReq | hms | Radiology Request | طلب عمل أشعة
+HMSRadiologyResult | table HMSRadiologyResult | hms | Radiology Result | نتيجة أشعة
+HMSRadiologyType | table HMSRadiologyType | hms | Radiology Type | نوع أشعة
+HMSRoom | table HMSRoom | hms | HMS Room | غرفة مستشفى
+HMSRoomClassification | table HMSRoomClassification | hms | Room Classification | تصنيف غرفة
+HMSRoomDegree | table HMSRoomDegree | hms | Room Degree | درجة الغرفة
+HMSSalesPriceList | table HMSSalesPriceList | hms | Medical Sales Price List | قائمة أسعار طبية
+HMSSection | table HMSSection | hms | Hospital Section | قسم طبي
+HMSServiceSupplyInvoice | table HMSServiceSupplyInvoice | hms | Service And Supply Invoice | فاتورة خدمات ومستلزمات طبية
+HMSServicesInvoice | table HMSServicesInvoice | hms | Services Invoice | فاتورة خدمات طبية
+HMSSupervisionInvoice | table HMSSupervisionInvoice | hms | Supervision Invoice | فاتورة إشراف طبي
+HMSSuppliesInvoice | table HMSSuppliesInvoice | hms | Medical Supplies Invoice | فاتورة مستلزمات طبية
+HMSSupplyReturn | table HMSSupplyReturn | hms | Supply Return | مردودات مستلزمات طبية
+HMSSurgeryApproval | table HMSSurgeryApproval | hms | Surgery Approval | سند موافقة على إجراء عملية جراحية
+HMSSurgeryClassification | table HMSSurgeryClassification | hms | Surgery Classification | تصنيف عملية جراحية
+HMSSurgeryInvoice | table HMSSurgeryInvoice | hms | Surgery Invoice | فاتورة عملية جراحية
+HMSSurgeryPackage | table HMSSurgeryPackage | hms | Surgery Package Deal | اتفاق عملية
+HMSSurgeryPackageInvoice | table HMSSurgeryPackageInvoice | hms | Surgery Package Invoice | فاتورة اتفاق عملية
+HMSSurgeryRecord | table HMSSurgeryRecord | hms | Surgery Record | سجل إجراء عملية
+HMSSurgeryReq | table HMSSurgeryReq | hms | Surgery Request | طلب عملية جراحية
+HMSSurgeryReservation | table HMSSurgeryReservation | hms | Surgery Reservation | حجز عملية جراحية
+HMSSurgeryType | table HMSSurgeryType | hms | Surgery Type | نوع عملية جراحية
+HMSTest | table HMSTest | hms | HMS Test | اختبار
+HMSTestTube | table HMSTestTube | hms | Test Tube | أنبوبة اختبار
+HMSTestTubeColor | table HMSTestTubeColor | hms | Test Tube Color | لون أنبوبة الاختبار
+HOBathroom | table HOBathroom | housing | Bathroom | حمام
+HOBed | table HOBed | housing | HO Bed | سرير إسكان
+HOBuilding | table HOBuilding | housing | HO Building | مبنى إسكان
+HOBuildingType | table HOBuildingType | housing | Building Type | نوع مبنى
+HOCarDeliveryDoc | table HOCarDeliveryDoc | housing | Car Delivery Document | سند تسليم سيارة
+HOCarDrivingDelegation | table HOCarDrivingDelegation | housing | Delegation For Car Driving | خطاب تفويض قيادة سيارة
+HOCounter | table HOCounter | housing | Counter | عداد
+HOCustodyReceiptDoc | table HOCustodyReceiptDoc | housing | Custody Receipt Document | سند استلام عهدة بضائع بالفروع
+HODefinitionLetter | table HODefinitionLetter | humanresource-advanced | Definition Letter | خطاب تعريف موظف
+HOEmpSocialInsuranceAdd | table HOEmpSocialInsuranceAdd | humanresource-gulf-social-insurance | Employee Social Insurance Add | سند إضافة موظفين للتأمينات الاجتماعية
+HOEmpSocialInsuranceRemove | table HOEmpSocialInsuranceRemove | humanresource-gulf-social-insurance | Employee Social Insurance Remove | سند حذف موظفين من التأمينات الاجتماعية
+HOEmployeeAchievement | table HOEmployeeAchievement | housing | Employee Achievement | سند إنجاز موظف
+HOExitReEntryVisaReq | table HOExitReEntryVisaReq | humanresource-gulf-visa | Exit ReEntry Visa Request | طلب تأشيرة خروج وعودة
+HOExtendingVisaReq | table HOExtendingVisaReq | humanresource-gulf-visa | Extending Visa Request | طلب تمديد تأشيرة الخروج والعودة
+HOFamilyVisitVisaRequest | table HOFamilyVisitVisaRequest | humanresource-gulf-visa | Family Visit Visa Request | طلب زيارة عائلية
+HOFinalExitVisaReq | table HOFinalExitVisaReq | humanresource-gulf-visa | Final Exit Visa Request | طلب تأشيرة خروج نهائي
+HOFlat | table HOFlat | housing | unit | وحدة إسكان
+HOFloor | table HOFloor | housing | HO Floor | طابق إسكان
+HOHall | table HOHall | housing | Hall | صالة
+HOHousingChangeRequest | table HOHousingChangeRequest | housing | Housing Change Request | طلب نقل سكن
+HOHousingChangeVoucher | table HOHousingChangeVoucher | housing | Housing Change Voucher | سند نقل سكن
+HOHousingEvacuationRequest | table HOHousingEvacuationRequest | housing | Housing Evacuation Request | طلب إخلاء سكن
+HOHousingEvacuationVoucher | table HOHousingEvacuationVoucher | housing | Housing Evacuation Voucher | سند إخلاء سكن
+HOHousingRequest | table HOHousingRequest | housing | Housing Request | طلب إسكان موظف
+HOHousingVoucher | table HOHousingVoucher | housing | Housing Voucher | سند إسكان موظف
+HOKitchen | table HOKitchen | housing | Kitchen | مطبخ
+HOMaintenanceBudget | table HOMaintenanceBudget | housing | Maintenance Budget | موازنة صيانة
+HOMaintenanceDoc | table HOMaintenanceDoc | housing | Maintenance Document | مستند صيانة
+HOMaintenanceItem | table HOMaintenanceItem | housing | Maintenance Item | صنف صيانة
+HOModifyMaintenanceBudget | table HOModifyMaintenanceBudget | housing | Modify Maintenance Budget | سند تعديل موازنة صيانة
+HOOffice | table HOOffice | housing | Office | مكتب
+HOOwner | table HOOwner | housing | HO Owner | مالك
+HOPaidValuePerPeriod | table HOPaidValuePerPeriod | housing | Paid value Per Period | مدفوعات عن فترة
+HOPassportDeliveringReq | table HOPassportDeliveringReq | humanresource-gulf-visa | Passport Delivering Request | طلب استلام جواز سفر
+HOPaymentRequest | table HOPaymentRequest | humanresource-advanced | HO Payment Request | طلب سداد مدفوعات
+HOPenaltyDocument | table HOPenaltyDocument | humanresource-advanced | Penalty Document | سند مخالفة
+HOPenaltyRequest | table HOPenaltyRequest | humanresource-advanced | Penalty Request | طلب مخالفة
+HORoom | table HORoom | housing | HO Room | غرفة إسكان
+HOShipmentReceiving | table HOShipmentReceiving | housing | Shipment Receiving Document | مستند استلام شحنة
+HOShipmentSending | table HOShipmentSending | housing | Shipment Sending Document | مستند إرسال شحنة
+HOShippingCost | table HOShippingCost | housing |  Shipping Costs |  تكاليف الشحن
+HOSponsorshipTransferDoc | table HOSponsorshipTransferDoc | humanresource-gulf-visa | Sponsorship Transfer Document | طلب نقل كفالة موظف
+HOTransactionType | table HOTransactionType | humanresource-advanced | Transaction Type | نوع معاملة
+HOViolationItem | table HOViolationItem | humanresource-advanced | Violation Item | بند مخالفة
+HOViolationList | table HOViolationList | humanresource-advanced | Violation List | مادة لائحة إدارية
+HRCalendar | table HRCalendar | humanresource-payroll | HR Calendar | تقويم الرواتب
+HRCandidate | table HRCandidate | humanresource-payroll | Candidate | متقدم للعمل
+HREmpAdventRegisteration | table HREmpAdventRegisteration | humanresource-gulf-visa | Employee Advent Registration | تسجيل قدوم موظف
+HREmployeeSkill | table HREmployeeSkill | system-tables | HR Employee Skill | 
+HRExperience | table HRExperience | basic | Experience | خبرة
+HRHolidays | table HRHolidays | humanresource-payroll | HR Holidays | عطلة رسمية
+HRInsurancePolicy | table HRInsurancePolicy | humanresource-payroll | Social Insurance Policy | سياسة التأمينات الاجتماعية
+HRIssuedVisas | table HRIssuedVisas | humanresource-gulf-visa | Issued Visas | تأشيرات صادرة
+HRLoanDisableDocument | table HRLoanDisableDocument | humanresource-payroll | Loan Disable Document | سند تعطيل سلفة
+HRLoanDocument | table HRLoanDocument | humanresource-payroll | Loan Document | سند سلفة
+HRLoanInstallReschedule | table HRLoanInstallReschedule | humanresource-payroll | Loan Installment Reschedule | سند إعادة جدولة أقساط سلفة
+HRLoanInstallmentSysEntry | table HRLoanInstallmentSysEntry | system-tables | HR Loan Installment Sys Entry | 
+HRLoanPaymentDocument | table HRLoanPaymentDocument | humanresource-payroll | Loan Payment Document | سند سداد سلفة
+HRLoanReliefDocument | table HRLoanReliefDocument | humanresource-payroll | Loan Relief Document | سند إعفاء سلفة
+HRLoanRequest | table HRLoanRequest | humanresource-payroll | Loan Request | طلب سلفة
+HRLoanType | table HRLoanType | humanresource-payroll | Loan Type | نوع السلفة
+HRPeriod | table HRPeriod | humanresource-payroll | HR Period | فترة رواتب
+HRSalaryIssuance | table HRSalaryIssuance | humanresource-payroll | Salary Issuance | صرفية راتب
+HRSkill | table HRSkill | basic | Skill | المهارة
+HRTest | table HRTest | humanresource-hiring | HR Test | اختبار موارد بشرية
+HRTestResult | table HRTestResult | humanresource-hiring | Test Result | نتائج الاختبار
+HRVacancy | table HRVacancy | humanresource-hiring | Vacancy | فرصة عمل
+HRVacancyType | table HRVacancyType | humanresource-hiring | Vacancy Type | نوع فرصة عمل
+HRVisaHandling | table HRVisaHandling | humanresource-gulf-visa | Visa Handling | منح تأشيرة
+HRVisasDelegation | table HRVisasDelegation | humanresource-gulf-visa | Visas Delegation | تفويض تأشيرة
+HRYear | table HRYear | humanresource-payroll | HR Year | سنة رواتب
+HealthInsuranceClaimDoc | table HealthInsuranceClaimDoc | humanresource-gulf-health-insurance | Health Insurance Claim Document | سند تعويض طبي
+HealthInsuranceClaimRequest | table HealthInsuranceClaimRequest | humanresource-gulf-health-insurance | Health Insurance Claim Request | مطالبة تعويض  طبي
+HealthInsuranceCredence | table HealthInsuranceCredence | humanresource-gulf-health-insurance | Health Insurance Credence | سند تعميد شركة تأمين
+HealthInsuranceOffer | table HealthInsuranceOffer | humanresource-gulf-health-insurance | Health Insurance Offer | عرض تأمين  مقدم من شركة
+HealthInsuranceOfferRequest | table HealthInsuranceOfferRequest | humanresource-gulf-health-insurance | Health Insurance Offer Request | طلب عروض تأمين
+HealthInsuranceSysEntry | table HealthInsuranceSysEntry | system-tables | Health Insurance Sys Entry | 
+HealthInsuranceUpgrade | table HealthInsuranceUpgrade | humanresource-gulf-health-insurance | Health Insurance Upgrade | سند ترقية تأمين
+HealthInsuranceUpgradeReq | table HealthInsuranceUpgradeReq | humanresource-gulf-health-insurance | Health Insurance Upgrade Request | طلب ترقية تأمين
+HijriTable | table HijriTable | basic | Hijri Table | جدول هجري
+HolidaysRestBalanceDoc | table HolidaysRestBalanceDoc | humanresource-payroll | Holidays And Rest Days Balance Compensation Document | بدل أرصدة راحات أسبوعية و عطلات رسمية
+IPCashDeposit | table IPCashDeposit | accounting-investment | Cash Deposit | وديعة نقدية
+IPInvestmentAllocation | table IPInvestmentAllocation | accounting-investment | Investment Allocation | تخصيص استثمار
+IPInvestmentBudget | table IPInvestmentBudget | accounting-investment | Investment Budget | موازنة مشاريع استثمارية
+IPInvestmentEnd | table IPInvestmentEnd | accounting-investment | Investment End | إنهاء استثمار
+IPInvestmentFund | table IPInvestmentFund | accounting-investment | Investment Fund | صندوق استثماري
+IPInvestmentIncreaseCapital | table IPInvestmentIncreaseCapital | accounting-investment | Investment Capital Increase | زيادة رأس مال الاستثمار
+IPInvestmentOpportunity | table IPInvestmentOpportunity | accounting-investment | Investment Opportunity | فرصة استثمارية
+IPInvestmentPortfolio | table IPInvestmentPortfolio | accounting-investment | Investment Portfolio | محفظة استثمارية
+IPInvestmentProfitDistribution | table IPInvestmentProfitDistribution | accounting-investment | Investment Profit Distribution | توزيع أرباح الاستثمار
+IPInvestmentRefund | table IPInvestmentRefund | accounting-investment | Refund Investment Allocation | رد تخصيص استثمار
+IPInvestmentStart | table IPInvestmentStart | accounting-investment | Investment Start | فتح استثمار
+IPInvestmentSysEntry | table IPInvestmentSysEntry | system-tables | IP Investment Sys Entry | 
+IPInvestmentUpdate | table IPInvestmentUpdate | accounting-investment | Investment update | تحديث الاستثمار
+IPSDeliveryAndReceiptArea | table IPSDeliveryAndReceiptArea | frm-ips | Delivery And Receipt Area | مكان تسليم واستلام
+IPSDeliveryInvoice | table IPSDeliveryInvoice | frm-ips | IPS Delivery Invoice | فاتورة توصيل
+IPSDeliveryRequest | table IPSDeliveryRequest | frm-ips | IPS Delivery Request | طلب توصيل
+IPSDeliveryServiceItem | table IPSDeliveryServiceItem | frm-ips | Delivery Service Item | بند خدمة توصيل
+IPSDeliveryServicePrice | table IPSDeliveryServicePrice | frm-ips | IPS Delivery Service Price | ملف أسعار خدمة توصيل
+IPSEvent | table IPSEvent | frm-ips | IPS Event | IPS Event
+IPSIntegrationTask | table IPSIntegrationTask | system-tables | IPS Integration Task | 
+IPSMailCategory | table IPSMailCategory | frm-ips | Mail Category | تصنيف البريد
+IPSMailClass | table IPSMailClass | frm-ips | IPS Mail Class | فئة بريد
+IPSMailCondition | table IPSMailCondition | frm-ips | Mail Condition | حالة البريد
+IPSMailItemAdjustment | table IPSMailItemAdjustment | frm-ips | IPS Mail Item Adjustment | سند تسوية شحنة
+IPSMailItemManifest | table IPSMailItemManifest | frm-ips | IPS Mail Item Manifest | مستند تجميع مواد
+IPSMailItemStockTaking | table IPSMailItemStockTaking | frm-ips | IPS Mail Item Stock Taking | سند تفريغ المخزن للجرد وإعادة التخزين
+IPSMailItemTransfer | table IPSMailItemTransfer | frm-ips | IPS Mail Item Transfer | سند تحويل بين المكاتب
+IPSMailRetentionDocument | table IPSMailRetentionDocument | frm-ips | IPS Mail Retention Document | مذكرة تحقيق بريد
+IPSMailRetentionReason | table IPSMailRetentionReason | frm-ips | Mail Retention Reason | سبب تحقق البريد
+IPSMailSubclass | table IPSMailSubclass | frm-ips | Mail Subclass | نوع البريد
+IPSManifestForCustody | table IPSManifestForCustody | frm-ips | IPS Manifest For Custody | منافيست للجمرك
+IPSNonDeliveryMeasure | table IPSNonDeliveryMeasure | frm-ips | IPS Non Delivery Measure | إجراء عدم التسليم
+IPSNonDeliveryReason | table IPSNonDeliveryReason | frm-ips | IPS Non Delivery Reason | سبب عدم التوصيل
+IPSParcelStatus | table IPSParcelStatus | frm-ips | Parcel Status | حالة الطرد
+IPSPostalParcelsSort | table IPSPostalParcelsSort | frm-ips | IPS Postal Parcels Sort | فرز الطرد توصيل / تخزين
+IPSReceptaclesReceipt | table IPSReceptaclesReceipt | frm-ips | IPS Receptacles Receipt | استلام الكيس
+IPSTransferReceptacles | table IPSTransferReceptacles | frm-ips | IPS Transfer Receptacles | مستند إرسال الأكياس جدول الطريق
+IPShare | table IPShare | accounting-investment | Share | سهم
+IPShareType | table IPShareType | accounting-investment | Share Type | نوع السهم
+IPStake | table IPStake | accounting-investment | Stake | حصة
+IPStakeType | table IPStakeType | accounting-investment | Stake Type | نوع الحصة
+ISOAuditBatchChecklist | table ISOAuditBatchChecklist | iso | ISO Audit Batch Record Checklist | ISO Audit Batch Record Checklist
+ISODailyBalanceCalibration | table ISODailyBalanceCalibration | iso | ISO Daily Balance Calibration | ISO Daily Balance Calibration
+ISOOperationSamplingRoom | table ISOOperationSamplingRoom | iso | ISO Operation Sampling Room | ISO Operation Sampling Room
+ISOProdDevelopmentChecklist | table ISOProdDevelopmentChecklist | iso | ISO Product Development Checklist | ISO Product Development Checklist
+ISOProductDevelopmentReq | table ISOProductDevelopmentReq | iso | ISO Product Development Request | ISO Product Development Request
+ISOQuestion | table ISOQuestion | iso | ISO Question | ISO Question
+ISOQuestionairTemplate | table ISOQuestionairTemplate | iso | ISO Questionnaire Template | ISO Questionair Template
+ISORawMaterialAnalysisReq | table ISORawMaterialAnalysisReq | iso | ISO Raw Material Analysis Request | ISO Raw Material Analysis Request
+ISORawSamplingChecklist | table ISORawSamplingChecklist | iso | ISO Raw Sampling Checklist | ISO Raw Sampling Checklist
+ISOReceivingRawMaterial | table ISOReceivingRawMaterial | iso | ISO Receiving Raw Material | ISO Receving Raw Material
+ISOSampleRecordListing | table ISOSampleRecordListing | iso | ISO Sample Record Listing | ISO Sample Record Listing
+ImplementationRepository | table ImplementationRepository | basic | Implementation Repository | كتالوج تجهيز
+InBusMessage | table InBusMessage | system-tables | In Bus Message | 
+InitialReceipt | table InitialReceipt | supplychain-inventory | Initial Receipt | استلام مبدئي
+InstallmentPaymentEntry | table InstallmentPaymentEntry | system-tables | Installment Payment Entry | 
+InsuranceCompany | table InsuranceCompany | srvcenter-subitems | Insurance Company | شركة تأمين
+InsuranceCompanyApproval | table InsuranceCompanyApproval | hms | Insurance Company Approval | موافقة شركة تأمين
+InsurancePolicyAddingLine | table InsurancePolicyAddingLine | system-tables | Insurance Policy Adding Line | 
+InsurancePolicyRemovingLine | table InsurancePolicyRemovingLine | system-tables | Insurance Policy Removing Line | 
+InterCompanyTransfer | table InterCompanyTransfer | accounting | Inter Company Transfer | جاري تحويل شركات
+InterestPaymentDocument | table InterestPaymentDocument | accounting-loans | Interest Payment Document | سند إصدار أرباح
+InvItem | table InvItem | supplychain | Item | صنف
+InvItemOpiningRequest | table InvItemOpiningRequest | supplychain | Item Opening Request | طلب فتح صنف
+InvItemUpdate | table InvItemUpdate | supplychain | Item Update | تحديث بيانات صنف
+InvTransReq | table InvTransReq | system-tables | Inv Trans Req | 
+InvestmentCompany | table InvestmentCompany | accounting-investment-documents | Investment Company | شركة استثمار
+InvestmentDoc | table InvestmentDoc | accounting-investment-documents | Investment Document | سند استثمار
+InvestmentDocClaiming | table InvestmentDocClaiming | accounting-investment-documents | Investment Doc Claiming Document | مستند استحقاق سند استثمار
+InvestmentDocPurchase | table InvestmentDocPurchase | accounting-investment-documents | Investment Doc Purchase Document | مستند شراء سند استثمار
+InvestmentDocROIProof | table InvestmentDocROIProof | accounting-investment-documents | Investment Doc ROI Proof | مستند إثبات عائد سندات استثمار
+InvestmentDocumentDocEntry | table InvestmentDocumentDocEntry | system-tables | Investment Document Doc Entry | 
+InvestmentDocumentFund | table InvestmentDocumentFund | accounting-investment-documents | Investment Document Fund | صندوق استثمار وثيقة
+InvestmentDocumentPriceUpdate | table InvestmentDocumentPriceUpdate | accounting-investment-documents | Investment Document Price Update | تغيير سعر الوثيقة
+InvestmentDocumentPurchase | table InvestmentDocumentPurchase | accounting-investment-documents | Investment Document Purchase | مستند شراء وثائق استثمار
+InvestmentDocumentSale | table InvestmentDocumentSale | accounting-investment-documents | Investment Document Sale | مستند بيع وثيقة
+InvestmentProject | table InvestmentProject | accounting-investment | Investment Project | مشروع استثماري
+InvestmentProjectSysLine | table InvestmentProjectSysLine | system-tables | Investment Project Sys Line | 
+Investor | table Investor | accounting-investment | Investor | مستثمر
+InvoiceClassification | table InvoiceClassification | supplychain | Invoice Classification | تصنيف الفواتير
+InvoiceDiscountSysLine | table InvoiceDiscountSysLine | system-tables | Invoice Discount Sys Line | 
+InvoiceFreeItemSysLine | table InvoiceFreeItemSysLine | system-tables | Invoice Free Item Sys Line | 
+InvoiceReceiptDoc | table InvoiceReceiptDoc | srvcenter-mobile-delivery | Invoice Receipt Document | مستند استلام الفاتورة
+InvoiceRetrieverID | table InvoiceRetrieverID | system-tables | Invoice Retriever ID | 
+IssueStockTransfer | table IssueStockTransfer | supplychain-inventory | Issue Stock Transfer | صرف تحويل مخزني
+ItemAssortment | table ItemAssortment | supplychain | Item Assortment | تشكيلة ألوان ومقاسات
+ItemBrand | table ItemBrand | supplychain | Item Brand | ماركة صنف
+ItemCategory | table ItemCategory | supplychain | Item Category | فئة صنف
+ItemClass1 | table ItemClass1 | supplychain | Item class 1 | تصنيف صنف 1
+ItemClass10 | table ItemClass10 | supplychain | Item class 10 | تصنيف صنف 10
+ItemClass2 | table ItemClass2 | supplychain | Item class 2 | تصنيف صنف 2
+ItemClass3 | table ItemClass3 | supplychain | Item class 3 | تصنيف صنف 3
+ItemClass4 | table ItemClass4 | supplychain | Item class 4 | تصنيف صنف 4
+ItemClass5 | table ItemClass5 | supplychain | Item class 5 | تصنيف صنف 5
+ItemClass6 | table ItemClass6 | supplychain | Item class 6 | تصنيف صنف 6
+ItemClass7 | table ItemClass7 | supplychain | Item class 7 | تصنيف صنف 7
+ItemClass8 | table ItemClass8 | supplychain | Item class 8 | تصنيف صنف 8
+ItemClass9 | table ItemClass9 | supplychain | Item class 9 | تصنيف صنف 9
+ItemColor | table ItemColor | supplychain | Item Color | لون صنف
+ItemColorClassification | table ItemColorClassification | supplychain | Item Color Classification | تصنيف لون صنف
+ItemCustomerLink | table ItemCustomerLink | supplychain | Item Customer Link | ربط صنف بعميل
+ItemCuttingDoc | table ItemCuttingDoc | supplychain-inventory | Item Cutting Doc | سند قص أصناف
+ItemDimensionCost | table ItemDimensionCost | system-tables | Item Dimension Cost | 
+ItemDimensionsQty | table ItemDimensionsQty | system-tables | Item Dimensions Qty | 
+ItemDiscountSysLine | table ItemDiscountSysLine | system-tables | Item Discount Sys Line | 
+ItemLevelLine | table ItemLevelLine | system-tables | Item Level Line | 
+ItemLot | table ItemLot | system-tables | Item Lot | 
+ItemMeasure | table ItemMeasure | system-tables | Item Measure | 
+ItemPickingZoneLink | table ItemPickingZoneLink | supplychain-mobile-wms | Item Picking Zone Link | ربط الأصناف بمناطق التجهيز
+ItemRelations | table ItemRelations | supplychain-sales | Item Relations | علاقات أصناف
+ItemRequest | table ItemRequest | supplychain-purchases | Purchase Request | طلب شراء
+ItemRevisionFile | table ItemRevisionFile | supplychain | Item Revision File | إصدار صنف
+ItemSection | table ItemSection | supplychain | Item Section | قسم صنف
+ItemSerial | table ItemSerial | system-tables | Item Serial | 
+ItemSerialTrans | table ItemSerialTrans | system-tables | Item Serial Trans | 
+ItemSize | table ItemSize | supplychain | Item Size | مقاس صنف
+ItemSizeClassification | table ItemSizeClassification | supplychain | Item Size Classification | تصنيف مقاس صنف
+ItemSizeColorCollection | table ItemSizeColorCollection | supplychain |  Size Color Revision Collection |  مصفوفة ألوان ومقاسات و إصدارات
+ItemStorageAllocation | table ItemStorageAllocation | supplychain-warehouse-management-mobile-app | Item Storage Allocation | تحديد تخزين أصناف
+ItemSupplierLink | table ItemSupplierLink | supplychain | Item Supplier Link | ربط صنف بمورد
+ItemVotingDoc | table ItemVotingDoc | supplychain-inventory | Item Voting Doc | مستند تصويت على الأصناف
+ItemVotingFile | table ItemVotingFile | supplychain-inventory | Item Voting File | ملف تصويت على الأصناف
+ItemWarehouseRelation | table ItemWarehouseRelation | supplychain-inventory | Item Warehouse Relation | ربط أصناف بمخزن
+JOCustomerDelivery | table JOCustomerDelivery | joborder | New Glass Customer Delivery | تسليم عميل زجاج جديد
+JODamageDoc | table JODamageDoc | joborder | New Glass Damage Document | مستند تالف زجاج جديد
+JOJobOrder | table JOJobOrder | joborder | New Glass Job Order | أمر شغل زجاج جديد
+JOOperation | table JOOperation | joborder | JO Operation | تشغيلة
+JOOperationsExecution | table JOOperationsExecution | joborder | New Glass Operations Execution | تنفيذ تشغيلات زجاج جديد
+JOOutSourcManufacturReceipt | table JOOutSourcManufacturReceipt | joborder | New Glass Outsource Manufacture Receipt | مستند استلام تصنيع خارجي زجاج جديد
+JOOutSourceManufactureIssue | table JOOutSourceManufactureIssue | joborder | New Glass Outsource Manufacture Issue | مستند صرف تصنيع خارجي زجاج جديد
+JOSalesInvoice | table JOSalesInvoice | joborder | New Glass Sales Invoice | فاتورة مبيعات زجاج جديد
+JOSalesOrder | table JOSalesOrder | joborder | New Glass Sales Order | أمر بيع زجاج جديد
+JOSalesOrderStatusEntry | table JOSalesOrderStatusEntry | system-tables | JO Sales Order Status Entry | 
+JOSalesQuotation | table JOSalesQuotation | joborder | Glass Sales Quotation | عرض أسعار زجاج
+JOSalesQuotationReq | table JOSalesQuotationReq | joborder | Glass Sales Quotation Req | طلب عرض أسعار زجاج
+JOTransportBetwenWarehouse | table JOTransportBetwenWarehouse | joborder | New Glass Transport Between Warehouse | مستند التنقل بين المستودعات زجاج جديد
+JOrderExpense | table JOrderExpense | supplychain-gjo | Order Expense | مصاريف على أمر شغل
+JobOffer | table JobOffer | humanresource-payroll | Job Offer | عرض وظيفي
+JobOrderPartialDelivery | table JobOrderPartialDelivery | supplychain-gjo | Job Order Partial Delivery | تسليم جزئي لأمر الشغل
+JobPosition | table JobPosition | basic |  Job Position |  الموقع الوظيفي
+JournalEntry | table JournalEntry | accounting | Journal Entry | سند قيد
+KeyWordFile | table KeyWordFile | basic | Key Word File | ملف كلمة مفتاحية
+KeyWordValue | table KeyWordValue | basic | Key Word Value | قيمة كلمة مفتاحية
+KeywordTemplate | table KeywordTemplate | basic | Keyword template | كلمات مفتاحية
+KitchenNetChatUserGroup | table KitchenNetChatUserGroup | crm-kitchen-net | Kitchen Net Chat Group | مجموعة دردشة خاصة بتطبيق المطابخ
+KitchenNetReview | table KitchenNetReview | crm-kitchen-net | Kitchen Net Review | المراجعة الخاصة بتطبيق المطابخ
+KitchenNetWishList | table KitchenNetWishList | crm-kitchen-net | Kitchen Net Wishlist | المفضلات الخاصة بتطبيق المطابخ
+LCAction | table LCAction | supplychain-lc | LC Action | إجراء اعتماد مستندي
+LCCostDoc | table LCCostDoc | supplychain-lc | LC Cost Doc | سند تكليف
+LCOpeningDoc | table LCOpeningDoc | supplychain-lc | Letter Of Credit Opening | فتح اعتماد
+LCOpeningRequest | table LCOpeningRequest | supplychain-lc | LC Opening Request | طلب فتح اعتماد
+LCProformaInvoice | table LCProformaInvoice | supplychain-lc | Proforma Invoice | فاتورة مبدئية
+LCShipment | table LCShipment | supplychain-lc | Shipment | شحنة
+LCShipmentProformaInvoice | table LCShipmentProformaInvoice | supplychain-lc | Shipment Proforma Invoice | فاتورة مبدئية للشحنة
+LGTChanging | table LGTChanging | accounting-lgt | LGT Changing | تعديل خطاب ضمان
+LGTClosing | table LGTClosing | accounting-lgt | LGT Closing | إنهاء خطاب ضمان
+LGTDelivery | table LGTDelivery | accounting-lgt | LGT Delivery | تسليم  خطاب ضمان
+LGTEntry | table LGTEntry | system-tables | LGT Entry | 
+LGTIssue | table LGTIssue | accounting-lgt | LGT Issue | إصدار خطاب ضمان
+LGTOpeningDoc | table LGTOpeningDoc | accounting-lgt | LGT Opening Doc | مستند افتتاحي خطاب ضمان
+LGTReceipt | table LGTReceipt | accounting-lgt | LGT Receipt | استلام  خطاب ضمان
+LGTReq | table LGTReq | accounting-lgt | LGT Request | طلب خطاب ضمان
+LargeData | table LargeData | system-tables | Large Data | 
+Law | table Law | auditing | Law | القانون
+LawArticle | table LawArticle | auditing | Law Article | مادة قانون
+LawChapter | table LawChapter | auditing | Law Chapter | فصل قانون
+LawCirculars | table LawCirculars | auditing | Law Circular | تعميم قانون
+LcExpenseDocument | table LcExpenseDocument | supplychain-lc | Expense Document | سند مصروفات
+LeavePermission | table LeavePermission | humanresource-payroll | Leave Permission | إذن انصراف
+LeavePermissionReq | table LeavePermissionReq | humanresource-payroll | Leave Permission Request | طلب إذن انصراف
+LeaveReason | table LeaveReason | humanresource-payroll | Leave Reason | نوع سبب
+Ledger | table Ledger | accounting | Ledger | دفتر حسابات
+LedgerReviseDoc | table LedgerReviseDoc | accounting | Ledger Revise Document | سند مراجعة حسابات
+LedgerTrans | table LedgerTrans | system-tables | Ledger Transaction | قيود النظام
+LedgerTransReq | table LedgerTransReq | system-tables | Ledger Trans Req | Ledger Trans Req
+LedgerTransReqQue | table LedgerTransReqQue | system-tables | Ledger Trans Req Que | 
+LedgerTransSerial | table LedgerTransSerial | system-tables | Ledger Trans Serial | 
+LegalEntity | table LegalEntity | basic | Legal Entity | شركة
+LegalEntityLicense | table LegalEntityLicense | system-tables | Legal Entity License | 
+LegalEntityParentLine | table LegalEntityParentLine | system-tables | Legal Entity Parent Line | 
+LegalLicense | table LegalLicense | basic | Legal Entity License | ترخيص شركة
+LetterOfCredit | table LetterOfCredit | supplychain-lc | Letter Of Credit | الاعتماد المستندي
+LetterOfCreditRequest | table LetterOfCreditRequest | supplychain-lc | Letter Of Credit Request | طلب اعتماد مستندي
+LetterOfGuarantee | table LetterOfGuarantee | accounting-lgt | Letter Of Guarantee | خطاب ضمان
+LimitSalesQty | table LimitSalesQty | supplychain-sales | Limit Sales Qty | تحديد كميات الصنف للعميل
+LimitUserToYear | table LimitUserToYear | basic | Limit User To Year | قصر المستخدم على سنة مالية
+LoadingCancellationDoc | table LoadingCancellationDoc | supplychain-sales | Loading Cancellation Document | سند إلغاء تحميل
+LoadingDocument | table LoadingDocument | supplychain-sales | Loading Document | سند التحميل
+LoanDepositStatusEntry | table LoanDepositStatusEntry | system-tables | Loan Deposit Status Entries | حركات حالة الوديعة أو القرض
+LoanInstallmentPayment | table LoanInstallmentPayment | accounting-loans | Loan Installment Payment | سداد أقساط القرض
+LoanInterestsCalculation | table LoanInterestsCalculation | accounting-loans | Loan Interests Calculation | سند احتساب فوائد القرض
+LoanIssue | table LoanIssue | accounting-loans | Loan Issue | سند إصدار قرض
+Locator | table Locator | supplychain | Locator | موقع
+LocatorTaking | table LocatorTaking | system-tables | Locator Taking | 
+MAGItemChangeReq | table MAGItemChangeReq | system-tables | MAG Item Change Req | 
+MAGItemPriceChangeReq | table MAGItemPriceChangeReq | system-tables | MAG Item Price Change Req | 
+MAGItemQtyChangeReq | table MAGItemQtyChangeReq | system-tables | MAG Item Qty Change Req | 
+MAGItemQtyChangeReqUpdater | table MAGItemQtyChangeReqUpdater | system-tables | MAG Item Qty Change Req Updater | 
+MAGMagentoSite | table MAGMagentoSite | magento | Magento Site | Magento Site
+MAGSiteError | table MAGSiteError | system-tables | MAG Site Error | 
+MCAdditionDeduction | table MCAdditionDeduction | mc | MC Addition Deduction | بند الإضافات والاستقطاعات
+MCContractPhase | table MCContractPhase | mc | MC Contract Phase | ملف مراحل العقد
+MCContractTerm | table MCContractTerm | mc | MC Contract Term | بند عقد
+MCContractWork | table MCContractWork | mc | MC Contract Work | عمل عقد
+MCContractualJob | table MCContractualJob | mc | MC Contractual Job | وظيفة تعاقدية
+MCContractualJobDep | table MCContractualJobDep | mc | MC Contractual Job Dep | قسم وظيفة تعاقدية
+MCCostItem | table MCCostItem | mc | MC Cost Item | بند التكاليف
+MCCostItemClass | table MCCostItemClass | mc | MC Cost Item Class | نوع بند التكاليف
+MCEquipment | table MCEquipment | mc | MC Equipment | معدات
+MCJobOrder | table MCJobOrder | mc | Maintenance Contracting Job Order | أمر شغل مقاولات صيانة
+MCJobOrderReq | table MCJobOrderReq | mc | Maintenance Contracting Job Order Request | طلب أمر شغل
+MCMainContract | table MCMainContract | mc | Contract | عقد
+MCMainContractCancelledEquipment | table MCMainContractCancelledEquipment | system-tables | MC Main Contract Cancelled Equipment | 
+MCMainContractCancelledLaborLine | table MCMainContractCancelledLaborLine | system-tables | MC Main Contract Cancelled Labor Line | 
+MCMainContractCancelledOperation | table MCMainContractCancelledOperation | system-tables | MC Main Contract Cancelled Operation | 
+MCMainContractConsumedItemLine | table MCMainContractConsumedItemLine | system-tables | MC Main Contract Consumed Item Line | 
+MCMainContractEditOperationLine | table MCMainContractEditOperationLine | system-tables | MC Main Contract Edit Operation Line | 
+MCMaintenancePlan | table MCMaintenancePlan | mc | MC Maintenance Plan | خطة صيانة
+MCMaintenanceType | table MCMaintenanceType | mc | MC Maintenance Type | نوع صيانة مقاولات
+MCProject | table MCProject | mc | MC Project | ملف مشروع
+MCRawMaterialIssue | table MCRawMaterialIssue | mc | Raw Material Issue | صرف مواد خام مقاولات صيانة
+MCService | table MCService | mc | MC Maintenance Service | خدمة مقاولات الصيانة
+MCServiceDistribution | table MCServiceDistribution | mc | MC Services Distribution On Tender Terms | توزيع الخدمات على بنود المناقصة
+MCSubcontractor | table MCSubcontractor | mc | MC Subcontractor | مقاول باطن مقاولات صيانة
+MCTender | table MCTender | mc | MC Tender | مناقصة مقاولات صيانة
+MCTenderLaborCost | table MCTenderLaborCost | mc | MC Tender Labor Cost | تكاليف وظيفة تعاقدية
+MCTermsGroup | table MCTermsGroup | mc | MC Terms Group | مجموعة بنود
+MCUOM | table MCUOM | mc | MC UOM | وحدة قياس مقاولات صيانة
+MCWorkArea | table MCWorkArea | mc | MC Work Area | منطقة عمل مقاولات صيانة
+MCWorkerType | table MCWorkerType | mc | MC Worker Type | نوع عمالة
+MFGMold | table MFGMold | manufacturing-molds | Manufacturing Mold | قالب تصنيع
+MFGMoldDisposal | table MFGMoldDisposal | manufacturing-molds | Manufacturing Mold Disposal | تخريد قالب تصنيع
+MFGMoldLocation | table MFGMoldLocation | manufacturing-molds | Manufacturing Mold Location | موقع قالب تصنيع
+MFGMoldReceipt | table MFGMoldReceipt | manufacturing-molds | Manufacturing Mold Receipt | توريد قالب تصنيع
+MFGMoldTransactionEntry | table MFGMoldTransactionEntry | system-tables | MFG Mold Transaction Entry | 
+MFGMoldVoucher | table MFGMoldVoucher | manufacturing-molds | Manufacturing Mold Voucher | استهلاك قالب تصنيع
+MRPAvailableQtySource | table MRPAvailableQtySource | manufacturing-mrp | MRP Available Quantity Source | مصدر الكميات المتاحة
+MRPDocument | table MRPDocument | manufacturing-mrp | planning raw materials Document | سند تخطيط
+MRPDocumentDemands | table MRPDocumentDemands | system-tables | MRP Document Demands | 
+MRPPurchaseRequest | table MRPPurchaseRequest | manufacturing-mrp | MRP Purchase Request | أمر شراء تخطيط
+MRPSalesForecasting | table MRPSalesForecasting | manufacturing-mrp | MRP Sales Forecasting | سند توقعات
+MachineRentInvoice | table MachineRentInvoice | accounting | Machine Rent Invoice | فاتورة تشغيل معدات
+MagentoItemEntry | table MagentoItemEntry | system-tables | Magento Item Entry | 
+MagentoItemLinker | table MagentoItemLinker | magento | Magento Item Linker | ملف ربط الأصناف بموقع ماجنتو
+MagentoPriceUpdaterDoc | table MagentoPriceUpdaterDoc | magento | Magento Price Updater Doc | مستند تحديث أسعار ماجنتو
+MagentoSiteGroup | table MagentoSiteGroup | magento | Magento Site Group | مجموعة مواقع Magento
+MagentoSyncSystemFields | table MagentoSyncSystemFields | system-tables | Magento Sync System Fields | 
+ManualDemand | table ManualDemand | manufacturing-mrp | Manual Demand | سند طلب يدوي
+ManualMeasures | table ManualMeasures | humanresource-payroll | Manual Measure | قيم المؤشرات اليدوية
+ManufacturerCertificate | table ManufacturerCertificate | supplychain | Manufacturer Certificate | شهادات مُصنع
+ManufacturingStandardPrice | table ManufacturingStandardPrice | manufacturing | Manufacturing Standard Price | سعر قياسي للتصنيع
+ManufacturingStockTaking | table ManufacturingStockTaking | manufacturing | Manufacturing Stock Taking | جرد مخزني للتصنيع
+MasterGroup | table MasterGroup | basic | Group | مجموعة
+MaterialClassification | table MaterialClassification | supplychain | Material Classification | تصنيف الخامة
+MealDeliveryPlan | table MealDeliveryPlan | humanresource-advanced | Meal Delivery Plan | خطة توصيل الوجبة
+MealType | table MealType | humanresource-advanced | Meal Type | نوع وجبة
+MealsDetails | table MealsDetails | humanresource-advanced | Meals Details | تفاصيل الوجبات
+MeasurementsRequest | table MeasurementsRequest | contracting | Measurements Request | طلب رفع مقاسات
+MeetingRemark | table MeetingRemark | basic | Meeting Remark | ملحوظات اجتماع
+MiscContractingInvoice | table MiscContractingInvoice | contracting | Misc Contracting Invoice | فاتورة شراء مستلزمات مقاولات
+MiscContractingOrder | table MiscContractingOrder | contracting | Misc Contracting Order | أمر شراء مستلزمات مقاولات
+MiscContractingRequest | table MiscContractingRequest | contracting | Misc Contracting Request | طلب شراء مستلزمات مقاولات
+MiscInvoiceQtyTransLine | table MiscInvoiceQtyTransLine | system-tables | Misc Invoice Qty Trans Line | 
+MiscPurchaseInvoice | table MiscPurchaseInvoice | accounting | Miscellaneous Invoice | فاتورة متنوعات
+MiscPurchaseOrder | table MiscPurchaseOrder | accounting | Misc purchase Order | أمر شراء متنوعات
+MiscPurchaseReq | table MiscPurchaseReq | accounting | Misc Purchase Request | طلب شراء متنوعات
+MissionDocument | table MissionDocument | humanresource-payroll | Mission Document | سند مأمورية
+MnBuilding | table MnBuilding | crm-maintenance | Maintenance Building | مبنى صيانة
+MnClassification1 | table MnClassification1 | crm-maintenance | Machine Classification1 | تصنيف آلة1
+MnClassification2 | table MnClassification2 | crm-maintenance | Machine Classification2 | تصنيف آلة2
+MnClassification3 | table MnClassification3 | crm-maintenance | Machine Classification3 | تصنيف آلة3
+MnClassification4 | table MnClassification4 | crm-maintenance | Machine Classification4 | تصنيف آلة4
+MnClassification5 | table MnClassification5 | crm-maintenance | Machine Classification5 | تصنيف آلة5
+MnContract | table MnContract | crm-maintenance | Maintenance Contract | عقد صيانة
+MnDysfunction | table MnDysfunction | crm-maintenance | Dysfunction | عطل
+MnEstimation | table MnEstimation | crm-maintenance | Maintenance Estimation | مقايسة صيانة
+MnFloor | table MnFloor | crm-maintenance | Maintenance Floor | طابق صيانة
+MnInvoice | table MnInvoice | crm-maintenance | Maintenance Invoice | فاتورة صيانة
+MnInvoiceReturn | table MnInvoiceReturn | crm-maintenance | Maintenance Invoice Return | مردود فاتورة صيانة
+MnItinerary | table MnItinerary | crm-maintenance | Maintenance Itinerary | خط سير صيانة
+MnMachine | table MnMachine | crm-maintenance | Machine | آلة
+MnMachineCategory | table MnMachineCategory | crm-maintenance | Maintenance Machine Category | تصنيف آلة
+MnMachineOwnerTransferDoc | table MnMachineOwnerTransferDoc | crm-maintenance | Machine Ownership Transfer Document | سند نقل ملكية آلة
+MnMachineType | table MnMachineType | crm-maintenance | Machine Type | نوع آلة
+MnMachineUpdate | table MnMachineUpdate | crm-maintenance | Machine Update Document | تحديث بيانات الآلة
+MnMaintenanceGroup | table MnMaintenanceGroup | crm-maintenance | Maintenance Group | مجموعة صيانة
+MnMaintenanceOrderStatus | table MnMaintenanceOrderStatus | crm-maintenance | Maintenance Order Status | حالة أوامر الصيانة
+MnMaintenanceService | table MnMaintenanceService | crm-maintenance | Machine Maintenance Service | خدمة صيانة ماكينة
+MnNotice | table MnNotice | crm-maintenance | Maintenance Notice | بلاغ صيانة
+MnNoticeCategory | table MnNoticeCategory | crm-maintenance | Maintenance Notice Category | فئة بلاغ الصيانة
+MnNoticeMobileAttendanceEntry | table MnNoticeMobileAttendanceEntry | system-tables | Mn Notice Mobile Attendance Entry | 
+MnOrder | table MnOrder | crm-maintenance | Maintenance Order | أمر صيانة
+MnOrderExecution | table MnOrderExecution | crm-maintenance | Maintenance Order Execution | تنفيذ أمر صيانة
+MnPlan | table MnPlan | crm-maintenance | CRM Maintenance Plan | خطة صيانة خدمة عملاء
+MnPreInstallationPreview | table MnPreInstallationPreview | crm-maintenance | Pre-Installation Preview | معاينة قبل التركيب
+MnRequest | table MnRequest | crm-maintenance | Maintenance Order Request | طلب أمر صيانة
+MnRoom | table MnRoom | crm-maintenance | Maintenance Room | غرفة صيانة
+MnSalesOrder | table MnSalesOrder | crm-maintenance | Maintenance Sales Order | أمر بيع صيانة
+MnSalesQuotation | table MnSalesQuotation | crm-maintenance | Maintenance Sales Quotation | عرض أسعار صيانة
+MnService | table MnService | crm-maintenance-services | Maintenance Service | خدمة صيانة
+MnSrvContract | table MnSrvContract | crm-maintenance-services | Maintenance Service Contract | عقد خدمة صيانة
+MnSrvInvoice | table MnSrvInvoice | crm-maintenance-services | Maintenance Service Invoice | فاتورة خدمة صيانة
+MnSrvInvoiceReturn | table MnSrvInvoiceReturn | crm-maintenance-services | Maintenance Service Invoice Return | مردود فاتورة خدمة الصيانة
+MnSrvNotice | table MnSrvNotice | crm-maintenance-services | Maintenance Service Notice | بلاغ خدمة صيانة
+MnSrvOrder | table MnSrvOrder | crm-maintenance-services | Maintenance Service Order | أمر خدمة صيانة
+MnSrvOrderExecution | table MnSrvOrderExecution | crm-maintenance-services | Maintenance Service Order Execution | تنفيذ أمر خدمة صيانة
+MnSrvSalesOrder | table MnSrvSalesOrder | crm-maintenance-services | Maintenance Service Sales Order | أمر بيع خدمة صيانة
+MnSrvSalesQuotation | table MnSrvSalesQuotation | crm-maintenance-services | Maintenance Service Sales Quotation | عرض أسعار خدمة صيانة
+MnSrvWorkPlan | table MnSrvWorkPlan | crm-maintenance-services | Maintenance Service Work Plan | خطة عمل خدمة صيانة
+MnTaskTemplate | table MnTaskTemplate | crm-maintenance | Maintenance Task Template | قالب مهام
+MnTroubleDescription | table MnTroubleDescription | crm-maintenance | Maintenance Trouble Description | وصف مشكلة صيانة
+MnTroubleLevel | table MnTroubleLevel | crm-maintenance | Maintenance Trouble Level | مستوى مشكلة صيانة
+MnVisit | table MnVisit | crm-maintenance | Maintenance Visit | زيارة صيانة
+MnVisitStatus | table MnVisitStatus | crm-maintenance | Visit Status | حالة الزيارة
+MnWorkPlan | table MnWorkPlan | crm-maintenance | Maintenance Work Plan | خطة عمل صيانة
+MobDeliveryDoc | table MobDeliveryDoc | srvcenter-mobile-delivery | Mobile Delivery Document | مستند الحركة
+MobileAppAction | table MobileAppAction | basic | Mobile Application Action | Mobile Application Action
+MobileAppDashboard | table MobileAppDashboard | basic | Mobile Application Dashboard | لوحة تطبيق الموبايل
+MobileAppErrorLog | table MobileAppErrorLog | system-tables | Mobile App Error Log | Mobile App Error Log
+MobileAppFieldsSearcherContext | table MobileAppFieldsSearcherContext | basic | Mobile App Fields Extra Filter | معايير إضافية لفلتر حقول تطبيق المحمول
+MobileAppSalesPriceList | table MobileAppSalesPriceList | supplychain-sales-mobile-app | Mobile Sales Price List | قائمة أسعار التطبيق
+MobileAppShortcut | table MobileAppShortcut | basic | Mobile App Shortcut | تعريف اختصارات التطبيق
+MobileAppTranslationOverride | table MobileAppTranslationOverride | basic | Mobile App Translation Override | ترجمة حقول تطبيق المحمول
+ModifyContractorInfoReq | table ModifyContractorInfoReq | basic-customer-portal | Modify Contractor Info Request | طلب تعديل بيانات المقاول
+ModifyCustomerInfoReq | table ModifyCustomerInfoReq | basic-customer-portal | Modify Customer Info Request | طلب تعديل بيانات العميل
+ModifySupplierInfoReq | table ModifySupplierInfoReq | basic-customer-portal | Modify Supplier Info Request | طلب تعديل بيانات المورد
+ModuleInfo | table ModuleInfo | system-tables | Module Info | 
+MultiAssemblyDoc | table MultiAssemblyDoc | supplychain-assembly | Multi Assembly Document | سند تجميع متعدد
+MultiEmpVacation | table MultiEmpVacation | humanresource-payroll | Multi Employee Vacation | سند إجازة مجمع لأكثر من موظف
+MultiItemCreator | table MultiItemCreator | supplychain-inventory | Multiple Item Creator | أصناف متعددة
+MultiMobDeliveryDoc | table MultiMobDeliveryDoc | srvcenter-mobile-delivery | Multi Mobile Delivery Document | مستند حركة مجمع
+MultiValueReportParameter | table MultiValueReportParameter | basic | Multi Value Report Parameter | قيم متعددة لمدخل تقرير
+NaMaLayout | table NaMaLayout | system-tables | Na Ma Layout | 
+NaMaPosItemsToSend | table NaMaPosItemsToSend | namapos | Pos Items To Send | الأصناف المرسلة لنقاط البيع
+NaMaUser | table NaMaUser | system-tables | Na Ma User | 
+NamaPOSAggGenericReference | table NamaPOSAggGenericReference | namapos | POS Aggregated Generic Reference | المرجع العام المجمع لنقاط البيع
+NamaPOSCancelReservation | table NamaPOSCancelReservation | namapos | POS Cancel Reservation | سند إلغاء حجز اوردر نقاط بيع
+NamaPOSCreditNote | table NamaPOSCreditNote | namapos | POS Credit Note | إشعار دائن نقاط البيع
+NamaPOSCustomerPhoneCountryCodes | table NamaPOSCustomerPhoneCountryCodes | namapos | POS Customer Phone Country Codes | أكواد الدول لأرقام عملاء نقاط البيع
+NamaPOSDBUpdateStatement | table NamaPOSDBUpdateStatement | namapos | POS DB Update Statement Runner | منفذ جمل تحديث قاعدة بيانات نقاط البيع
+NamaPOSDeliveryCost | table NamaPOSDeliveryCost | namapos | POS Delivery Cost | تكاليف خدمة توصيل نقاط البيع
+NamaPOSDepreciationReason | table NamaPOSDepreciationReason | namapos | POS Depreciation Reason | سبب الهالك
+NamaPOSErrorSysLine | table NamaPOSErrorSysLine | system-tables | Nama POS Error Sys Line | 
+NamaPOSExtraFilter | table NamaPOSExtraFilter | namapos | Nama POS Extra Filters | Filters إضافية لنقطة البيع
+NamaPOSGenericReference | table NamaPOSGenericReference | namapos | POS Generic Reference | المرجع العام لنقاط البيع
+NamaPOSHall | table NamaPOSHall | namapos | POS Hall | صالة نقاط البيع
+NamaPOSHeldInvoice | table NamaPOSHeldInvoice | namapos | Held Invoice | فاتورة معلقة
+NamaPOSInternalMessage | table NamaPOSInternalMessage | namapos | POS Internal Message | رسالة نقاط بيع داخلية
+NamaPOSInvoiceCouponLine | table NamaPOSInvoiceCouponLine | system-tables | Nama POS Invoice Coupon Line | 
+NamaPOSInvoiceCreditNoteLine | table NamaPOSInvoiceCreditNoteLine | system-tables | Nama POS Invoice Credit Note Line | 
+NamaPOSItemBarcodeParser | table NamaPOSItemBarcodeParser | namapos | POS Item Barcode Parser | مواصفات باركود أصناف نقاط البيع
+NamaPOSItemQtyUpdater | table NamaPOSItemQtyUpdater | system-tables | Nama POS Item Qty Updater | 
+NamaPOSOrderReservation | table NamaPOSOrderReservation | namapos | POS Order Reservation | سند حجز اوردر نقاط بيع
+NamaPOSRegister | table NamaPOSRegister | namapos | Register | ماكينة
+NamaPOSReturnPeriodExtension | table NamaPOSReturnPeriodExtension | namapos | Nama POS Return Period Extension | سند تمديد فترة إرجاع مبيعات نقاط البيع
+NamaPOSReturnReason | table NamaPOSReturnReason | namapos | Nama POS Return Reason | سبب الإرجاع
+NamaPOSSalesInvoice | table NamaPOSSalesInvoice | namapos | POS Sales Invoice | فاتورة مبيعات نقاط البيع
+NamaPOSSalesReplacement | table NamaPOSSalesReplacement | namapos | POS Sales Replacement | استبدال مبيعات نقاط البيع
+NamaPOSSalesReturn | table NamaPOSSalesReturn | namapos | POS Sales Return | مردود نقاط البيع
+NamaPOSScrapDoc | table NamaPOSScrapDoc | namapos | Scrap Document | مستند الهوالك
+NamaPOSShortcuts | table NamaPOSShortcuts | namapos | Nama POS Shortcuts | اختصارات نقطة البيع
+NamaPOSShortfallsDoc | table NamaPOSShortfallsDoc | namapos | Shortfalls Document | مستند النواقص
+NamaPOSStockReceipt | table NamaPOSStockReceipt | namapos | POS Stock Receipt | توريد نقاط البيع
+NamaPOSStockTakingDetails | table NamaPOSStockTakingDetails | namapos | Point of Sale Stock Taking Details Document | لجنة جرد نقط بيع
+NamaPOSStockTransferReq | table NamaPOSStockTransferReq | namapos | POS Stock Transfer Request | طلب تحويل مخزني نقاط البيع
+NamaPOSTable | table NamaPOSTable | namapos | Table | طاولة نقاط البيع
+NamaPosItemAdditionalItems | table NamaPosItemAdditionalItems | namapos | POS Item Additional Items | الأصناف الإضافية للصنف في نقاط البيع
+NamaPosPoleDisplaySpecs | table NamaPosPoleDisplaySpecs | namapos | Pos Pole Display Specs | خصائص ال Pole Display لنقاط البيع
+NamaPosRequiredFields | table NamaPosRequiredFields | namapos | Pos Required Fields | الحقول المطلوبة لنقاط البيع
+NamaUserLastInfo | table NamaUserLastInfo | system-tables | Nama User Last Info | 
+Nationality | table Nationality | basic | Nationality | جنسية
+NewPurchaseForecast | table NewPurchaseForecast | supplychain-purchase-forecast | New Purchase Forecast | توقعات مشتريات
+NotificationAllowedTime | table NotificationAllowedTime | system-tables | Notification Allowed Time | 
+NotificationSite | table NotificationSite | system-tables | Notification Site | 
+Notificationtarget | table Notificationtarget | system-tables | Notificationtarget | 
+OAuthFile | table OAuthFile | basic | OAuth File | OAuth File
+OfferApplyRules | table OfferApplyRules | supplychain-purchases | Offer Apply Rules | قواعد تطبيق العروض
+OfferOnItemsCountSysLine | table OfferOnItemsCountSysLine | system-tables | Offer On Items Count Sys Line | 
+OnlinePaymentTransactionSysEntry | table OnlinePaymentTransactionSysEntry | system-tables | Online Payment Transaction Sys Entry | 
+OpeningStockDocument | table OpeningStockDocument | supplychain-inventory | Opening Stock Document | سند افتتاح مخزني
+OpeningVacationBalanceDoc | table OpeningVacationBalanceDoc | humanresource-payroll | Opening Vacation Balance Document | سند إدخال رصيد إجازة افتتاحية
+OpenningFinancialPaper | table OpenningFinancialPaper | accounting-banks | Opening Commercial Paper | افتتاح ورقة تجارية
+OrderCloseVoucher | table OrderCloseVoucher | manufacturing | Order Close | إغلاق أمر إنتاج
+OrderDamage | table OrderDamage | supplychain-gjo | Order Damage | سند تلفيات
+OrderDelivery | table OrderDelivery | supplychain-gjo | Order Delivery | تسليم عميل
+OrderExecution | table OrderExecution | supplychain-gjo | Service Execution | تنفيذ تشغيلة
+OrderFinished | table OrderFinished | supplychain-gjo | Order Finished | إنهاء وتسليم لصالة التسليم
+OrganizationPosition | table OrganizationPosition | basic | Organizational Position | درجة وظيفية
+OutBusMessage | table OutBusMessage | system-tables | Out Bus Message | 
+OutsourceIssue | table OutsourceIssue | supplychain-gjo | Outsource Issue | صرف لتصنيع خارجي
+OutsourceReceipt | table OutsourceReceipt | supplychain-gjo | Outsource Receipt | استلام تصنيع خارجي
+OutsourceRequest | table OutsourceRequest | supplychain-gjo | Outsource Request | طلب تصنيع خارجي
+OverheadType | table OverheadType | manufacturing | Overhead Type | التكاليف الغير مباشرة
+PFQuantitySource | table PFQuantitySource | supplychain-inventory | Quantity Source | مصدر الكميات
+PGWMethodGroup | table PGWMethodGroup | basic-payment-gateway | Payment Gateway Method Group | Payment Gateway Method Group
+POS.ItemLine | table ItemLine | pos-app | Item Line | 
+POS.POSActionHistory | table POSActionHistory | pos-app | POS Action History | 
+POS.POSActionLine | table POSActionLine | pos-app | POS Action Line | 
+POS.POSAlias | table POSAlias | pos-app | POS Alias | 
+POS.POSAnalysisset | table POSAnalysisset | pos-app | Analysis Set | مجموعة تحليلية
+POS.POSBranch | table POSBranch | pos-app | Branch | فرع
+POS.POSCreditNote | table POSCreditNote | pos-app | POS Credit Note | إشعار دائن نقاط البيع
+POS.POSCurrency | table POSCurrency | pos-app | Currency | عملة
+POS.POSCustomer | table POSCustomer | pos-app | Customer | عميل
+POS.POSCustomerCategory | table POSCustomerCategory | pos-app | Customer Category | تصنيف عميل
+POS.POSCustomerClass | table POSCustomerClass | pos-app | Customers' Class | فئة عملاء
+POS.POSCustomerClass2 | table POSCustomerClass2 | pos-app | Customers' Class 2 | فئة عميل 2
+POS.POSCustomerPhoneCountryCodes | table POSCustomerPhoneCountryCodes | pos-app | POS Customer Phone Country Codes | أكواد الدول لأرقام عملاء نقاط البيع
+POS.POSDBUpdateStatement | table POSDBUpdateStatement | pos-app | POS DB Update Statement Runner | منفذ جمل تحديث قاعدة بيانات نقاط البيع
+POS.POSDepartment | table POSDepartment | pos-app | Department | إدارة
+POS.POSDepreciationReason | table POSDepreciationReason | pos-app | POS Depreciation Reason | سبب الهالك
+POS.POSDiscountCoupon | table POSDiscountCoupon | pos-app | Discount Coupon | قسيمة خصومات
+POS.POSEmployee | table POSEmployee | pos-app | Employee | موظف
+POS.POSError | table POSError | pos-app | POS Error | 
+POS.POSExchangeRate | table POSExchangeRate | pos-app | Exchange Rate | سعر صرف
+POS.POSExtraFilter | table POSExtraFilter | pos-app | POS Extra Filter | 
+POS.POSFavouriteLine | table POSFavouriteLine | pos-app | POS Favourite Line | 
+POS.POSFieldTooltipInfo | table POSFieldTooltipInfo | pos-app | POS Field Tooltip Info | 
+POS.POSFinancialSysLine | table POSFinancialSysLine | pos-app | POS Financial Sys Line | 
+POS.POSFreeItemGroup | table POSFreeItemGroup | pos-app | Free Group | مجموعة مجانية
+POS.POSGenReference | table POSGenReference | pos-app | POS Generic Reference | المرجع العام لنقاط البيع
+POS.POSGenericReferenceOverrider | table POSGenericReferenceOverrider | pos-app | Fields and Entities Settings | إعدادات الحقول و الشاشات
+POS.POSHall | table POSHall | pos-app | POS Hall | صالة نقاط البيع
+POS.POSInternalMessage | table POSInternalMessage | pos-app | POS Internal Message | رسالة نقاط بيع داخلية
+POS.POSInventory | table POSInventory | pos-app | POS Cash Drawer | جرد
+POS.POSInvoiceClassification | table POSInvoiceClassification | pos-app | Invoice Classification | تصنيف الفواتير
+POS.POSItem | table POSItem | pos-app | Item | صنف
+POS.POSItemBarcodeParser | table POSItemBarcodeParser | pos-app | POS Item Barcode Parser | مواصفات باركود أصناف نقاط البيع
+POS.POSItemBrand | table POSItemBrand | pos-app | Item Brand | ماركة صنف
+POS.POSItemCategory | table POSItemCategory | pos-app | Item Category | فئة صنف
+POS.POSItemClass1 | table POSItemClass1 | pos-app | Item class 1 | تصنيف صنف 1
+POS.POSItemClass10 | table POSItemClass10 | pos-app | Item class 10 | تصنيف صنف 10
+POS.POSItemClass2 | table POSItemClass2 | pos-app | Item class 2 | تصنيف صنف 2
+POS.POSItemClass3 | table POSItemClass3 | pos-app | Item class 3 | تصنيف صنف 3
+POS.POSItemClass4 | table POSItemClass4 | pos-app | Item class 4 | تصنيف صنف 4
+POS.POSItemClass5 | table POSItemClass5 | pos-app | Item class 5 | تصنيف صنف 5
+POS.POSItemClass6 | table POSItemClass6 | pos-app | Item class 6 | تصنيف صنف 6
+POS.POSItemClass7 | table POSItemClass7 | pos-app | Item class 7 | تصنيف صنف 7
+POS.POSItemClass8 | table POSItemClass8 | pos-app | Item class 8 | تصنيف صنف 8
+POS.POSItemClass9 | table POSItemClass9 | pos-app | Item class 9 | تصنيف صنف 9
+POS.POSItemCode | table POSItemCode | pos-app | POS Item Code | 
+POS.POSItemColor | table POSItemColor | pos-app | Item Color | لون صنف
+POS.POSItemCurrentQuantitySysEntry | table POSItemCurrentQuantitySysEntry | pos-app | POS Item Current Quantity Sys Entry | 
+POS.POSItemSection | table POSItemSection | pos-app | Item Section | قسم صنف
+POS.POSItemSize | table POSItemSize | pos-app | Item Size | مقاس صنف
+POS.POSLegalEntity | table POSLegalEntity | pos-app | Legal Entity | شركة
+POS.POSLocation | table POSLocation | pos-app | Locator | موقع
+POS.POSOrderReservation | table POSOrderReservation | pos-app | POS Order Reservation | سند حجز اوردر نقاط بيع
+POS.POSPaymentMethod | table POSPaymentMethod | pos-app | Payment Method | طريقة دفع
+POS.POSPaymentToRegistery | table POSPaymentToRegistery | pos-app | POS Payment | مصروف نقاط البيع
+POS.POSPricingRange | table POSPricingRange | pos-app | Pricing Range | مدى تطبيق الأسعار
+POS.POSPricingRangeExcludedInvoiceLine | table POSPricingRangeExcludedInvoiceLine | pos-app | POS Pricing Range Excluded Invoice Line | 
+POS.POSPricingRangeExcludedItemLine | table POSPricingRangeExcludedItemLine | pos-app | POS Pricing Range Excluded Item Line | 
+POS.POSPricingRangeIncludedInvoiceLine | table POSPricingRangeIncludedInvoiceLine | pos-app | POS Pricing Range Included Invoice Line | 
+POS.POSPricingRangeIncludedItemLine | table POSPricingRangeIncludedItemLine | pos-app | POS Pricing Range Included Item Line | 
+POS.POSReceiptFromRegistery | table POSReceiptFromRegistery | pos-app | POS Receipt | مقبوض نقاط البيع
+POS.POSRegisterContactInfoLine | table POSRegisterContactInfoLine | pos-app | POS Register Contact Info Line | 
+POS.POSRegistery | table POSRegistery | pos-app | Register | ماكينة
+POS.POSRegisteryFixedFavouriteLine | table POSRegisteryFixedFavouriteLine | pos-app | POS Registery Fixed Favourite Line | 
+POS.POSRegisteryUserLine | table POSRegisteryUserLine | pos-app | POS Registery User Line | 
+POS.POSReportDefinition | table POSReportDefinition | pos-app | Report Definition | تعريف تقرير
+POS.POSReturnReason | table POSReturnReason | pos-app | Nama POS Return Reason | سبب الإرجاع
+POS.POSSafeDeposite | table POSSafeDeposite | pos-app | Safe Deposit | خزينة
+POS.POSSalesInvoice | table POSSalesInvoice | pos-app | POS Sales Invoice | فاتورة مبيعات نقاط البيع
+POS.POSSalesOffers | table POSSalesOffers | pos-app | Sales Offer | عرض
+POS.POSSalesPriceClassifier1 | table POSSalesPriceClassifier1 | pos-app | Sales Price Classifier 1 | محدد سعر مبيعات 1
+POS.POSSalesPriceClassifier2 | table POSSalesPriceClassifier2 | pos-app | Sales Price Classifier 2 | محدد سعر مبيعات 2
+POS.POSSalesPriceClassifier3 | table POSSalesPriceClassifier3 | pos-app | Sales Price Classifier 3 | محدد سعر مبيعات 3
+POS.POSSalesPriceClassifier4 | table POSSalesPriceClassifier4 | pos-app | Sales Price Classifier 4 | محدد سعر مبيعات 4
+POS.POSSalesPriceClassifier5 | table POSSalesPriceClassifier5 | pos-app | Sales Price Classifier 5 | محدد سعر مبيعات 5
+POS.POSSalesPriceList | table POSSalesPriceList | pos-app | Price List | قائمة أسعار
+POS.POSSalesReplacement | table POSSalesReplacement | pos-app | POS Sales Replacement | استبدال مبيعات نقاط البيع
+POS.POSSalesReturn | table POSSalesReturn | pos-app | POS Sales Return | مردود نقاط البيع
+POS.POSScrapDoc | table POSScrapDoc | pos-app | Scrap Document | مستند الهوالك
+POS.POSSector | table POSSector | pos-app | Sector | قطاع
+POS.POSSecurity | table POSSecurity | pos-app | POS Security Profile | صلاحيات نقاط البيع
+POS.POSShift | table POSShift | pos-app | POS Shift Opening | فتح وردية
+POS.POSShiftClose | table POSShiftClose | pos-app | POS Shift Closing | غلق وردية
+POS.POSShiftOpen | table POSShiftOpen | pos-app | POS Shift Opening | فتح وردية
+POS.POSShortfallsDoc | table POSShortfallsDoc | pos-app | Shortfalls Document | مستند النواقص
+POS.POSStockReceipt | table POSStockReceipt | pos-app | POS Stock Receipt | توريد نقاط البيع
+POS.POSStockTakingDetailsDoc | table POSStockTakingDetailsDoc | pos-app | Point of Sale Stock Taking Details Document | لجنة جرد نقط بيع
+POS.POSStockTransferReq | table POSStockTransferReq | pos-app | POS Stock Transfer Request | طلب تحويل مخزني نقاط البيع
+POS.POSTable | table POSTable | pos-app | Table | طاولة نقاط البيع
+POS.POSTaxPlan | table POSTaxPlan | pos-app | Tax Plan | سياسة الضريبة
+POS.POSTranslationOverrider | table POSTranslationOverrider | pos-app | Translation Overrider | تغيير ترجمة
+POS.POSUnit | table POSUnit | pos-app | UOM | وحدة قياس
+POS.POSUser | table POSUser | pos-app | User | مستخدم
+POS.POSUserFingerprint | table POSUserFingerprint | pos-app | User Fingerprints | بصمات المستخدم
+POS.POSVendor | table POSVendor | pos-app | Supplier | مورد
+POS.POSWarehouse | table POSWarehouse | pos-app | Warehouse | مخزن
+POS.PosAddressRegion | table PosAddressRegion | pos-app | Address Region | منطقة
+POS.PosCancelReservation | table PosCancelReservation | pos-app | POS Cancel Reservation | سند إلغاء حجز اوردر نقاط بيع
+POS.PosDefaultsTemplate | table PosDefaultsTemplate | pos-app | Pos Defaults Template | قالب قيم افتراضية لنقاط البيع
+POS.PosDeliveryCost | table PosDeliveryCost | pos-app | POS Delivery Cost | تكاليف خدمة توصيل نقاط البيع
+POS.PosDocCategory | table PosDocCategory | pos-app | Record Category | تصنيف سجل
+POS.PosFieldAllowedValues | table PosFieldAllowedValues | pos-app | Pos Field Allowed Values | 
+POS.PosItemAdditionalItems | table PosItemAdditionalItems | pos-app | POS Item Additional Items | الأصناف الإضافية للصنف في نقاط البيع
+POS.PosMinCharge | table PosMinCharge | pos-app | Pos Minimum Charge Settings | إعدادات الحد الأدنى للطلب في نقاط البيع
+POS.PosPGWMethodGroup | table PosPGWMethodGroup | pos-app | Payment Gateway Method Group | Payment Gateway Method Group
+POS.PosPaymentTerminal | table PosPaymentTerminal | pos-app | Payment Terminal | Payment Terminal
+POS.PosPoleDisplaySpecs | table PosPoleDisplaySpecs | pos-app | Pos Pole Display Specs | خصائص ال Pole Display لنقاط البيع
+POS.PosRequiredFields | table PosRequiredFields | pos-app | Pos Required Fields | الحقول المطلوبة لنقاط البيع
+POS.PosRevisionFile | table PosRevisionFile | pos-app | Pos Revision File | 
+POS.PosTableEntry | table PosTableEntry | pos-app | Pos Table Entry | 
+POS.PosTempDocument | table PosTempDocument | pos-app | Pos Temp Document | 
+POS.Shortcuts | table Shortcuts | pos-app | Nama POS Shortcuts | اختصارات نقطة البيع
+POSCancelReservationGridLine | table POSCancelReservationGridLine | system-tables | POS Cancel Reservation Grid Line | 
+POSCancelReservationMainLine | table POSCancelReservationMainLine | system-tables | POS Cancel Reservation Main Line | 
+POSCancelReservationOtherLine | table POSCancelReservationOtherLine | system-tables | POS Cancel Reservation Other Line | 
+POSCashDrawer | table POSCashDrawer | namapos | POS Cash Drawer | جرد
+POSCustomerFieldLine | table POSCustomerFieldLine | system-tables | POS Customer Field Line | 
+POSCustomerPhoneCountryCodeLine | table POSCustomerPhoneCountryCodeLine | system-tables | POS Customer Phone Country Code Line | 
+POSFavProcedureLine | table POSFavProcedureLine | system-tables | POS Fav Procedure Line | 
+POSFilterDimensionsLine | table POSFilterDimensionsLine | system-tables | POS Filter Dimensions Line | 
+POSOnlineOrderEntry | table POSOnlineOrderEntry | system-tables | POS Online Order Entry | 
+POSOrderReservationGridLine | table POSOrderReservationGridLine | system-tables | POS Order Reservation Grid Line | 
+POSOrderReservationMainLine | table POSOrderReservationMainLine | system-tables | POS Order Reservation Main Line | 
+POSOrderReservationOtherLine | table POSOrderReservationOtherLine | system-tables | POS Order Reservation Other Line | 
+POSPaymentToRegister | table POSPaymentToRegister | namapos | POS Payment | مصروف نقاط البيع
+POSReadQueue | table POSReadQueue | system-tables | POS Read Queue | رسائل بيانات نما
+POSReadQueueUpdater | table POSReadQueueUpdater | system-tables | POS Read Queue Updater | 
+POSReceiptFromRegister | table POSReceiptFromRegister | namapos | POS Receipt | مقبوض نقاط البيع
+POSReplacementGridLine | table POSReplacementGridLine | system-tables | POS Replacement Grid Line | 
+POSReplacementMainLine | table POSReplacementMainLine | system-tables | POS Replacement Main Line | 
+POSReplacementOtherLine | table POSReplacementOtherLine | system-tables | POS Replacement Other Line | 
+POSReturnGridLine | table POSReturnGridLine | system-tables | POS Return Grid Line | 
+POSReturnMainLine | table POSReturnMainLine | system-tables | POS Return Main Line | 
+POSReturnOtherLine | table POSReturnOtherLine | system-tables | POS Return Other Line | 
+POSScrapDocGridLine | table POSScrapDocGridLine | system-tables | POS Scrap Doc Grid Line | 
+POSScrapDocMainLine | table POSScrapDocMainLine | system-tables | POS Scrap Doc Main Line | 
+POSScrapDocOtherLine | table POSScrapDocOtherLine | system-tables | POS Scrap Doc Other Line | 
+POSSecurityProfile | table POSSecurityProfile | namapos | POS Security Profile | صلاحيات نقاط البيع
+POSServiceChargeLine | table POSServiceChargeLine | system-tables | POS Service Charge Line | 
+POSShiftCloseLine | table POSShiftCloseLine | system-tables | POS Shift Close Line | 
+POSShiftClosing | table POSShiftClosing | namapos | POS Shift Closing | غلق وردية
+POSShiftOpenLine | table POSShiftOpenLine | system-tables | POS Shift Open Line | 
+POSShiftOpening | table POSShiftOpening | namapos | POS Shift Opening | فتح وردية
+POSShortfallsDocGridLine | table POSShortfallsDocGridLine | system-tables | POS Shortfalls Doc Grid Line | 
+POSShortfallsDocMainLine | table POSShortfallsDocMainLine | system-tables | POS Shortfalls Doc Main Line | 
+POSShortfallsDocOtherLine | table POSShortfallsDocOtherLine | system-tables | POS Shortfalls Doc Other Line | 
+POSStockReceiptGridLine | table POSStockReceiptGridLine | system-tables | POS Stock Receipt Grid Line | 
+POSStockReceiptMainLine | table POSStockReceiptMainLine | system-tables | POS Stock Receipt Main Line | 
+POSStockReceiptOtherLine | table POSStockReceiptOtherLine | system-tables | POS Stock Receipt Other Line | 
+POSTakingGridLine | table POSTakingGridLine | system-tables | POS Taking Grid Line | 
+POSTakingMainLine | table POSTakingMainLine | system-tables | POS Taking Main Line | 
+POSTakingOtherLine | table POSTakingOtherLine | system-tables | POS Taking Other Line | 
+POSTransferGridLine | table POSTransferGridLine | system-tables | POS Transfer Grid Line | 
+POSTransferMainLine | table POSTransferMainLine | system-tables | POS Transfer Main Line | 
+POSTransferOtherLine | table POSTransferOtherLine | system-tables | POS Transfer Other Line | 
+POSTransferWithSaveDocLine | table POSTransferWithSaveDocLine | system-tables | POS Transfer With Save Doc Line | 
+PVRequest | table PVRequest | accounting | Payment Request | طلب صرف
+PVRequestInstallmentLine | table PVRequestInstallmentLine | system-tables | PV Request Installment Line | 
+PackagingMethodFile | table PackagingMethodFile | supplychain-assembly | Packaging Method File | ملف طريقة تعبئة
+PartialAssemblyBOM | table PartialAssemblyBOM | supplychain-assembly | Partial Assembly BOM | طريقة تجميع جزئية
+PartialSalaryPayment | table PartialSalaryPayment | humanresource-payroll | Partial Salary Payment | ملف صرف راتب جزئي
+PartitionedCostReqInfo | table PartitionedCostReqInfo | system-tables | Partitioned Cost Req Info | 
+Partner | table Partner | accounting | Partner | شريك
+PartnerShares | table PartnerShares | basic | Partner shares | أسهم الشركاء
+PartyEvalElementGroup | table PartyEvalElementGroup | accounting | Party Evaluation Elements Group | مجموعة نقاط تقييم جهة
+PartyEvaluation | table PartyEvaluation | accounting | Party Evaluation | تقييم جهة
+PartyEvaluationElement | table PartyEvaluationElement | accounting | Party Evaluation Element | عنصر تقييم جهة
+PayReceiptDocsSysEntry | table PayReceiptDocsSysEntry | system-tables | Pay Receipt Docs Sys Entry | 
+PaymentLinksCreationDoc | table PaymentLinksCreationDoc | basic-online-payment | Payment Links Creation Document | سند إنشاء روابط دفع
+PaymentMethod | table PaymentMethod | basic | Payment Method | طريقة دفع
+PaymentOrder | table PaymentOrder | accounting | Payment Order | أمر صرف
+PaymentScheduleTemplate | table PaymentScheduleTemplate | basic | Payment Schedule Template | نموذج جدولة الدفعات
+PaymentSubsidiaryTypeLine | table PaymentSubsidiaryTypeLine | system-tables | Payment Subsidiary Type Line | 
+PaymentTerminal | table PaymentTerminal | basic-payment-gateway | Payment Terminal | Payment Terminal
+PaymentVoucher | table PaymentVoucher | accounting | Payment Voucher | سند صرف
+PendingSystemAction | table PendingSystemAction | system-tables | Pending System Action | 
+PendingTask | table PendingTask | system-tables | Pending Task | 
+PendingTaskSchedule | table PendingTaskSchedule | system-tables | Pending Task Schedule | 
+PerformanceIndicator | table PerformanceIndicator | humanresource-payroll | Performance Indicator | مؤشر الأداء
+PerformanceMeasure | table PerformanceMeasure | humanresource-payroll | Performance Measure | قيمة مؤشر أداء
+PerformanceOptimizer | table PerformanceOptimizer | basic | Performance Optimizer | إعدادات لتحسين الأداء
+PeriodicMonthlySalesOffer | table PeriodicMonthlySalesOffer | supplychain-sales | Periodic Monthly Sales Offer | عروض المبيعات الفترية
+PeriodicMonthlySalesOfferCalc | table PeriodicMonthlySalesOfferCalc | supplychain-sales | Periodic Monthly Sales Offer Calculation | حساب عروض المبيعات الفترية
+PeriodicRewardPointsAmountSpentSysEntry | table PeriodicRewardPointsAmountSpentSysEntry | system-tables | Periodic Reward Points Amount Spent Sys Entry | 
+PeriodicRewardPointsGrantDocument | table PeriodicRewardPointsGrantDocument | basic-external-reward-points | Periodic Reward Points Grant Document | سند منح نقاط ولاء فتري
+PeriodicRewardPointsGrantDocumentEntry | table PeriodicRewardPointsGrantDocumentEntry | system-tables | Periodic Reward Points Grant Document Entry | 
+PickRules | table PickRules | supplychain-sales | Pick Rules | قواعد السحب
+PickingZone | table PickingZone | supplychain-mobile-wms | Picking Zone | منطقة التجهيز
+PickupPlan | table PickupPlan | humanresource-advanced | Pickup Plan | خط سير
+PosMinChargeLine | table PosMinChargeLine | system-tables | Pos Min Charge Line | 
+PosReturnFromInvoiceEntry | table PosReturnFromInvoiceEntry | system-tables | Pos Return From Invoice Entry | 
+PostHandoverCost | table PostHandoverCost | realestate-sales | Post Handover Cost | تكلفة ما بعد التسليم
+PostSalesOffer | table PostSalesOffer | supplychain-sales | Post Sales Offer | عرض ما بعد البيع
+PostSalesOfferClaim | table PostSalesOfferClaim | supplychain-sales | Post Sales Offer Claim | مطالبة عرض ما بعد البيع
+PostponedBankPortfolio | table PostponedBankPortfolio | accounting-banks | Postponed Bank Portfolio | حافظة بنكية مؤجلة
+PostponedPortfolioReturn | table PostponedPortfolioReturn | accounting-banks | Postponed Portfolio Return | رد حافظة بنكية مؤجلة
+PrepaidExpenseContract | table PrepaidExpenseContract | accounting-prepaid-expenses | Prepaid Expense Contract | عقد مصروف مقدم
+PrepaidExpenseItem | table PrepaidExpenseItem | accounting-prepaid-expenses | Prepaid Expense Item | بند مصروف مقدم
+PrepaidExpenseLedger | table PrepaidExpenseLedger | accounting-prepaid-expenses | Prepaid Expense Ledger | قيد استحقاق مصروف مقدم
+PrepaidExpensePayment | table PrepaidExpensePayment | accounting-prepaid-expenses | Prepaid Expense Payment | سداد مصروف مقدم
+PreventAccTransactions | table PreventAccTransactions | accounting | Prevent Transactions On Accounts Or Subsidiaries | منع الحركات على حسابات أو ذمم
+PreventUsingBatch | table PreventUsingBatch | supplychain-inventory | Prevent Using Batch | منع استخدام الشحنة
+PriceVotingDoc | table PriceVotingDoc | supplychain-sales | Price Voting Document | مستند التصويت على الأسعار
+PriceVotingFile | table PriceVotingFile | supplychain-sales | Price Voting File | ملف التصويت على الأسعار
+PricingRange | table PricingRange | supplychain-sales | Pricing Range | مدى تطبيق الأسعار
+PrintingFormWizard | table PrintingFormWizard | basic | Printing Form Wizard | أداة إنشاء نموذج طباعة
+ProcessingDoc | table ProcessingDoc | supplychain-assembly | Processing Document | سند معالجة
+ProductDelivery | table ProductDelivery | manufacturing | Product Delivery | تسليم منتج
+ProductReturn | table ProductReturn | manufacturing | Product Return | ارتجاع منتج
+ProductReturnReq | table ProductReturnReq | manufacturing | Product return request | طلب ارتجاع منتج
+ProductionExecution | table ProductionExecution | manufacturing | Production Execution | تنفيذ إنتاج
+ProductionMovementSysEntry | table ProductionMovementSysEntry | system-tables | Production Movement Sys Entry | 
+ProductionOrder | table ProductionOrder | manufacturing | Production Order | أمر إنتاج
+ProductionOrderRequest | table ProductionOrderRequest | manufacturing | Production Order Request | طلب أمر إنتاج
+ProductionSampleDoc | table ProductionSampleDoc | manufacturing | Production Sample Document | سند سحب عينة
+ProductionSysEntry | table ProductionSysEntry | system-tables | Production Sys Entry | 
+ProfitDistributationDoc | table ProfitDistributationDoc | accounting | Profits Distribution Doc | مستند توزيع أرباح
+ProformaPurchaseInvoice | table ProformaPurchaseInvoice | supplychain-purchases | Proforma Purchase Invoice | فاتورة شراء مبدئية
+ProformaSalesInvoice | table ProformaSalesInvoice | supplychain-sales | Proforma Sales Invoice | فاتورة بيع مبدئية
+ProjContrExtract | table ProjContrExtract | contracting | Project Contract Extract | مستخلص مشروع
+ProjContractExecution | table ProjContractExecution | contracting | Project Contract Execution | حصر كميات مشروع
+Project | table Project | contracting | Contracting Project | مشروع مقاولات
+ProjectAdvancePayment | table ProjectAdvancePayment | contracting | Project Advance Payment | دفعة مشروع مقدمة
+ProjectContract | table ProjectContract | contracting | Project Contract | عقد مشروع
+ProjectContractFine | table ProjectContractFine | contracting | Project Contract Fine | سند غرامة عقد مشروع
+ProjectContractUpdate | table ProjectContractUpdate | contracting | Project Contract Update | تعديل عقد مشروع
+ProjectDeliverLetter | table ProjectDeliverLetter | contracting | Project Deliver Letter | خطاب تسليم مشروع
+PseudoContractingSalesLine | table PseudoContractingSalesLine | system-tables | Pseudo Contracting Sales Line | 
+PseudoSalesLine | table PseudoSalesLine | system-tables | Pseudo Sales Line | 
+PurchaseDocumentUpdate | table PurchaseDocumentUpdate | supplychain-purchases | Purchase Document Update | تعديل سندات شراء
+PurchaseElement | table PurchaseElement | accounting | Purchase Element | بند شراء
+PurchaseForecast | table PurchaseForecast | supplychain-purchases | Purchase Forecast | موازنة المشتريات
+PurchaseInvoice | table PurchaseInvoice | supplychain-purchases | Purchase Invoice | فاتورة مشتريات
+PurchaseOrder | table PurchaseOrder | supplychain-purchases | Purchase Order | أمر شراء
+PurchaseOrderStatusChange | table PurchaseOrderStatusChange | supplychain-purchases | Purchase Order Status Change | مستند تغيير حالة أمر الشراء
+PurchasePriceComparing | table PurchasePriceComparing | supplychain-purchases | Purchase Price Comparing | مقارنة أسعار مشتريات
+PurchasePriceList | table PurchasePriceList | supplychain-purchases | Purchase Price List | قائمة أسعار المشتريات
+PurchasePriceSysLine | table PurchasePriceSysLine | system-tables | Purchase Price Sys Line | 
+PurchaseQuotation | table PurchaseQuotation | supplychain-purchases | Purchase Quotation | عرض أسعار مشتريات
+PurchaseQuotationRequest | table PurchaseQuotationRequest | supplychain-purchases | Request For Purchase Quotation | طلب عرض أسعار مشتريات
+PurchaseReturn | table PurchaseReturn | supplychain-purchases | Purchase Return | مردودات مشتريات
+PurchaseReturnReq | table PurchaseReturnReq | supplychain-purchases | Purchase Return Request | طلب مردودات مشتريات
+PurgeBatch | table PurgeBatch | system-tables | Purge Batch | 
+PurgeInformation | table PurgeInformation | system-tables | Purge Information | 
+PurgeJournal | table PurgeJournal | accounting | Purge Journal | Purge Journal
+PurgeStockReceipt | table PurgeStockReceipt | supplychain-inventory | Purge Stock Receipt | Purge Stock Receipt
+QtyTrackingTotalEntry | table QtyTrackingTotalEntry | system-tables | Qty Tracking Total Entry | 
+QtyTrackingTransactionEntry | table QtyTrackingTransactionEntry | system-tables | Qty Tracking Transaction Entry | 
+QtyTrans | table QtyTrans | system-tables | Quantity Transaction | قيود الكميات
+QualityAssuranceDoc | table QualityAssuranceDoc | supplychain-qc-qa | Quality Assurance document | سند تأكيد الجودة
+QualityAssuranceReq | table QualityAssuranceReq | supplychain-qc-qa | Quality assurance Request | طلب تأكيد جودة
+QualityCheckList | table QualityCheckList | supplychain-qc-qa | Quality Check List | قائمة تحقق جودة
+QualityControlDoc | table QualityControlDoc | supplychain-qc-qa | Quality Control | مستند فحص جودة
+QualityControlReq | table QualityControlReq | supplychain-qc-qa | Quality Control Request | طلب فحص جودة
+QuestionClassification | table QuestionClassification | supplychain-qc-qa | Question Classification | تصنيف سؤال
+QueueServiceBranch | table QueueServiceBranch | srvcenter-service-queues | Queue Service Branch | فرع خدمة طوابير
+RARentalAssetEntry | table RARentalAssetEntry | system-tables | RA Rental Asset Entry | 
+RARentalInvoice | table RARentalInvoice | srvcenter-rental-assets | Rental Asset Invoice | فاتورة حجز تأجيري
+RARentalRequest | table RARentalRequest | srvcenter-rental-assets | Rental Asset Request | طلب حجز تأجيري
+RAReservationCancel | table RAReservationCancel | srvcenter-rental-assets | Rental Asset Reservation Cancel | إلغاء حجز أصل تأجيري
+REAdditionalCost | table REAdditionalCost | realestate | RE Additional Cost | بند تكلفة استثمار عقاري
+REBankPay | table REBankPay | realestate | Pay Request For Bank | طلب صرف للبنك
+REBlock | table REBlock | realestate | Block | بلوك
+REBroker | table REBroker | realestate | Real Estate Broker | وسيط عقاري
+REBuilding | table REBuilding | realestate | RE Building | مبنى استثمار عقاري
+RECancelContract | table RECancelContract | realestate-rent | Cancel Contract | إنهاء عقد إيجار
+RECancelContractReq | table RECancelContractReq | realestate-sales | Cancel Contract Request | طلب فسخ تعاقد
+RECollectDoc | table RECollectDoc | realestate | Collect Document | سند تحصيل
+RECollectReq | table RECollectReq | realestate | Collect Request | طلب تحصيل
+RECommissionType | table RECommissionType | realestate | Real Estate Commission Type | نوع عمولة استثمار عقاري
+RECostDocument | table RECostDocument | realestate | RE Cost Document | سند تكلفة استثمار عقاري
+REEStateHandover | table REEStateHandover | realestate-sales | Estate Handover | تسليم وحدة
+REEstateAddition | table REEstateAddition | realestate | RE Estate Addition | سند تعلية عقار
+REEstateCostEntry | table REEstateCostEntry | system-tables | RE Estate Cost Entry | 
+REEstateOpeningCost | table REEstateOpeningCost | realestate | RE Estate Opening Cost | سند افتتاحي تكلفة عقار
+REExemptionDoc | table REExemptionDoc | realestate-rent | Exemption Document | سند إعفاء إيجار
+REExpenseItem | table REExpenseItem | realestate | RE Expense Item | بند مصروف استثمار عقاري
+REExpenseType | table REExpenseType | realestate | Expense Type | نوع المصروف
+REFeeType | table REFeeType | realestate | Real Estate Fee Type | نوع رسم استثمار عقاري
+REFineDoc | table REFineDoc | realestate | Real estate fine Doc | سند غرامة
+REFineDocType | table REFineDocType | realestate | Fine doc type | تصنيف الغرامة
+REFloor | table REFloor | realestate | RE Floor | طابق استثمار عقاري
+REFundFinanceAddition | table REFundFinanceAddition | realestate | RE Investment Fund Finance Addition | سند إضافة تمويل إلى صندوق الاستثمار
+REInitialSalesContract | table REInitialSalesContract | realestate-sales | Initial sales contract | عقد بيع مبدئي
+REInspectionDoc | table REInspectionDoc | realestate | Inspection Document | محضر استلام
+REInvestmentFund | table REInvestmentFund | realestate | RE Investment Fund | صندوق استثمار عقاري
+REInvestmentFundInvestor | table REInvestmentFundInvestor | system-tables | RE Investment Fund Investor | 
+REInvestmentFundInvestorTransaction | table REInvestmentFundInvestorTransaction | system-tables | RE Investment Fund Investor Transaction | 
+REInvestorExit | table REInvestorExit | realestate | RE Investor Exit | سند خروج مستثمرين
+RELand | table RELand | realestate | RE Land | قطعة أرض
+REMaintenanceAccrual | table REMaintenanceAccrual | realestate | Maintenance Accrual | إثبات استحقاق الصيانة
+REMaintenanceDepositProfit | table REMaintenanceDepositProfit | realestate | Maintenance Deposit Profit | أرباح صندوق وديعة الصيانة
+REMaintenanceDistribution | table REMaintenanceDistribution | system-tables | Maintenance Distribution | توزيع تكلفة الصيانة
+REMaintenanceExpense | table REMaintenanceExpense | realestate | Maintenance Expense | مصروف صيانة
+REMaintenanceExpenseRequest | table REMaintenanceExpenseRequest | realestate | RE Maintenance Expense Request | طلب مصروف صيانة
+REMaintenanceFund | table REMaintenanceFund | realestate | Maintenance Fund | صندوق الصيانة العقاري
+REMultiRentContract | table REMultiRentContract | realestate-rent | Multi rent contract doc | سند عقود مجمعة
+REOpeningRentContract | table REOpeningRentContract | realestate-rent | Opening rent contract | عقد إيجار افتتاحي
+REOpeningSales | table REOpeningSales | realestate-sales | Opening sales doc | عقد بيع افتتاحي
+REOwner | table REOwner | realestate | Owner | مالك - مشتري
+REOwnerPay | table REOwnerPay | realestate | Pay Request For Owner | طلب صرف للمالك
+REOwnerShipTransfer | table REOwnerShipTransfer | realestate | Ownership Transfer Document | سند تحويل ملكية
+REProject | table REProject | realestate | RE Project | مشروع استثمار عقاري
+REPurchaseContract | table REPurchaseContract | realestate | Estate Purchase Contract | عقد شراء عقار
+REPurchaseValueAndRevaluationEntry | table REPurchaseValueAndRevaluationEntry | system-tables | RE Purchase Value And Revaluation Entry | 
+RERentContract | table RERentContract | realestate-rent | Rent Contract | عقد إيجار
+RERentInstallmentLedger | table RERentInstallmentLedger | realestate-rent | Rent Installment Ledger | قيد إثبات استحقاق قسط إيجار
+RERentOffer | table RERentOffer | realestate-rent | Rent offer | عرض سعر إيجار
+RERentOfferCancel | table RERentOfferCancel | realestate-rent | Rent offer Cancel | إلغاء حجز عرض سعر إيجار
+RERentalUnit | table RERentalUnit | realestate | Rental Unit | وحدة استثمار عقاري
+RERentalUnitMovement | table RERentalUnitMovement | system-tables | RE Rental Unit Movement | 
+RERentalunitsalesLine | table RERentalunitsalesLine | system-tables | RE Rentalunitsales Line | 
+REReservationDoc | table REReservationDoc | realestate | RE Reservation document | مستند حجز استثمار عقاري
+REReservationDocCancel | table REReservationDocCancel | realestate | RE Reservation Document Cancel | سند إلغاء حجز استثمار عقاري
+REReservationEntry | table REReservationEntry | system-tables | RE Reservation Entry | 
+REReturnPaymentDoc | table REReturnPaymentDoc | realestate-sales | RE Return Payment Document | سند سداد عائد
+RERevaluationDoc | table RERevaluationDoc | realestate | Estate Revaluation Document | سند إعادة تقييم عقارات
+RESalesDoc | table RESalesDoc | realestate-sales | Sales Contract | عقد بيع
+RESalesOffer | table RESalesOffer | realestate-sales | RE Sales offer | عرض سعر بيع
+RESalesPaymentMethod | table RESalesPaymentMethod | realestate-sales | RE Sales Payment Method | نموذج دفع بيع عقار
+RESalesPriceList | table RESalesPriceList | realestate-sales | Sales Price List | قائمة أسعار استثمار عقاري
+RESquare | table RESquare | realestate | Square | مربع
+REStandardTermsConditions | table REStandardTermsConditions | realestate | RE Standard Terms And Conditions | بنود تعاقد قياسية
+RESysEntry | table RESysEntry | system-tables | RE Sys Entry | 
+RETempReservation | table RETempReservation | realestate-sales | Temporary Reservation | حجز مؤقت
+REUnitGroup | table REUnitGroup | realestate | RE Unit group | وحدة مجمعة
+REUnitModel | table REUnitModel | realestate | Unit Model | نموذج وحدة
+REWaiverDoc | table REWaiverDoc | realestate-sales | Waiver Document | سند تنازل عن ملكية
+RVRequest | table RVRequest | accounting | Receipt Request | طلب قبض
+RackQuantities | table RackQuantities | supplychain-inventory | Rack Quantities | كميات بالأرفف
+RawMaterialChangeDoc | table RawMaterialChangeDoc | manufacturing | Raw Material Change | تغيير خامة
+RawMaterialIssue | table RawMaterialIssue | manufacturing | Raw Materials Issue | صرف مواد خام
+RawMaterialIssueReq | table RawMaterialIssueReq | manufacturing | Raw material issue request | طلب صرف مواد خام
+RawMaterialReturn | table RawMaterialReturn | manufacturing | Raw Materials Return | ارتجاع مواد خام
+RawMaterialReturnReq | table RawMaterialReturnReq | manufacturing | Raw material return request | طلب ارتجاع مواد خام
+RealEstateTaxPlan | table RealEstateTaxPlan | system-tables | Real Estate Tax Plan | 
+RecallCampaign | table RecallCampaign | srvcenter | Recall Campaign | حملة استدعاء
+ReceiptAdditionalCost | table ReceiptAdditionalCost | supplychain-inventory | Receipt Additional Cost | تكاليف استلام إضافية
+ReceiptBook | table ReceiptBook | basic | Receipt Book | دفتر إيصالات
+ReceiptInspection | table ReceiptInspection | supplychain-inventory | Stock Receipt Inspection | فحص توريد مخزني
+ReceiptOrder | table ReceiptOrder | accounting | Receipt Order | أمر قبض
+ReceiptPaper | table ReceiptPaper | basic | Receipt Paper | إيصال
+ReceiptStockTransfer | table ReceiptStockTransfer | supplychain-inventory | Receipt Stock Transfer | استلام تحويل مخزني
+ReceiptSubsidiaryTypeLine | table ReceiptSubsidiaryTypeLine | system-tables | Receipt Subsidiary Type Line | 
+ReceiptVoucher | table ReceiptVoucher | accounting | Receipt Voucher | سند قبض
+RecuringDocument | table RecuringDocument | basic | Recurring Document | ملف مستندات دورية
+RegenSalaryDocsAllowedStatus | table RegenSalaryDocsAllowedStatus | system-tables | Regen Salary Docs Allowed Status | 
+RegenSalarySheetsAllowedStatus | table RegenSalarySheetsAllowedStatus | system-tables | Regen Salary Sheets Allowed Status | 
+RegulationArticle | table RegulationArticle | auditing | Regulation Article | مادة لائحة
+RegulationChapter | table RegulationChapter | auditing | Regulation Chapter | فصل لائحة
+RegulationCirculars | table RegulationCirculars | auditing | Regulation Circular | تعميم لائحة
+RegulationLaw | table RegulationLaw | auditing | Regulation Law | لائحة قانون
+RelocateReason | table RelocateReason | humanresource-advanced | Relocate Reason | سبب نقل
+Remark | table Remark | basic | Remark | ملاحظة
+RemarkType | table RemarkType | basic | Remark Type | نوع ملاحظة
+RemarkType2 | table RemarkType2 | basic | Remark Type 2 | نوع ملاحظة 2
+RemarkType3 | table RemarkType3 | basic | Remark Type 3 | نوع ملاحظة 3
+RemarkType4 | table RemarkType4 | basic | Remark Type 4 | نوع ملاحظة 4
+RemarkType5 | table RemarkType5 | basic | Remark Type 5 | نوع ملاحظة 5
+RentalAsset | table RentalAsset | srvcenter-rental-assets | Rental Asset | أصل تأجيري
+RentalAssetClassification | table RentalAssetClassification | srvcenter-rental-assets | Rental Asset Classification | تصنيف أصل تأجيري
+ReplicationSite | table ReplicationSite | basic | Replication Site | موقع تكرار
+ReplicationStatistics | table ReplicationStatistics | system-tables | Replication Statistics | 
+ReportDefinition | table ReportDefinition | basic | Report Definition | تعريف تقرير
+ReportGroup | table ReportGroup | basic | Report Group | مجموعة تقارير
+ReportLog | table ReportLog | system-tables | Report Log | 
+ReportStyle | table ReportStyle | basic | Report Style | Report Style
+ReportWizard | table ReportWizard | basic | Report Wizard | أداة إنشاء تقرير
+RequiredFields | table RequiredFields | basic | Required Fields | الحقول المطلوبة
+ReservationCancellationDoc | table ReservationCancellationDoc | supplychain-sales | Reservation Cancellation Document | سند إلغاء حجز
+ReservationDocument | table ReservationDocument | supplychain-sales | Reservation Document | سند حجز
+ReservationTrans | table ReservationTrans | system-tables | Reservation Trans | Reservation Trans
+ResidenceRenewReq | table ResidenceRenewReq | humanresource-gulf-visa | Residence Renew Request | طلب تجديد إقامة
+Resource | table Resource | supplychain | Resource | مورد تشغيل
+ResourceVoucher | table ResourceVoucher | manufacturing | Resource Voucher | سند موارد
+Responsibility | table Responsibility | basic |  Responsibility |  مسئولية
+ReverseRedeemAmountDoc | table ReverseRedeemAmountDoc | basic-external-reward-points | Reverse Redeem Amount Document | إلغاء عملية صرف المكافأة
+RevisionCase | table RevisionCase | system-tables | Revision Case | 
+RevisionDoc | table RevisionDoc | basic | Revision Document | مستند مراجعة
+RewardAndPenaltieDocument | table RewardAndPenaltieDocument | humanresource-payroll | (Reward / Penalty) Document | سند مكافأة/جزاء
+RewardAndPenalty | table RewardAndPenalty | humanresource-payroll | Reward / Penalty | نوع مكافأة / جزاء
+RewardPointRedeemSysEntry | table RewardPointRedeemSysEntry | system-tables | Reward Point Redeem Sys Entry | 
+RewardPointTransactionSysEntry | table RewardPointTransactionSysEntry | system-tables | Reward Point Transaction Sys Entry | 
+RewardPointsOpening | table RewardPointsOpening | basic-external-reward-points | Reward Points Opening | سند افتتاحي نقاط ولاء
+RewardPointsRestriction | table RewardPointsRestriction | basic-external-reward-points | Reward Points Restriction | منع احتساب أو صرف نقاط الولاء
+RewardRedeemDetailedSysEntry | table RewardRedeemDetailedSysEntry | system-tables | Reward Redeem Detailed Sys Entry | 
+Routing | table Routing | manufacturing | Routing | عملية تشغيل
+SCBox | table SCBox | system-tables | SC Box | 
+SCDocSecondSerial | table SCDocSecondSerial | system-tables | SC Doc Second Serial | 
+SCDocSerial | table SCDocSerial | system-tables | SC Doc Serial | 
+SCMeasuresFactorsLine | table SCMeasuresFactorsLine | system-tables | SC Measures Factors Line | 
+SFDARSDDocStatus | table SFDARSDDocStatus | system-tables | SFDA RSD Document Status | حالة المستند في هيئة تتبع الدواء
+SFDARSDIncomingDispatch | table SFDARSDIncomingDispatch | system-tables | SFDA RSD Incoming Dispatch | شحنة واردة من مورد (تتبع الأدوية)
+SFDARSDLineError | table SFDARSDLineError | system-tables | SFDA RSD Line Result | نتيجة تتبع الأدوية على مستوى الصنف
+SFDARSDReportTask | table SFDARSDReportTask | system-tables | SFDARSD Report Task | 
+SIAllocation | table SIAllocation | srvcenter-subitems | Car Allocation | تخصيص سيارة
+SIAllocationCancel | table SIAllocationCancel | srvcenter-subitems | Car Allocation Cancel | إلغاء تخصيص سيارة
+SIBankEmployee | table SIBankEmployee | srvcenter-insurance-and-installments | Bank Employee | موظف بنك
+SICustomerInsurancePolicy | table SICustomerInsurancePolicy | srvcenter-insurance-and-installments | Car Insurance Policy | وثيقة تأمين سيارة
+SIFinalDelivery | table SIFinalDelivery | srvcenter-subitems | Car Final Delivery | تسليم سيارة نهائي
+SIFinalDeliveryCancel | table SIFinalDeliveryCancel | srvcenter-subitems | Car Final Delivery Cancel | إلغاء تسليم سيارة نهائي
+SIInstallmentProgram | table SIInstallmentProgram | srvcenter-insurance-and-installments | Car Installment Program | برنامج تقسيط سيارة
+SIInstallmentQuotation | table SIInstallmentQuotation | srvcenter-insurance-and-installments | Car Installment Quotation | عرض سعر تقسيط سيارة
+SIInsurancePolicyCancellation | table SIInsurancePolicyCancellation | srvcenter-insurance-and-installments | Car Insurance Policy Cancellation | إلغاء وثيقة تأمين سيارة
+SIInsurancePolicyDelivery | table SIInsurancePolicyDelivery | srvcenter-insurance-and-installments | Car Insurance Policy Delivery | تسليم وثيقة تأمين سيارة
+SIInsurancePolicyDeliveryCancel | table SIInsurancePolicyDeliveryCancel | srvcenter-insurance-and-installments | Car Insurance Policy Delivery Cancellation | إلغاء تسليم وثيقة تأمين سيارة
+SIInsurancePolicyEntry | table SIInsurancePolicyEntry | system-tables | SI Insurance Policy Entry | 
+SIInsurancePolicyOrder | table SIInsurancePolicyOrder | srvcenter-insurance-and-installments | Insurance Policy Issuance Order | أمر إصدار وثيقة تأمين
+SIInsurancePolicyPeriodAdjustment | table SIInsurancePolicyPeriodAdjustment | srvcenter-insurance-and-installments | Car Insurance Policy Period Adjustment | تعديل فترة وثيقة تأمين سيارة
+SIInsurancePolicyReceipt | table SIInsurancePolicyReceipt | srvcenter-insurance-and-installments | Car Insurance Policy Receipt | استلام وثيقة تأمين سيارة
+SIInsurancePolicyReceiptCancel | table SIInsurancePolicyReceiptCancel | srvcenter-insurance-and-installments | Car Insurance Policy Receipt Cancellation | إلغاء استلام وثيقة تأمين سيارة
+SIInsurancePolicyRenewal | table SIInsurancePolicyRenewal | srvcenter-insurance-and-installments | Car Insurance Policy Renewal | تجديد وثيقة تأمين سيارة
+SIInsurancePolicyValueAdjustment | table SIInsurancePolicyValueAdjustment | srvcenter-insurance-and-installments | Car Insurance Policy Value Adjustment | تعديل قيمة وثيقة تأمين سيارة
+SIInsuranceProgram | table SIInsuranceProgram | srvcenter-insurance-and-installments | Car Insurance Program | برنامج تأمين سيارة
+SIInsurancePurchaseInvoice | table SIInsurancePurchaseInvoice | srvcenter-insurance-and-installments | Car Insurance Policy Purchase Invoice | فاتورة شراء وثيقة تأمين سيارة
+SIInsurancePurchaseReturn | table SIInsurancePurchaseReturn | srvcenter-insurance-and-installments | Car Insurance Policy Purchase Return | مرتجع شراء وثيقة تأمين سيارة
+SIProformaPurchaseInvoice | table SIProformaPurchaseInvoice | srvcenter-subitems | Car Proforma Purchase Invoice | فاتورة مشتريات سيارة مبدئية
+SIProformaSalesInvoice | table SIProformaSalesInvoice | srvcenter-subitems | Car Proforma Sales Invoice | فاتورة مبيعات سيارة مبدئية
+SIPurchaseInvoice | table SIPurchaseInvoice | srvcenter-subitems | Car Purchase Invoice | فاتورة شراء سيارة
+SIPurchaseOrder | table SIPurchaseOrder | srvcenter-subitems | Car Purchase Order | أمر شراء سيارة
+SIPurchaseReturn | table SIPurchaseReturn | srvcenter-subitems | Car Purchase Return | مردود مشتريات سيارة
+SIReceipt | table SIReceipt | srvcenter-subitems | Car Receipt | توريد سيارة
+SIReceiptCancel | table SIReceiptCancel | srvcenter-subitems | Car Receipt Cancel | إلغاء توريد سيارة
+SISalesApproval | table SISalesApproval | srvcenter-subitems | Car Sales Approval | اعتماد بيع سيارة
+SISalesInvGeneratedDocsLine | table SISalesInvGeneratedDocsLine | system-tables | SI Sales Inv Generated Docs Line | 
+SISalesInvoice | table SISalesInvoice | srvcenter-subitems | Car Sales Invoice | فاتورة مبيعات سيارة
+SISalesOrder | table SISalesOrder | srvcenter-subitems | Car Sales Order | أمر بيع سيارة
+SISalesOrderCancel | table SISalesOrderCancel | srvcenter-subitems | Car Sales Order Cancel | إلغاء أمر بيع سيارة
+SISalesQuotation | table SISalesQuotation | srvcenter-subitems | Car Sales Quotation | عرض أسعار سيارة
+SISalesQuotationReq | table SISalesQuotationReq | srvcenter-subitems | Car Sales Quotation Request | طلب عرض أسعار سيارة
+SISalesReturn | table SISalesReturn | srvcenter-subitems | Car Sales Return | مردود مبيعات سيارة
+SITrafficLetter | table SITrafficLetter | srvcenter-subitems | Car Traffic Letter | خطاب مرور سيارة
+SITrafficLetterCancel | table SITrafficLetterCancel | srvcenter-subitems | Car Traffic Letter Cancel | إلغاء خطاب مرور سيارة
+SITrafficLetterReq | table SITrafficLetterReq | srvcenter-subitems | Car Traffic Letter Request | طلب خطاب مرور سيارة
+SITrafficLetterReqCancel | table SITrafficLetterReqCancel | srvcenter-subitems | Car Traffic Letter Request Cancel | إلغاء طلب خطاب مرور سيارة
+SMFInitialOperationDoc | table SMFInitialOperationDoc | crm | SMF Initial Operation Document | مستند العمليات المبدئية
+SMFProblemDeclarationDoc | table SMFProblemDeclarationDoc | crm | SMF Problem Declaration Document | مستند التصريح بمشكلة
+SMFSolutionSuggestionDoc | table SMFSolutionSuggestionDoc | crm | SMF Solution Suggestion Document | مستند اقتراح حل
+STCLoyaltyPointsRewardEntry | table STCLoyaltyPointsRewardEntry | system-tables | STC Loyalty Points Reward Entry | 
+SWInvItemTrans | table SWInvItemTrans | system-tables | SW Inv Item Trans | 
+SWMatchedInvItemTrans | table SWMatchedInvItemTrans | system-tables | SW Matched Inv Item Trans | 
+SWQuentityReprocessReq | table SWQuentityReprocessReq | system-tables | SW Quentity Reprocess Req | 
+SafeDeposite | table SafeDeposite | basic | Safe Deposit | خزينة
+SalaryBlockDocument | table SalaryBlockDocument | humanresource-payroll | Salary Block | حجب راتب موظف
+SalaryBlockRule | table SalaryBlockRule | humanresource-payroll | Salary Block Rule | قاعدة حجب مرتب
+SalaryComponent | table SalaryComponent | humanresource-payroll | Salary Component | مفرد راتب
+SalaryComponentGroup | table SalaryComponentGroup | humanresource-payroll | Salary Component Group | مجموعة مفردات راتب
+SalaryComponentType | table SalaryComponentType | humanresource-payroll | Salary Component Type | نوع المفرد
+SalaryDetailSysEntry | table SalaryDetailSysEntry | system-tables | Salary Detail Sys Entry | 
+SalaryDocument | table SalaryDocument | humanresource-payroll | Salary Document | سند الراتب
+SalaryGenerationRange | table SalaryGenerationRange | humanresource-payroll | Salary Generation Range | مجال إصدار الرواتب
+SalarySheet | table SalarySheet | humanresource-payroll | Salary Sheet | سجل الرواتب
+SalarySheetLine | table SalarySheetLine | system-tables | Salary Sheet Line Ref | 
+SalarySheetTermLine | table SalarySheetTermLine | system-tables | Salary Sheet Term Line | 
+SalaryStructure | table SalaryStructure | humanresource-payroll | Salary Structure | هيكل راتب
+SalaryUnBlockDocument | table SalaryUnBlockDocument | humanresource-payroll | Salary Unblock | إلغاء حجب راتب
+SalasaRequestLog | table SalasaRequestLog | system-tables | Salasa Request Log | 
+SalesCouponsCodingMethod | table SalesCouponsCodingMethod | supplychain-sales | Sales Coupons Coding Method | طريقة تكويد قسائم البيع
+SalesForecast | table SalesForecast | supplychain-sales | Sales Forecast | موازنة المبيعات
+SalesInvoice | table SalesInvoice | supplychain-sales | Sales Invoice | فاتورة مبيعات
+SalesManUpdateDocument | table SalesManUpdateDocument | supplychain-sales | Sales Man Update Document | سند تحديث مندوب المبيعات
+SalesOffers | table SalesOffers | supplychain-sales | Sales Offer | عرض
+SalesOrder | table SalesOrder | supplychain-sales | Sales Order | أمر بيع
+SalesOrderCouponSysEntry | table SalesOrderCouponSysEntry | system-tables | Sales Order Coupon Sys Entry | 
+SalesOrderReturn | table SalesOrderReturn | supplychain-sales | Sales Order Return | مردود أمر بيع
+SalesOrderReturnRequest | table SalesOrderReturnRequest | supplychain-sales | Sales Order Return Request | طلب مردود أمر بيع
+SalesPoints | table SalesPoints | supplychain-sales | Sales Points | نقط المبيعات
+SalesPriceClassifier1 | table SalesPriceClassifier1 | basic | Sales Price Classifier 1 | محدد سعر مبيعات 1
+SalesPriceClassifier2 | table SalesPriceClassifier2 | basic | Sales Price Classifier 2 | محدد سعر مبيعات 2
+SalesPriceClassifier3 | table SalesPriceClassifier3 | basic | Sales Price Classifier 3 | محدد سعر مبيعات 3
+SalesPriceClassifier4 | table SalesPriceClassifier4 | basic | Sales Price Classifier 4 | محدد سعر مبيعات 4
+SalesPriceClassifier5 | table SalesPriceClassifier5 | basic | Sales Price Classifier 5 | محدد سعر مبيعات 5
+SalesPriceInPoints | table SalesPriceInPoints | supplychain-sales | Price List In Points | قوائم الأسعار بالنقاط
+SalesPriceList | table SalesPriceList | supplychain-sales | Price List | قائمة أسعار
+SalesPriceSysLine | table SalesPriceSysLine | system-tables | Sales Price Sys Line | 
+SalesQuotation | table SalesQuotation | supplychain-sales | Sales Quotation | عرض أسعار
+SalesQuotationRequest | table SalesQuotationRequest | supplychain-sales | Request For Sales Quotation | طلب عرض أسعار
+SalesReplacement | table SalesReplacement | supplychain-sales | Sales Replacement | سند استبدال مبيعات
+SalesReplacementReq | table SalesReplacementReq | supplychain-sales | Sales Replacement Request | طلب استبدال مبيعات
+SalesReturn | table SalesReturn | supplychain-sales | Sales Return | مردودات مبيعات
+SalesReturnRequest | table SalesReturnRequest | supplychain-sales | Sales Return Request | طلب مردودات مبيعات
+SalesStandardTerm | table SalesStandardTerm | basic | Sales Standard Term | بند بيع قياسي
+SavedBusinessRequest | table SavedBusinessRequest | system-tables | Saved Business Request | 
+SavedEntityRequest | table SavedEntityRequest | system-tables | Saved Entity Request | 
+Scenario | table Scenario | manufacturing-mrp | Scenario | سيناريو
+ScrapReceipt | table ScrapReceipt | manufacturing | Scrap Receipt | استلام تالف
+Season | table Season | supplychain-sales | Season | موسم
+Sector | table Sector | basic | Sector | قطاع
+SectorParentLine | table SectorParentLine | system-tables | Sector Parent Line | 
+SentEntityToAnotherServerSysEntry | table SentEntityToAnotherServerSysEntry | system-tables | Sent Entity To Another Server Sys Entry | 
+SequenceEntity | table SequenceEntity | system-tables | Sequence Entity | 
+ServiceItemBOM | table ServiceItemBOM | supplychain-gjo | Service Item BOM | تفاصيل التشغيل
+ShipmentDeliveryLine | table ShipmentDeliveryLine | system-tables | Shipment Delivery Line | 
+ShippingPort | table ShippingPort | frm | Shipping Port | ميناء شحن
+ShortCutsDefinition | table ShortCutsDefinition | basic | Shortcuts Definition | تعريف اختصارات
+SiteOutMessage | table SiteOutMessage | system-tables | Site Out Message | 
+SpecialResponsible | table SpecialResponsible | basic | Special Responsible | مسئول مخصص
+Sponsor | table Sponsor | basic | Sponsor | كفيل
+SrvCAppointmentsSysEntry | table SrvCAppointmentsSysEntry | system-tables | Srv C Appointments Sys Entry | 
+SrvCAttendance | table SrvCAttendance | srvcenter | Service Center Attendance | حضور / انصراف مركز الخدمة
+SrvCExternalRepair | table SrvCExternalRepair | srvcenter | External Repair | مستند إصلاح خارجي
+SrvCGatePass | table SrvCGatePass | srvcenter | Service Center Gate Pass | تصريح عبور البوابة
+SrvCInspectionDoc | table SrvCInspectionDoc | srvcenter | Product Inspection Document | سند فحص و استلام
+SrvCInspectionPoint | table SrvCInspectionPoint | srvcenter | Inspection Point | نقطة فحص
+SrvCInspectionTemplate | table SrvCInspectionTemplate | srvcenter | Inspection Template | قالب فحص
+SrvCJobEstimation | table SrvCJobEstimation | srvcenter | Job Estimation | مقايسة
+SrvCJobEstimationUpdate | table SrvCJobEstimationUpdate | srvcenter | Estimation Update | تعديل مقايسة
+SrvCJobOrder | table SrvCJobOrder | srvcenter | Service Center Job Order | أمر شغل
+SrvCJobOrderClosing | table SrvCJobOrderClosing | srvcenter | Job Order Closing | إغلاق أمر شغل
+SrvCJobOrderStatusEntry | table SrvCJobOrderStatusEntry | system-tables | Srv C Job Order Status Entry | 
+SrvCKiloMetrage | table SrvCKiloMetrage | srvcenter | Kilo Metrage | سجل قراءة العداد
+SrvCLoadingTable | table SrvCLoadingTable | srvcenter | Loading Table | جدول تحميل
+SrvCOperation | table SrvCOperation | srvcenter | Service Center Operation | خدمة
+SrvCOperationClassification | table SrvCOperationClassification | srvcenter | Standard Operation Classification | تصنيف خدمة
+SrvCProduct | table SrvCProduct | srvcenter | Product | منتج
+SrvCProductLastService | table SrvCProductLastService | system-tables | Srv C Product Last Service | 
+SrvCProductLastServiceTrans | table SrvCProductLastServiceTrans | system-tables | Srv C Product Last Service Trans | 
+SrvCProductStatusEntry | table SrvCProductStatusEntry | system-tables | Srv C Product Status Entry | 
+SrvCProductTaskOpeningDoc | table SrvCProductTaskOpeningDoc | srvcenter | Product Task Opening Document | افتتاحي مهمات منتج
+SrvCProductionExecution | table SrvCProductionExecution | srvcenter | Production Review | تنفيذ أمر الشغل
+SrvCRawMaterialIssue | table SrvCRawMaterialIssue | srvcenter | Spare Parts Issue | صرف قطع غيار
+SrvCRawMaterialIssueRequest | table SrvCRawMaterialIssueRequest | srvcenter | Spare Parts Issue Request | طلب صرف قطع غيار
+SrvCServiceRequest | table SrvCServiceRequest | srvcenter | Service Request | طلب خدمة
+SrvCStation | table SrvCStation | srvcenter | Service Center Station | محطة
+SrvCTask | table SrvCTask | srvcenter | Service Center Task | المهمة
+SrvCTrip | table SrvCTrip | srvcenter | Service Center Trip | رحلة
+SrvCTripRoute | table SrvCTripRoute | srvcenter | Service Center Trip Route | خط سير سيارة
+SrvCVisitType | table SrvCVisitType | srvcenter | Visit Type | نوع الزيارة
+SrvCWorkCenter | table SrvCWorkCenter | srvcenter | Service Center Work Center | مركز خدمة
+SrvCWorkStopReason | table SrvCWorkStopReason | srvcenter | Work Stop Reason | سبب توقف العمل
+SrvProductModel | table SrvProductModel | srvcenter | Model | موديل
+SrvProductModelCategory | table SrvProductModelCategory | srvcenter | Product Model Category | تصنيف موديل
+SrvcAddTaskToJobOrder | table SrvcAddTaskToJobOrder | srvcenter | Add Task To Job Order | إضافة مهام إلى أمر الشغل
+SrvcBrand | table SrvcBrand | srvcenter | Brand | ماركة منتج
+SrvcMaterialEntry | table SrvcMaterialEntry | system-tables | Srvc Material Entry | 
+SrvcPendingOperation | table SrvcPendingOperation | srvcenter | Pending Operation | إيقاف خدمة
+SrvcRawMaterialReturn | table SrvcRawMaterialReturn | srvcenter | Spare Parts Return | ارتجاع قطع غيار
+SrvcResumeOperation | table SrvcResumeOperation | srvcenter | Resuming Operation | استكمال خدمة
+StandardMeasures | table StandardMeasures | supplychain | Standard Measures | أبعاد قياسية
+StandardOperation | table StandardOperation | manufacturing | Standard Operation | عملية قياسية
+StandardTermExtension | table StandardTermExtension | basic | Standard Term Extension | تمديد فترة عمل البند
+StandardTermFulfillment | table StandardTermFulfillment | basic | Standard Term Fulfillment | تحقق البند
+StartStockTaking | table StartStockTaking | supplychain-inventory | Start Stock Taking | بداية جرد مخزني
+StockAgesInfo | table StockAgesInfo | system-tables | Stock Ages Info | 
+StockAgesMatcher | table StockAgesMatcher | system-tables | Stock Ages Matcher | 
+StockAgesProcessRequest | table StockAgesProcessRequest | system-tables | Stock Ages Process Request | 
+StockAgesTask | table StockAgesTask | system-tables | Stock Ages Tasks | Stock Ages Tasks
+StockAgesTaskUpdater | table StockAgesTaskUpdater | system-tables | Stock Ages Task Updater | 
+StockAgesTrans | table StockAgesTrans | system-tables | Stock Ages Trans | 
+StockIssue | table StockIssue | supplychain-inventory | Stock Issue | صرف مخزني
+StockIssueReq | table StockIssueReq | supplychain-inventory | Stock Issue Request | طلب صرف مخزني
+StockReceipt | table StockReceipt | supplychain-inventory | Stock Receipt | توريد مخزني
+StockReceiptCancellation | table StockReceiptCancellation | supplychain-inventory | Stock Receipt Cancellation | سند إلغاء توريد
+StockReceiptReq | table StockReceiptReq | supplychain-inventory | Stock Receipt Request | طلب توريد مخزني
+StockTakingDetails | table StockTakingDetails | supplychain-inventory | Stock Taking | لجنة جرد مخزني
+StockTakingElectronic | table StockTakingElectronic | supplychain-electronic-taking | Electronic Stock Taking | لجنة جرد إلكتروني
+StockTransfer | table StockTransfer | supplychain-inventory | Stock Transfer | سند تحويل مخزني
+StockTransferReq | table StockTransferReq | supplychain-inventory | Stock Transfer Request | طلب تحويل مخزني
+SubItem | table SubItem | srvcenter-subitems | Customer Car | السيارة
+SubItemAssemblyDocument | table SubItemAssemblyDocument | supplychain-assembly | Sub Item Assembly Document | سند تجميع صنف فرعي
+SubItemStatusEntry | table SubItemStatusEntry | system-tables | Sub Item Status Entry | 
+Subsidiary1 | table Subsidiary1 | basic-subsidiaries-1-2 | Subsidiary 1 | ذمة 1
+Subsidiary2 | table Subsidiary2 | basic-subsidiaries-1-2 | Subsidiary 2 | ذمة 2
+Subsidiary3 | table Subsidiary3 | basic-subsidiaries-3-4-5 | Subsidiary 3 | ذمة 3
+Subsidiary4 | table Subsidiary4 | basic-subsidiaries-3-4-5 | Subsidiary 4 | ذمة 4
+Subsidiary5 | table Subsidiary5 | basic-subsidiaries-3-4-5 | Subsidiary 5 | ذمة 5
+SubsidiaryAccounts | table SubsidiaryAccounts | system-tables | Subsidiary Accounts | 
+SubsidiaryClass | table SubsidiaryClass | basic-subsidiaries-1-2 | Subsidiary Class | فئة ذمة
+SubsidiaryReconciliation | table SubsidiaryReconciliation | accounting | Subsidiary Reconciliation | تسوية مع ذمة
+SubsidiarySingleAccount | table SubsidiarySingleAccount | system-tables | Subsidiary Single Account | 
+Supplier | table Supplier | basic | Supplier | مورد
+SupplierClass | table SupplierClass | basic | Suppliers' Class | فئة موردين
+SupplierTransEntry | table SupplierTransEntry | system-tables | Supplier Trans Entry | 
+SuspensionDocument | table SuspensionDocument | humanresource-payroll | Suspension Document | إيقاف عن العمل
+SysIndicatorApproval | table SysIndicatorApproval | humanresource-payroll | System Indicator Approval | موافقة على مؤشر أداء نظامي
+SysItemLine | table SysItemLine | system-tables | Sys Item Line | 
+SysPORelatedDocLine | table SysPORelatedDocLine | system-tables | Sys PO Related Doc Line | 
+SysServiceLine | table SysServiceLine | system-tables | Sys Service Line | 
+SysVacBalanceTransaction | table SysVacBalanceTransaction | system-tables | Sys Vac Balance Transaction | 
+SysVacationsBalance | table SysVacationsBalance | system-tables | Sys Vacations Balance | 
+SysVacationsBalanceByDate | table SysVacationsBalanceByDate | system-tables | Sys Vacations Balance By Date | 
+SystemAccountTransException | table SystemAccountTransException | accounting | System Accounts Transactions Exceptions | استثناءات الحركة على الحسابات النظامية
+TRCity | table TRCity | travel | Travel City | مدينة سفر
+TRCountry | table TRCountry | travel | Travel Country | دولة سفر
+TRExternalDriver | table TRExternalDriver | travel | External Driver | سائق خارجي
+TRHotel | table TRHotel | travel | Hotel | فندق
+TRHotelClass | table TRHotelClass | travel | Hotel Class | تصنيف فندق
+TRHotelVoucher | table TRHotelVoucher | travel | Hotel Voucher | قسيمة فندق
+TRPaxCheckIn | table TRPaxCheckIn | travel | Pax Check-In | تسجيل وصول الركاب
+TRPlatform | table TRPlatform | travel | Platform | منصة
+TRPurchaseInvoice | table TRPurchaseInvoice | travel | Travel Service Purchase Invoice | فاتورة مشتريات خدمات سياحية
+TRPurchaseOrder | table TRPurchaseOrder | travel | Travel Service Purchase Order | أمر شراء خدمات سياحية
+TRPurchaseReturn | table TRPurchaseReturn | travel | Travel Service Purchase Return | مردود مشتريات خدمات سياحية
+TRRestaurant | table TRRestaurant | travel | Restaurant | مطعم
+TRRestaurantClass | table TRRestaurantClass | travel | Restaurant Class | تصنيف مطعم
+TRRestaurantVoucher | table TRRestaurantVoucher | travel | Restaurant Voucher | قسيمة مطعم
+TRSalesInvoice | table TRSalesInvoice | travel | Travel Service Sales Invoice | فاتورة مبيعات خدمات سياحية
+TRSalesOrder | table TRSalesOrder | travel | Travel Service Sales Order | أمر بيع خدمات سياحية
+TRSalesReturn | table TRSalesReturn | travel | Travel Service Sales Return | مردود مبيعات خدمات سياحية
+TRTour | table TRTour | travel | Tour | رحلة سياحية
+TRTourGuide | table TRTourGuide | travel | Tour Guide | مرشد سياحي
+TRTourProgram | table TRTourProgram | travel | Tour Program | برنامج سياحي
+TRTourService | table TRTourService | travel | Tour Service | خدمة سياحية
+TRTourServiceClass | table TRTourServiceClass | travel | Tour Service Class | تصنيف خدمة سياحية
+TaskQueue | table TaskQueue | basic | Task Queue | طابور المهام
+TaskScheduleExecutionLog | table TaskScheduleExecutionLog | system-tables | Task Schedule Execution Log | 
+TaxAuthoritySubmissionDoc | table TaxAuthoritySubmissionDoc | basic-tax-e-invoice | Tax Authority Submission Document | إرسال مستندات إلى مصلحة الضرائب
+TaxEInvoice | table TaxEInvoice | egtax | Tax Electronic Invoice | الفاتورة الإلكترونية المستقبلة
+TaxPayerLastSubmissionInfo | table TaxPayerLastSubmissionInfo | system-tables | Tax Payer Last Submission Info | 
+TaxPlan | table TaxPlan | basic | Tax Plan | سياسة الضريبة
+TechnicianAppointment | table TechnicianAppointment | crm-technician-appointments | Technician Appointment | موعد فني
+TechnicianAppointmentChangeHistory | table TechnicianAppointmentChangeHistory | system-tables | Technician Appointment Change History | 
+TechnicianCrew | table TechnicianCrew | crm-technician-appointments | Technician Crew | فريق فنيين
+TechnicianProcedure | table TechnicianProcedure | crm-technician-appointments | Technician Procedure | إجراء فني
+TechnicianService | table TechnicianService | crm-technician-appointments | Technician Service | خدمة فنية
+TechnicianServiceDistribution | table TechnicianServiceDistribution | crm-technician-appointments | Technician Service Distribution | سند توزيع الخدمات
+TechnicianTransfer | table TechnicianTransfer | crm-technician-appointments | Technician Transfer | سند نقل فني
+TechnicianUnavailability | table TechnicianUnavailability | crm-technician-appointments | Technician Unavailability | سند إيقاف فني عن الحجز
+TelegramBotInfo | table TelegramBotInfo | system-tables | Telegram Bot Info | 
+TelegramMessage | table TelegramMessage | basic-whatsapp | Telegram Message | رسالة تيليجرام
+TelegramMessageEntry | table TelegramMessageEntry | system-tables | Telegram Message Entry | 
+Tender | table Tender | supplychain-sales | Tender | مناقصة
+TenderCondition | table TenderCondition | supplychain-sales | Tender Conditions | شرط مناقصة
+TenderInvoiceLine | table TenderInvoiceLine | system-tables | Tender Invoice Line | 
+TermAnalysisCard | table TermAnalysisCard | contracting | Term Analysis Card | كارت التحليل
+TermConditionLine | table TermConditionLine | system-tables | Term Condition Line | 
+TermItemLine | table TermItemLine | system-tables | Term Item Line | 
+TermSheet | table TermSheet | contracting | Term Sheet | كراسة الشروط
+TerminationCalcSysEntry | table TerminationCalcSysEntry | system-tables | Termination Calc Sys Entry | 
+TerminationReason | table TerminationReason | humanresource-payroll | Termination Reason | سبب نهاية الخدمة
+TestReport | table TestReport | contracting | Test Report | Test Report
+ThirdParty | table ThirdParty | basic | Third Party | جهة ذات صلة
+TimeAttendance | table TimeAttendance | humanresource-payroll | Time Attendance | حضور / انصراف
+TooltipDefApplyTo | table TooltipDefApplyTo | system-tables | Tooltip Def Apply To | 
+TooltipDefinition | table TooltipDefinition | basic | Tooltip Definition | تعريف مساعدة سريعة
+TooltipEntityMapping | table TooltipEntityMapping | system-tables | Tooltip Entity Mapping | 
+TooltipPart | table TooltipPart | system-tables | Tooltip Part | 
+TrainingCourse | table TrainingCourse | humanresource-training | Training Course | دورة تدريبية
+TrainingPlan | table TrainingPlan | humanresource-training | Training Plan | خطة تدريب
+TranslationOverRider | table TranslationOverRider | basic | Translation Overrider | تغيير ترجمة
+TrasureyBillROIProofDoc | table TrasureyBillROIProofDoc | accounting-investment-documents | Treasury Bill ROI Proof Document | إثبات عائد إذن الخزانة
+TreasuryBill | table TreasuryBill | accounting-investment-documents | Treasury Bill | إذن خزانة
+TreasuryBillCloseDoc | table TreasuryBillCloseDoc | accounting-investment-documents | Treasury Bill Close Document | إقفال إذن خزانة
+TreasuryBillPurchaseDoc | table TreasuryBillPurchaseDoc | accounting-investment-documents | Treasury Bill Purchase Document | شراء إذن خزانة
+TreasuryBillSalesDoc | table TreasuryBillSalesDoc | accounting-investment-documents | Treasury Bill Sales Document | بيع إذن خزانة
+UOM | table UOM | supplychain | UOM | وحدة قياس
+UOMConversions | table UOMConversions | supplychain | Unit Conversions | تحويل وحدات
+UOMGroup | table UOMGroup | supplychain | UOM Unit Group | مجموعة وحدات
+UnmatchedManualDebtLine | table UnmatchedManualDebtLine | system-tables | Unmatched Manual Debt Line | 
+UpdateCustomerInfo | table UpdateCustomerInfo | basic | Update Customer Information | تحديث بيانات عميل
+UpdateEmployeeInfo | table UpdateEmployeeInfo | humanresource-payroll | Update Employee Info | تحديث بيانات الموظف
+UpdateSeasonsDoc | table UpdateSeasonsDoc | supplychain-sales | Update Seasons Document | مستند تحديث المواسم
+UserAddRequest | table UserAddRequest | basic-customer-portal | User Add Request | طلب إضافة مستخدم
+UserFavourites | table UserFavourites | basic | User Favourites | مفضلة مستخدم
+UserFieldFilter | table UserFieldFilter | basic | Field Filter With Criteria | فلترة حقل بمعايير
+UserFingerprint | table UserFingerprint | basic | User Fingerprints | بصمات المستخدم
+UserHelpApplicableLine | table UserHelpApplicableLine | system-tables | User Help Applicable Line | 
+UserMobileIdentifierDocument | table UserMobileIdentifierDocument | basic | User Mobile Identifier Document | سند تعريف هاتف مستخدِم
+UserNotification | table UserNotification | system-tables | User Notification | 
+UserTimedQuery | table UserTimedQuery | basic | User Timed Query | استعلام دوري
+UsersCounter | table UsersCounter | basic | Users Counter | عداد مستخدمين
+VacationBalanceRange | table VacationBalanceRange | humanresource-payroll | Vacation Balance Range File | ملف أرصدة الإجازات (بناءً على الخبرات)
+VacationChangingDocument | table VacationChangingDocument | humanresource-payroll | Vacation Changing Document | سند تعديل رصيد إجازة
+VacationCompensation | table VacationCompensation | humanresource-payroll | Vacation Compensation | سند صرف بدل إجازة
+VacationDocument | table VacationDocument | humanresource-payroll | Vacation Document | سند إجازة
+VacationPlanDocument | table VacationPlanDocument | humanresource-payroll | Vacation Plan Document | مستند خطة إجازة
+VacationRequest | table VacationRequest | humanresource-payroll | Vacation Request | طلب إجازة
+VacationTransferDocument | table VacationTransferDocument | humanresource-payroll | Vacation Transfer Document | سند ترحيل إجازات
+VacationType | table VacationType | humanresource-payroll | Vacation Type | نوع الإجازة
+VacationsBalSysLine | table VacationsBalSysLine | system-tables | Vacations Bal Sys Line | 
+VacationsSysLine | table VacationsSysLine | system-tables | Vacations Sys Line | 
+VendorDiscount | table VendorDiscount | supplychain-purchases | Vendor Discount | خصومات مورد
+VirtualEntity | table VirtualEntity | basic | Virtual Entity | كيان افتراضي
+WMSPallet | table WMSPallet | supplychain-mobile-wms | WMS Pallet | طبلية مخزنية
+WMSPickingDoc | table WMSPickingDoc | supplychain-mobile-wms | WMS Picking Doc | سند تجهيز مخزني
+WMSPickingDocItemTotalEntry | table WMSPickingDocItemTotalEntry | system-tables | Item Totals | إجماليات الصنف
+WMSPickingDocItemTotalPartialEntry | table WMSPickingDocItemTotalPartialEntry | system-tables | Partial Item Totals | إجماليات الأصناف الجزئية
+WMSPickingDocOrderItemEntry | table WMSPickingDocOrderItemEntry | system-tables | Order Items | تفاصيل الطلب
+WMSReceiptDoc | table WMSReceiptDoc | supplychain-mobile-wms | WMS Receipt Doc | سند استلام مخزني
+WMSReceiptDocOrderItemDamagedEntry | table WMSReceiptDocOrderItemDamagedEntry | system-tables | Damaged Receipt Items | الأصناف المستلمة التالفة
+WMSReceiptDocOrderItemDamagedPutAwayEntry | table WMSReceiptDocOrderItemDamagedPutAwayEntry | system-tables | Damaged PutAway Receipt Items | الأصناف التالفة المُخزّنة
+WMSReceiptDocOrderItemEntry | table WMSReceiptDocOrderItemEntry | system-tables | Order Items | تفاصيل الطلب
+WMSReceiptDocOrderItemPartialEntry | table WMSReceiptDocOrderItemPartialEntry | system-tables | Partial Receipt Items | الأصناف المستلمة جزئياً
+WMSReceiptDocOrderItemPartialPutAwayEntry | table WMSReceiptDocOrderItemPartialPutAwayEntry | system-tables | PutAway Receipt Items | أصناف الاستلام المُخزّنة
+WareLocationClass | table WareLocationClass | supplychain | Ware location class | تصنيف الموقع المخزني
+Warehouse | table Warehouse | supplychain | Warehouse | مخزن
+WarehouseGroup | table WarehouseGroup | supplychain | Warehouse Group | مجموعة مخازن
+WarehouseLocatorFilterLine | table WarehouseLocatorFilterLine | system-tables | Warehouse Locator Filter Line | 
+WarehouseTaking | table WarehouseTaking | system-tables | Warehouse Taking | 
+WarehouseUsagePolicy | table WarehouseUsagePolicy | supplychain-inventory | Warehouse Usage Policy | سياسة استخدام المخازن
+WarrantyPeriodType | table WarrantyPeriodType | crm-maintenance | Warranty Period Type | نوع فترة الضمان
+WathqCallInfo | table WathqCallInfo | system-tables | Wathq Call Info | 
+WebEngageSentEvent | table WebEngageSentEvent | system-tables | Web Engage Sent Event | 
+WeekendDoc | table WeekendDoc | humanresource-payroll | Weekend Document | سند الراحات الأسبوعية
+WeightScalePrepGenerator | table WeightScalePrepGenerator | supplychain-weight-scale | Weight Scale Preparation Documents Generator | سند إنشاء سندات تحضير الميزان
+WeightScalePreparationDoc | table WeightScalePreparationDoc | supplychain-weight-scale | Weight Scale Preparation Document | سند تحضير - الميزان
+WhatsAppMessage | table WhatsAppMessage | basic-whatsapp | WhatsApp Message | WhatsApp Message
+WhatsAppMessageEntry | table WhatsAppMessageEntry | system-tables | Whats App Message Entry | 
+WhatsAppMessageLog | table WhatsAppMessageLog | system-tables | Whats App Message Log | 
+WizardFile | table WizardFile | basic | Wizard File | Wizard File
+WorkCenter | table WorkCenter | manufacturing | Work Center | صالة إنتاج
+WorkPlaceUpdate | table WorkPlaceUpdate | humanresource-payroll | Work Place Update | تحديث مكان العمل
+WorkStartingDocument | table WorkStartingDocument | humanresource-payroll | Work Starting Document | سند مباشرة عمل
+WorkStartingRequest | table WorkStartingRequest | humanresource-payroll | Work Starting Request | طلب مباشرة عمل
+WorkTask | table WorkTask | basic | Work Task | مهمة عمل
+WorkTaskCategory | table WorkTaskCategory | basic | Work Task Category | تصنيف مهمة عمل

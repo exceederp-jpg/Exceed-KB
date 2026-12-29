@@ -1,0 +1,20 @@
+{
+ "entity" : "CustomerKeywordTemplateLine",
+ "table" : "CustomerKeywordTemplateLine",
+ "module" : "system-tables",
+ "en" : "Customer Keyword Template Line",
+ "fields" : [
+  {
+   "id" : "id",
+   "column" : "id",
+   "type" : "ID"
+  },
+  {
+   "id" : "keyword",
+   "column" : "keyword",
+   "ar" : "كلمة مفتاحية (عربي)",
+   "en" : "Keyword",
+   "type" : "Text"
+  }
+ ]
+}

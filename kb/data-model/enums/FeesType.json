@@ -1,0 +1,30 @@
+{
+ "enum" : "FeesType",
+ "values" : [
+  {
+   "id" : "OneTime",
+   "ar" : "مرة واحدة فقط",
+   "en" : "One Time"
+  },
+  {
+   "id" : "Yearly",
+   "ar" : "سنوية",
+   "en" : "Yearly"
+  },
+  {
+   "id" : "EveryTwoYear",
+   "ar" : "كل سنتين",
+   "en" : "Every Two Years"
+  },
+  {
+   "id" : "EveryThreeYear",
+   "ar" : "كل ثلاث سنوات",
+   "en" : "Every Three Years"
+  },
+  {
+   "id" : "EveryFourYear",
+   "ar" : "كل أربع سنوات",
+   "en" : "Every Four Years"
+  }
+ ]
+}

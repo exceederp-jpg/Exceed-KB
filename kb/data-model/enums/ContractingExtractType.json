@@ -1,0 +1,20 @@
+{
+ "enum" : "ContractingExtractType",
+ "values" : [
+  {
+   "id" : "Initial",
+   "ar" : "مبدئي",
+   "en" : "Initial"
+  },
+  {
+   "id" : "Ongoing",
+   "ar" : "جاري",
+   "en" : "Ongoing"
+  },
+  {
+   "id" : "Final",
+   "ar" : "ختامي",
+   "en" : "Final"
+  }
+ ]
+}
