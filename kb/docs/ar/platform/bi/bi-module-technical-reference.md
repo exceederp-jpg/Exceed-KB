@@ -1237,8 +1237,7 @@ widget HTML غني غير بياني. الاستخدام الرئيسي: رؤو�
 | `name1` / `name2` | نعم | الاسم العربي / الإنجليزي |
 | `chartTitle` / `englishChartTitle` | لا | العنوان المُترجَم المعروض فوق المخطط. |
 | `type` | نعم | أحد: `"EChart"` أو `"Table"` أو `"EnhancedTable"` أو `"EnhancedMetricsCard"` أو `"MetricsCards"` (قديم) أو `"CrossFilterControl"` أو `"TextBlock"` أو `"PieChart"` وغيرها. انظر §9. |
-| `dataSource` | معظم الأنواع | استعلام SQL مع placeholder `/*AND-FILTERS*/`. يُتخطى لـ`CrossFilterControl` و`TextBlock`، ويجب أن يكون فارغًا لـ`WebApp`. |
-| `webAppPage` | لا | للنوع `WebApp` فقط: مسار داخل التطبيق بمعاملاته (`board.html?station=B1`). والفارغ = ملف البداية. |
+| `dataSource` | معظم الأنواع | استعلام SQL مع placeholder `/*AND-FILTERS*/`. يُتخطى لـ`CrossFilterControl` و`TextBlock`. |
 | `chartConfigJSON` | إذا EChart / EnhancedTable / EnhancedMetricsCard / TextBlock | **كائن** JSON متداخل يُكتب مباشرةً بلا تهريب. يتولّى الاستيراد تسلسله إلى السلسلة المخزَّنة نيابةً عنك. وتظل القيم القديمة على هيئة سلسلة مُهرَّبة مقبولة. |
 | `wizardDataSource` | لا | كود كيان `DashBoardWidgetWizard` (بديل لـSQL الخام). انظر §13. |
 | `horizontalMode` | لا | تلميح تخطيط. على widgets `CrossFilterControl`، true = شريط chip مضمَّن، false = محرر مكدَّس. |
