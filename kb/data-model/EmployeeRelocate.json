@@ -99,6 +99,22 @@
    "refTo" : "ApprovalCase"
   },
   {
+   "id" : "currentDepartmentSection",
+   "column" : "currentDepartmentSection_id",
+   "ar" : "القسم الوظيفي الحالي",
+   "en" : "Current Department Section",
+   "type" : "Reference",
+   "refTo" : "DepartmentSection"
+  },
+  {
+   "id" : "currentEmployeeDepartment",
+   "column" : "currentEmployeeDepartment_id",
+   "ar" : "إدارة الموظف الحالية",
+   "en" : "Current Employee Department",
+   "type" : "Reference",
+   "refTo" : "EmployeeDepartment"
+  },
+  {
    "id" : "currentVersion",
    "column" : "currentVersion",
    "ar" : "النسخة الحالية",
@@ -283,6 +299,27 @@
    "refTo" : "Sector"
   },
   {
+   "id" : "employeeReturnDate",
+   "column" : "employeeReturnDate",
+   "ar" : "تاريخ إعادة الموظف",
+   "en" : "Employee Return Date",
+   "type" : "Date"
+  },
+  {
+   "id" : "employeeReturnRemarks",
+   "column" : "employeeReturnRemarks",
+   "ar" : "ملاحظات إعادة الموظف",
+   "en" : "Employee Return Remarks",
+   "type" : "BigText"
+  },
+  {
+   "id" : "employeeReturned",
+   "column" : "employeeReturned",
+   "ar" : "تمت إعادة الموظف",
+   "en" : "Employee Returned",
+   "type" : "Boolean"
+  },
+  {
    "id" : "entitySystemEntryId",
    "column" : "entitySystemEntry_id",
    "type" : "ID"
@@ -322,6 +359,13 @@
    "en" : "Fiscal Year",
    "type" : "Reference",
    "refTo" : "FiscalYear"
+  },
+  {
+   "id" : "fromDate",
+   "column" : "fromDate",
+   "ar" : "من تاريخ",
+   "en" : "From Date",
+   "type" : "Date"
   },
   {
    "id" : "fromDoc",
@@ -472,6 +516,14 @@
    "ar" : "رقم 5",
    "en" : "Number 5",
    "type" : "Decimal"
+  },
+  {
+   "id" : "newDepartmentSection",
+   "column" : "newDepartmentSection_id",
+   "ar" : "القسم الوظيفي الجديد",
+   "en" : "New Department Section",
+   "type" : "Reference",
+   "refTo" : "DepartmentSection"
   },
   {
    "id" : "newEmpDimensions.analysisSet",
@@ -637,6 +689,13 @@
    "refTo" : "RelocateReason"
   },
   {
+   "id" : "relocationApplied",
+   "column" : "relocationApplied",
+   "ar" : "تم تطبيق النقل",
+   "en" : "Relocation Applied",
+   "type" : "Boolean"
+  },
+  {
    "id" : "remarks",
    "column" : "remark",
    "ar" : "ملاحظات",
@@ -686,6 +745,13 @@
    "type" : "ID"
   },
   {
+   "id" : "temporaryRelocation",
+   "column" : "temporaryRelocation",
+   "ar" : "نقل مؤقت",
+   "en" : "Temporary Relocation",
+   "type" : "Boolean"
+  },
+  {
    "id" : "term",
    "column" : "term_id",
    "ar" : "توجيه المستند",
@@ -697,6 +763,13 @@
    "id" : "termConfigXml",
    "column" : "termConfigXml",
    "type" : "BigText"
+  },
+  {
+   "id" : "toDate",
+   "column" : "toDate",
+   "ar" : "إلى تاريخ",
+   "en" : "To Date",
+   "type" : "Date"
   },
   {
    "id" : "updateCapability",

@@ -5,14 +5,9 @@ menu: Administration → DashBoards → DashBoard Widget
 
 # BI Reference — Calendar, Timeline, Report and Other Widgets
 
-Most dashboards are built from charts, tables and metric cards, and those have their own guides.
-Seven older widget types fill the gaps between them: a **Calendar** and a **Resource View** for
-anything with a start and an end, a **Timeline** for a stream of events, a **Report** that runs a
-printed report inside the dashboard, an **HTML** block for free-form content built from a query,
-a **Card Menu** of shortcut buttons and **Recent Visits**, which shows the screens a user opens
-most. This page says when each one is the right choice and how to fill it in.
+Most dashboards are built from charts, tables and metric cards, and those have their own guides. This page says when each one is the right choice and how to fill it in.
 
-All seven are made on the **DashBoard Widget** screen (*Administration → DashBoards → DashBoard
+All eight are made on the **DashBoard Widget** screen (*Administration → DashBoards → DashBoard
 Widget*): pick the **Type**, give the widget an **Arabic Chart Title** and **English Chart Title**,
 and then fill the fields that type uses. They are placed on a dashboard like any other widget.
 
@@ -25,12 +20,6 @@ and then fill the fields that type uses. They are placed on a dashboard like any
 | [HTML](#HTML) | Free-form text or a list built from query rows | Optional |
 | [Card Menu](#Card-Menu) | Big shortcut buttons to lists, new records, reports and dashboards | No |
 | [Recent Visits](#Recent-Visits) | The screens this user opens most often | No |
-
-::: info Timeline, Card Menu and Recent Visits need the new UI
-Opened from the old interface, these three show a message that their type is supported in the new
-UI only, with a link that opens the same dashboard there. Calendar, Resource View, Report and HTML
-work in both.
-:::
 
 ## The Parameters grid
 
@@ -218,3 +207,13 @@ someone who signs in on a new computer starts with an empty list, and people who
 see one shared list. Clearing the browser's site data empties it.
 
 Like a Card Menu, it sizes itself to its content.
+
+## Web App
+
+4. Place the widget on the dashboard. It fills the height the dashboard gives it.
+
+- The app gets the value of every filter on the dashboard, also those bound to other widgets only. How the page reads them is in The dashboard's filters.
+- A filter change or a refresh does not load the page again: the app is told the new values.
+- The app cannot set the dashboard's filters.
+- A user who may not open the app sees *This app is not available* in the widget's place.
+- Exceed Mobile's own dashboards do not accept this type.

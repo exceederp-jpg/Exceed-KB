@@ -99,6 +99,22 @@
    "refTo" : "ApprovalCase"
   },
   {
+   "id" : "currentDepartmentSection",
+   "column" : "currentDepartmentSection_id",
+   "ar" : "القسم الوظيفي الحالي",
+   "en" : "Current Department Section",
+   "type" : "Reference",
+   "refTo" : "DepartmentSection"
+  },
+  {
+   "id" : "currentEmployeeDepartment",
+   "column" : "currentEmployeeDepartment_id",
+   "ar" : "إدارة الموظف الحالية",
+   "en" : "Current Employee Department",
+   "type" : "Reference",
+   "refTo" : "EmployeeDepartment"
+  },
+  {
    "id" : "currentVersion",
    "column" : "currentVersion",
    "ar" : "النسخة الحالية",
@@ -324,6 +340,13 @@
    "refTo" : "FiscalYear"
   },
   {
+   "id" : "fromDate",
+   "column" : "fromDate",
+   "ar" : "من تاريخ",
+   "en" : "From Date",
+   "type" : "Date"
+  },
+  {
    "id" : "fromDoc",
    "columns" : [
     "fromDoc_ActualCode",
@@ -467,6 +490,14 @@
    "ar" : "رقم 5",
    "en" : "Number 5",
    "type" : "Decimal"
+  },
+  {
+   "id" : "newDepartmentSection",
+   "column" : "newDepartmentSection_id",
+   "ar" : "القسم الوظيفي الجديد",
+   "en" : "New Department Section",
+   "type" : "Reference",
+   "refTo" : "DepartmentSection"
   },
   {
    "id" : "newEmpDimensions.analysisSet",
@@ -681,6 +712,13 @@
    "type" : "ID"
   },
   {
+   "id" : "temporaryRelocation",
+   "column" : "temporaryRelocation",
+   "ar" : "نقل مؤقت",
+   "en" : "Temporary Relocation",
+   "type" : "Boolean"
+  },
+  {
    "id" : "term",
    "column" : "term_id",
    "ar" : "توجيه المستند",
@@ -692,6 +730,13 @@
    "id" : "termConfigXml",
    "column" : "termConfigXml",
    "type" : "BigText"
+  },
+  {
+   "id" : "toDate",
+   "column" : "toDate",
+   "ar" : "إلى تاريخ",
+   "en" : "To Date",
+   "type" : "Date"
   },
   {
    "id" : "updateCapability",

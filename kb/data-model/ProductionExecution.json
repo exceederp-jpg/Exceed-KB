@@ -892,6 +892,13 @@
    "en" : "Details",
    "fields" : [
     {
+     "id" : "details.actualWeight",
+     "column" : "actualWeight",
+     "ar" : "الوزن الفعلي",
+     "en" : "Actual Weight",
+     "type" : "Decimal"
+    },
+    {
      "id" : "details.attachment1",
      "column" : "attachment1_id",
      "ar" : "مرفق 1",
@@ -984,6 +991,13 @@
      "en" : "Delivery Warehouse",
      "type" : "Reference",
      "refTo" : "Warehouse"
+    },
+    {
+     "id" : "details.estimatedWeight",
+     "column" : "estimatedWeight",
+     "ar" : "الوزن التقديري",
+     "en" : "Estimated Weight",
+     "type" : "Decimal"
     },
     {
      "id" : "details.expiryDate",
@@ -1113,6 +1127,13 @@
      "column" : "n5",
      "ar" : "رقم 5",
      "en" : "Number 5",
+     "type" : "Decimal"
+    },
+    {
+     "id" : "details.overheadValue",
+     "column" : "overheadValue",
+     "ar" : "قيمة التكلفة الغير مباشرة",
+     "en" : "Overhead Value",
      "type" : "Decimal"
     },
     {

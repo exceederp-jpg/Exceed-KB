@@ -55,6 +55,11 @@
    "id" : "ExecutionTimeAmount",
    "ar" : "قيمة لكل ساعة عمل ( من سند التنفيذ)",
    "en" : "Execution Time Amount"
+  },
+  {
+   "id" : "EquationBasedOnExecution",
+   "ar" : "معادلة مبنية على التنفيذ",
+   "en" : "Equation Based On Execution"
   }
  ]
 }

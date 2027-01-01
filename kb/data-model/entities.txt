@@ -702,6 +702,7 @@ FreightLine | table FreightLine | frm | Freight Line | خط ملاحي
 FrozenCostAccounts | table FrozenCostAccounts | supplychain | Freeze Of Cost Effects On Accounts | إيقاف تأثير التكاليف على الحسابات
 FundType | table FundType | accounting-investment | Fund Type | نوع المحفظة
 GUITheme | table GUITheme | basic | New GUI Theme | New GUI Theme
+GalleryItem | table GalleryItem | system-tables | Gallery Item | 
 GeneralAnnouncement | table GeneralAnnouncement | basic | General Announcement | إعلانات عامة
 GenericReferenceOverrider | table GenericReferenceOverrider | basic | Fields and Entities Settings | إعدادات الحقول و الشاشات
 GlassJobOrder | table GlassJobOrder | supplychain-gjo | Glass Job Order | أمر شغل زجاج

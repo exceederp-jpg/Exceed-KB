@@ -66,6 +66,8 @@
   {
    "id" : "fileName",
    "column" : "fileName",
+   "ar" : "اسم الملف",
+   "en" : "File Name",
    "type" : "Text"
   },
   {

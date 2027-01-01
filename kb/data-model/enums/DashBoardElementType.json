@@ -125,6 +125,11 @@
    "id" : "TextBlock",
    "ar" : "كتلة نص",
    "en" : "Text Block"
+  },
+  {
+   "id" : "WebApp",
+   "ar" : "تطبيق ويب",
+   "en" : "Web App"
   }
  ]
 }
